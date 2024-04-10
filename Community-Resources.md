@@ -1,13 +1,14 @@
 # Video Tutorials
-### [Suvi's VNyan Tutorial Videos](https://www.youtube.com/playlist?list=PLD0oHCcDlFyKtEJIUjMlX8xul_FPwhdZk)
-### [Suvi's VNyan Basics Videos](https://www.youtube.com/playlist?list=PLD0oHCcDlFyLKJQE_teaDGpijYaqJpkCP)
-### [VTuber Tech Tuesday Stream Archives](https://www.twitch.tv/suvidriel/videos?filter=highlights&sort=time)
-### [Kana Fuyuko VNyan Tutorials](https://www.youtube.com/playlist?list=PLrJyFSJmyJ9ddM6IVmPvXp8YlVRvr_2RM)
+- [Suvi's VNyan Tutorial Videos](https://www.youtube.com/playlist?list=PLD0oHCcDlFyKtEJIUjMlX8xul_FPwhdZk)
+- [Suvi's VNyan Basics Videos](https://www.youtube.com/playlist?list=PLD0oHCcDlFyLKJQE_teaDGpijYaqJpkCP)
+- [VTuber Tech Tuesday Stream Archives](https://www.twitch.tv/suvidriel/videos?filter=highlights&sort=time)
+- [Kana Fuyuko VNyan Tutorials](https://www.youtube.com/playlist?list=PLrJyFSJmyJ9ddM6IVmPvXp8YlVRvr_2RM)
 
 # Community Resources
 There are many graphs made by community members to do many different things, like adding Live2D-style movement effects, poses for gamepads or drawing tablets, and more! Most of these are shared in Suvidriel's discord server.
 
-These all link directly to the relevant threads in Suvi's discord. 
+Most of these link directly to the relevant threads in Suvi's discord.
+
 ## Live 2D-style effects
 - [Arm Sway](https://discord.com/channels/714814460010823690/1064159108447621162)
 - [Arm Sway Poses](https://discord.com/channels/714814460010823690/1170515931471020172)
@@ -30,6 +31,7 @@ These all link directly to the relevant threads in Suvi's discord.
 
 ## Props
 - [Pride Hearts Throwables](https://discord.com/channels/714814460010823690/1115341209779576943)
+
 ## Worlds
 - [Club World](https://discord.com/channels/714814460010823690/1045311740675624991)
 - [Spooky Graveyard](https://discord.com/channels/714814460010823690/1168953439825432687)
@@ -37,7 +39,7 @@ These all link directly to the relevant threads in Suvi's discord.
 - [Beach world](https://discord.com/channels/714814460010823690/1157265782452011088)
 
 ## Plugins
-- [Screen light Plugin](https://discord.com/channels/714814460010823690/1144671117164937288)
+- [Screen light Plugin](https://github.com/Sjatar/Screen-Light/)
 
 ## Other
 - [Animated GIF headpat redeem](https://discord.com/channels/714814460010823690/1052596640667668521)
