@@ -1,7 +1,7 @@
 # [[VTuber Tech Tuesday Streams]]
 
-# [Suvi's VNyan Tutorials Tutorials](https://www.youtube.com/playlist?list=PLD0oHCcDlFyKtEJIUjMlX8xul_FPwhdZk)
-# [Suvi's VNyan Basics](https://www.youtube.com/playlist?list=PLD0oHCcDlFyLKJQE_teaDGpijYaqJpkCP)
+# [Suvi's VNyan Tutorial Videos](https://www.youtube.com/playlist?list=PLD0oHCcDlFyKtEJIUjMlX8xul_FPwhdZk)
+# [Suvi's VNyan Basics Videos](https://www.youtube.com/playlist?list=PLD0oHCcDlFyLKJQE_teaDGpijYaqJpkCP)
 # [Kana Fuyuko VNyan Tutorials](https://www.youtube.com/playlist?list=PLrJyFSJmyJ9ddM6IVmPvXp8YlVRvr_2RM)
 
 # Community Resources
