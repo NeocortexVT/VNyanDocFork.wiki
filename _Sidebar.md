@@ -10,6 +10,7 @@
 ### [[Action Nodes]]
 ### [[Callback Nodes]]
 ### [[Conditional Nodes]]
+### [[Value Nodes]]
 ### [[Parameters]]
 
 ## [[How to Guides|how-to]]
