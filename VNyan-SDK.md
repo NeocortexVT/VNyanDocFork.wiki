@@ -8,23 +8,26 @@ If you require any VNyan SDK components to work on a vsfavatar, you can add them
 
 ## VNyan Components
 
-## AvatarInterface
-### PoseLayer
-
 ### Anim Param Link
 Used to link VNyan parameters to animator float parameters. You can use these to control blendtrees
 
 ### Avatar Bone Follower
+Used to link GameObject to specific bone of the loaded avatar
 
 ### Avatar Object Follower
+Links the GameObject's transform to a specific GameObject found inside the loaded Avatar
 
 ### Avatar Transform Link
+Links the loaded avatar to the position and/or rotation of the GameObject. This can be used to create animations that move around the avatar
 
 ### Blendshape Param Link
+Sets specific mesh blendshape value based on a parameter. This can be used to control blendshapes of non-Avatar meshes
 
 ### Call VNyan Trigger
+Calls a Trigger-callback node in VNyan's Node Graph
 
 ### Camera Look At
+Orients the GameObject to always look at the camera
 
 ### Droppable Object
 Include this script on your game object to export the prop as a droppable object (with the extension `.vndrop`). You can set a separate game object to render on collision, allowing you to set up particle effects. You can also set whether the object should be sticky and whether they will destroy when colliding with your avatar or another object.
@@ -34,14 +37,19 @@ The script expects a Rigidbody applied to the game object to work. If you want t
 Droppable objects can collide with each other, meaning that they can pile up on top of each other over time. When making a droppable object, don't include other conflicting scripts on the object (like the Throwable Object script), otherwise collision with other dropped items might not function properly.
 
 ### Edible Item
+Include this script in your GameObject when making Edible Items
 
 ### Injected Anim
+Used to create vnanim-files. Place this inside an empty GameObject and link a Unity Humanoid anim-file
 
 ### Orientation Trigger
+Triggers Unity Events based on GameObject's orientation in world space
 
 ### Particle Object
+Used with destruction particles linked to Throwable Items
 
 ### Proximity Trigger
+Triggers Unity Events based on GameObject's proximity to loaded Avatar's bone
 
 ### Set Browser Content
 
