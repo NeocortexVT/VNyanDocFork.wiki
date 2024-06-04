@@ -57,6 +57,25 @@ If you want to show the username of someone who triggered a chat blob drop (like
 
 
 # External Connections
+## VNyan Rest API
+VNyan offers a Rest API that listens to POST-messages sent to address: 
+```
+http://localhost:8069
+```
+
+The body of the POST-message should be json in following format:
+```
+{
+   "action": "ActionName",
+   "payload":
+   {
+      "key1": "value",
+      "nyan": "nyaa"
+   }
+}
+```
+The action can be named anything. In VNyan you'll then need to add a API Message-node and type the same action name to the Action-field. The node will then trigger whenever a message with the given action is sent. The payload-part of the json on the other hand contains a key/value pairs of strings that can be read into a VNyan dictionary. This allows passing custom values to the application.
+
 ## How to connect to VTSPog
 
 ## How to connect Leap Motion
