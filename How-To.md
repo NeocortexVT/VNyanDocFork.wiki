@@ -58,7 +58,7 @@ If you want to show the username of someone who triggered a chat blob drop (like
 
 # External Connections
 ## VNyan Rest API
-VNyan offers a Rest API that listens to POST-messages sent to address: 
+VNyan offers a Rest API that listens to POST/GET-messages sent to address: 
 ```
 http://localhost:8069
 ```
@@ -75,6 +75,11 @@ The body of the POST-message should be json in following format:
 }
 ```
 The action can be named anything. In VNyan you'll then need to add a API Message-node and type the same action name to the Action-field. The node will then trigger whenever a message with the given action is sent. The payload-part of the json on the other hand contains a key/value pairs of strings that can be read into a VNyan dictionary. This allows passing custom values to the application.
+
+After VNyan's release 1.4.1 it's also been possible to use GET-messages. For GET-messages everything should be passed on the query string. The action name must be set in action-parameter. Every other parameter will be added into the output dictionary as key/value pairs. GET-messages do not output the json-data. You should use the following format:
+```
+http://localhost:8069/?action=ActionName&value1=nyaa&nyan2=NyanNyan
+```
 
 ## How to connect to VTSPog
 
