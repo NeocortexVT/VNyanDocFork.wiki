@@ -3,8 +3,9 @@
 # [[VNyan Wiki|Home]]
 
 ## [[Getting Started|Getting Started]]
+## [[General Settings|General Settings]]
 ### [[Expressions, Colliders, Pendulums & Props|Expressions-Colliders-Pendulums-Props]]
-### [[General Settings|General Settings]]
+
 
 ## [[Nodes & Graphs|Node Graphs]]
 ### [[Action Nodes]]
