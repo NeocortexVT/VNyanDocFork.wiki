@@ -44,11 +44,7 @@ Volume sliders for the program as a whole, the built-in Bonk effect, and the bui
 ### [Lip Sync Input](../wiki/Audio#lip-sync-input)
 
 ## [[Miscellaneous|Miscellaneous]]
-### Camera Settings
-Allows the adjustment of your camera settings. You can move your camera position around with hotkeys + mouse controls.
-- **Focal Length** - Adjust the global camear Field of View. A smaller field of view will create greater perspective differences and a 'fish eye' effect. A larger field of view will create smaller perspective differences and a 'flatter' image.
-- **Camera Slot** - Allows saving up to 70 different camera positions. First select the camera slot which you want to set and enter the name you wish to call it. *Save Current* will store the current position of the camera in that slot. You can swap between stored camera positions with the [[Camera|Action-Nodes#camera]] node in node graphs.
-- **Load Pos** - Loads the currently selected camera position.
+### [Camera Settings](../wiki/Miscellaneous#camera-settings)
 
 ### Position Settings
 Allows you to change and move your avatar's position independent from the camera.
