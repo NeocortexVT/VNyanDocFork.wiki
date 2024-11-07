@@ -19,9 +19,7 @@ Unless otherwise specified, you should assume that all tracking layers are blend
 
 ### [Breathing Motion](../wiki/Tracking-Effects#breathing-motion)
 
-### Arm Sway
-Based on graph originally developed by Hebi.
-Contains sliders for the amount of sway produced by X or Y movement and the Breathing effect, and sliders for the amount of sway added onto the Shoulder bone, Upper and Lower Arm bones, Hand bone, and finger bones.
+### [Arm Sway](../wiki/Tracking-Effects#arm-sway)
 
 ## Graphics
 Various settings for VNyan display and performance
