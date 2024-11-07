@@ -50,8 +50,7 @@ Volume sliders for the program as a whole, the built-in Bonk effect, and the bui
 
 ### [Springbone Wind Settings](../wiki/Miscellaneous#springbone-wind-settings)
 
-### Websockets
-Allows use of websocket integration, which can be used for things like Stream Decks, Streamerbot or MixItUp. *Start Receiver* will need to be checked for this to work.
+### [Websockets](../wiki/Miscellaneous#websockets)
 
 ### OSC Receiver Port
 VNyan can receive OSC parameters through this specified port. You can read more about OSC parameters [[here|Parameters#osc-parameters]].
