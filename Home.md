@@ -25,6 +25,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ### [[Graphics|Graphics]]
 - [Window Size](../wiki/Graphics#window-size)
 - [Graphics Settings](../wiki/Graphics#graphics-settings)
+- [UI Settings](../wiki/Graphics#ui-settings)
 ### [[Audio|Audio]]
 ### [[Miscellaneous|Miscellaneous]]
 ### [[Integrations|Integrations]]
