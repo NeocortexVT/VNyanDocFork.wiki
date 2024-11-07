@@ -17,9 +17,7 @@ Unless otherwise specified, you should assume that all tracking layers are blend
 
 ### [Expressive Body Tilt](../wiki/Tracking-Effects#expressive-body-tilt)
 
-### Breathing Motion
-Based on graph originally developed by Lunazera.
-Contains sliders for multipliers applied to the breathing Speed, Rotation, model Lift, and Scale of the Upper Chest bones and child bones connected to that. Also included is a toggle to link breathing rate to the built-in heart-rate parameter driven by a Pulsoid connection.
+### [Breathing Motion](../wiki/Tracking-Effects#breathing-motion)
 
 ### Arm Sway
 Based on graph originally developed by Hebi.
