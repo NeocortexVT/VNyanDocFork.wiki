@@ -4,7 +4,7 @@
 
 ## [[Getting Started|Getting Started]]
 ### [[Expressions, Colliders, Pendulums & Props|Expressions-Colliders-Pendulums-Props]]
-### [[Settings]]
+### [[General Settings|General Settings]]
 
 ## [[Nodes & Graphs|Node Graphs]]
 ### [[Action Nodes]]
