@@ -31,6 +31,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [Virtual Web Camera](../wiki/Graphics#virtual-web-camera)
 ### [[Audio|Audio]]
 - [AudioLink Input](../wiki/Audio#audiolink-input)
+- [Lip Sync Input](../wiki/Audio#lip-sync-input)
 ### [[Miscellaneous|Miscellaneous]]
 ### [[Integrations|Integrations]]
 
