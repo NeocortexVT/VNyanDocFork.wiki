@@ -1,4 +1,4 @@
-![VNyan Logo](https://github.com/Suvidriel/VNyanDoc/blob/main/images/vnyan.png)
+<!--![VNyan Logo](https://github.com/Suvidriel/VNyanDoc/blob/main/images/vnyan.png)-->
 
 # [[VNyan Wiki|Home]]
 
