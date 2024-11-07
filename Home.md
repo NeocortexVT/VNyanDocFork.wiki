@@ -17,7 +17,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [Webcam Tracking](../wiki/Tracking-Layers#web-camera-tracking)
 - [ARKit Tracking](../wiki/Tracking-Layers#arkit-tracking)
 - [Leap Motion Tracking](../wiki/Tracking-Layers#leap-motion-tracking)
-- [VMC Tracking]()
+- [VMC Layers](../wiki/Tracking-Layers#vmc-layers)
 ### [[Tracking Effects|Tracking Effects]]
 ### [[Graphics|Graphics]]
 ### [[Audio|Audio]]
