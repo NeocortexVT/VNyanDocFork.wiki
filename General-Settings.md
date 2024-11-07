@@ -48,7 +48,7 @@ Volume sliders for the program as a whole, the built-in Bonk effect, and the bui
 
 ### [Position Settings](../wiki/Miscellaneous#position-settings)
 
-### Springbone Wind Settings
+### [Springbone Wind Settings](../wiki/Miscellaneous#springbone-wind-settings)
 
 ### Websockets
 Allows use of websocket integration, which can be used for things like Stream Decks, Streamerbot or MixItUp. *Start Receiver* will need to be checked for this to work.
