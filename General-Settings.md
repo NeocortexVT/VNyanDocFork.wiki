@@ -69,9 +69,4 @@ Alternative, you can use a Video ID. This ID can also be found from the URL: `ht
 
 ### [Chaturbate](../wiki/Integrations#chaturbate)
 
-### Lovense
-VNyan supports commanding your toy using Lovense Game Mode. For this you'll need to turn on Game Mode in the Lovense Remove app on your phone. Both your PC and the Lovense Remote need to be on the same LAN for this to work.
-
-Lovense Remote Game Mode lists "Local IP" and "Port". Fill those into the respective fields in VNyan.
-
-Game Mode needs to be active in your Lovense Remote app so you will need to leave that screen on while using it.
+### [Lovense](../wiki/Integrations#lovense)
