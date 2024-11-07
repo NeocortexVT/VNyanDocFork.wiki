@@ -21,6 +21,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ### [[Tracking Effects|Tracking Effects]]
 - [Expressive Body Tilt](../wiki/Tracking-Effects#expressive-body-tilt)
 - [Breathing Motion](../wiki/Tracking-Effects#breathing-motion)
+- [Arm Sway](../wiki/Tracking-Effects#arm-sway)
 ### [[Graphics|Graphics]]
 ### [[Audio|Audio]]
 ### [[Miscellaneous|Miscellaneous]]
