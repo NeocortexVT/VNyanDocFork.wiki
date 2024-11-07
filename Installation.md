@@ -1,5 +1,7 @@
-VNyan can be installed either automatically through the [Itch app](https://suvidriel.itch.io/vnyan), or installed manually. 
+VNyan can be installed automatically through the [Itch app](https://suvidriel.itch.io/vnyan). Simply open the Itch app, navigate to the VNyan page, and click install. Once installation is complete
+
+, or installed manually. 
 
 
 
-For a manual install, download the VNyan .zip folder and extract in the desired location.
+To manually install, download the VNyan .zip folder and extract in the desired location.
