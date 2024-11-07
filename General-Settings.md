@@ -61,8 +61,7 @@ Settings for the various service integrations available for VNyan. To connect to
 
 ### [Twitch](../wiki/Integrations#twitch)
 
-### Youtube
-To use the Youtube integration, you'll need to specify the Channel ID (or your current live video's ID). The Channel ID is a cryptic looking number you can find by going to your Youtube channel. It'll show up in the URL. For example, `https://www.youtube.com/channel/channel_id_is_here`
+### [Youtube](../wiki/Integrations#youtube)
 
 Alternative, you can use a Video ID. This ID can also be found from the URL: `https://www.youtube.com/watch?v=video_id_is_here`.
 
