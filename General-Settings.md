@@ -21,7 +21,7 @@ Unless otherwise specified, you should assume that all tracking layers are blend
 
 ### [Arm Sway](../wiki/Tracking-Effects#arm-sway)
 
-## Graphics
+## [[Graphics|Graphics]]
 Various settings for VNyan display and performance
 
 ### Window Size
@@ -42,7 +42,7 @@ VNyan supports NDI and tools or programs based on the NDI protocol (like MultiV)
 ### Virtual Web Camera
 VNyan can be used as a web camera to be picked up by other Windows programs. You can load a background image that will be applied behind your model.
 
-## Audio
+## [[Audio|Audio]]
 Volume sliders for the program as a whole, the built-in Bonk effect, and the built-in Confetti effect.
 
 ### AudioLink Input
@@ -51,7 +51,7 @@ Audio device to use for AudioLink components
 ### Lip Sync Input
 Audio device to use for lip syncing, with Gain and Smoothing sliders. VNyan supports the base viseme blendshapes for `A`, `I`, `U`, `E`, and `O`, as well as the expanded visemes for `SIL`, `CH`,`DD`,`FF`,`KK`,`NN`,`PP`,`RR`,`SS`, and `TH`.
 
-## Misc
+## [[Miscellaneous|Miscellaneous]]
 ### Camera Settings
 Allows the adjustment of your camera settings. You can move your camera position around with hotkeys + mouse controls.
 - **Focal Length** - Adjust the global camear Field of View. A smaller field of view will create greater perspective differences and a 'fish eye' effect. A larger field of view will create smaller perspective differences and a 'flatter' image.
@@ -79,7 +79,7 @@ VNyan can receive OSC parameters through this specified port. You can read more 
 - **Cache VSFAvatars for fast reload**
 - **Hide NSFW Integrations** - Hides mention and display of Chaturbate and Lovense integration in VNyan.
 
-## Integrations
+## [[Integrations|Integrations]]
 Settings for the various service integrations available for VNyan. To connect to these services, you will first need to click the corresponding login buttons in the top left of VNyan's UI.
 
 ### Twitch
