@@ -54,12 +54,7 @@ Volume sliders for the program as a whole, the built-in Bonk effect, and the bui
 
 ### [OSC Receiver Port](../wiki/Miscellaneous#osc-receiver-port)
 
-### Additional Settings
-- **Accumulate Blendshapes with Add instead of Max**
-- **Don't update avatar meshes when off screen**
-- **Allow 3rd party Mods/Plugins**
-- **Cache VSFAvatars for fast reload**
-- **Hide NSFW Integrations** - Hides mention and display of Chaturbate and Lovense integration in VNyan.
+### [Additional Settings](../wiki/Miscellaneous#additional-settings)
 
 ## [[Integrations|Integrations]]
 Settings for the various service integrations available for VNyan. To connect to these services, you will first need to click the corresponding login buttons in the top left of VNyan's UI.
