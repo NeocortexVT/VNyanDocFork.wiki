@@ -15,10 +15,7 @@ Unless otherwise specified, you should assume that all tracking layers are blend
 
 ## Tracking Effects
 
-### Expressive Body Tilt
-Based on graph originally developed by Nile.
-Contains three sliders for Rotating, Tilting, and Lifting your model's body based on your head-tracking. 
-
+### [Expressive Body Tilt](../wiki/Tracking-Effects#expressive-body-tilt)
 
 ### Breathing Motion
 Based on graph originally developed by Lunazera.
