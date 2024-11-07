@@ -1,7 +1,7 @@
 Various settings for VNyan display and performance
 
 ### Window Size
-Sets the width and height of VNyan's window. This can also be set with the Set Resolution node.
+Sets the width and height of VNyan's window. This can also be set with the [Set Resolution node](../wiki/Action-Nodes#set-resolution).
 
 ### Graphics Settings
 Allows you to set Anti-aliasing, SMAA, and limit the FPS. Some timing within VNyan can depend on the FPS you set, and setting an FPS too high can reduce performance in other games and programs, so it's recommended you set the FPS to 60 here.
