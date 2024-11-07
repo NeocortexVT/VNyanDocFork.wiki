@@ -5,12 +5,7 @@ Unless otherwise specified, you should assume that all tracking layers are blend
 
 ### [Base Layer](../wiki/Tracking-Layers#base-layer)
 
-### Web Camera Tracking
-VNyan supports ARKit blendshape and head tracking using your Web Camera. Using this feature for expression trackig requires that your avatar has the 52 ARKit blendshape clips.
-
-Select your camera device to turn tracking on. You can change the camera settings in case a different mode works better for you. These settings are provided from your device itself, so you will only have what is available to your device.
-
-Note that *tongueOut* and *cheekPuff* blendshapes are currently not supported this way.
+### [Web Camera Tracking](../wiki/Tracking-Layers#web-camera-tracking)
 
 ### ARKit Tracking
 VNyan supports ARKit blendshape and head tracking from most popular phone trackers, such as VTube Studio, MeowFace or iFacialMocap. Using this feature for expression tracking requires that your avatar has the 52 ARKit blendshape clips.
