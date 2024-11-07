@@ -35,6 +35,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ### [[Miscellaneous|Miscellaneous]]
 - [Camera Settings](../wiki/Miscellaneous#camera-settings)
 - [Position Settings](../wiki/Miscellaneous#position-settings)
+- [Springbone Wind Settings](../wiki/Miscellaneous#springbone-wind-settings)
 ### [[Integrations|Integrations]]
 
 ## Features
