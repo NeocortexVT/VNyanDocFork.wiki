@@ -11,6 +11,7 @@ Allows you to change and move your avatar's position independent from the camera
 - **Load Pos** - Loads the currently selected avatar position.
 
 ### Springbone Wind Settings
+<!-- In Progress -->
 
 ### Websockets
 Allows use of websocket integration, which can be used for things like Stream Decks, Streamerbot or MixItUp. *Start Receiver* will need to be checked for this to work.
