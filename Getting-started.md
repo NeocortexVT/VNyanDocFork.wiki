@@ -34,5 +34,5 @@ Typical path: `C:\Users\USERNAME_HERE\AppData\LocalLow\Suvidriel\VNyan`. (Note t
 
 Here you can find your main profile's loaded graphs named `redeems*.json` (with `*` being the graph number starting from 1, with the first graph being names simply `redeems.json`), settings named `settings.json`, various log files, a folder of backups for your graph and settings files, and a folder for additional profiles. Each profile itself is another folder with similar organization.
 
-### Backups
-VNyan saves a backup of all your graphs and settings every time these are saved by VNyan once every day that VNyan is opened. You can find these under `C:\Users\USERNAME_HERE\AppData\LocalLow\Suvidriel\VNyan\backup`. If you lose your graphs or settings for whatever reason, you can check here and use the files from a previous date.
+### Automatic Backups
+VNyan saves a backup of all your graphs and settings once every day that VNyan is opened if they have been modified. You can find these backups under `C:\Users\USERNAME_HERE\AppData\LocalLow\Suvidriel\VNyan\backup`. If you lose your graphs or settings for whatever reason, you can check here and use the files from a previous date.
