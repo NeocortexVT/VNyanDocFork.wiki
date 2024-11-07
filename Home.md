@@ -11,7 +11,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ### [File System](../wiki/Getting-started#file-system)
 ### [Automatic Backups](../wiki/Getting-started#automatic-backups)
 
-### [[Settings|Settings]]
+## [[Global Settings|Settings]]
 ### [[Expressions, Colliders, Pendulums & Props|Expressions-Colliders-Pendulums-Props]]
 
 
