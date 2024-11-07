@@ -7,10 +7,7 @@ Unless otherwise specified, you should assume that all tracking layers are blend
 
 ### [Web Camera Tracking](../wiki/Tracking-Layers#web-camera-tracking)
 
-### ARKit Tracking
-VNyan supports ARKit blendshape and head tracking from most popular phone trackers, such as VTube Studio, MeowFace or iFacialMocap. Using this feature for expression tracking requires that your avatar has the 52 ARKit blendshape clips.
-
-Select your tracking method and enter the IP address of your device found within your tracking app. Tracking will start as soon as it is found by VNyan. Connection status is indicated by the coloured dot, which will show red when it is unavailable and green when connected successfully.
+### [ARKit Tracking](../wiki/Tracking-Layers#arkit-tracking)
 
 ### Leap Motion Tracking
 VNyan supports hand and arm tracking through Leap Motion. Make sure you have the latest firmware for your device as VNyan requires at least the Gemini version of the Leap Motion Service.
