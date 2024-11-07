@@ -52,8 +52,7 @@ Volume sliders for the program as a whole, the built-in Bonk effect, and the bui
 
 ### [Websockets](../wiki/Miscellaneous#websockets)
 
-### OSC Receiver Port
-VNyan can receive OSC parameters through this specified port. You can read more about OSC parameters [[here|Parameters#osc-parameters]].
+### [OSC Receiver Port](../wiki/Miscellaneous#osc-receiver-port)
 
 ### Additional Settings
 - **Accumulate Blendshapes with Add instead of Max**
