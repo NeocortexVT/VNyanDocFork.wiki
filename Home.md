@@ -28,6 +28,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [UI Settings](../wiki/Graphics#ui-settings)
 - [Spout2 Sender](../wiki/Graphics#spout2-sender)
 - [NDI Sender](../wiki/Graphics#ndi-sender)
+- [Virtual Web Camera](../wiki/Graphics#virtual-web-camera)
 ### [[Audio|Audio]]
 ### [[Miscellaneous|Miscellaneous]]
 ### [[Integrations|Integrations]]
