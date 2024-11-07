@@ -13,7 +13,7 @@ Unless otherwise specified, you should assume that all tracking layers are blend
 
 ### [VMC Layers](../wiki/Tracking-Layers#vmc-layers)
 
-## Tracking Effects
+## [[Tracking Effects|Tracking Effects]]
 
 ### [Expressive Body Tilt](../wiki/Tracking-Effects#expressive-body-tilt)
 
