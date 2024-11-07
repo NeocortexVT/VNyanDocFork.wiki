@@ -34,8 +34,7 @@ Various settings for VNyan display and performance
 
 ### [NDI Sender](../wiki/Graphics#ndi-sender)
 
-### Virtual Web Camera
-VNyan can be used as a web camera to be picked up by other Windows programs. You can load a background image that will be applied behind your model.
+### [Virtual Web Camera](../wiki/Graphics#virtual-web-camera)
 
 ## [[Audio|Audio]]
 Volume sliders for the program as a whole, the built-in Bonk effect, and the built-in Confetti effect.
