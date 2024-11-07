@@ -32,8 +32,7 @@ Various settings for VNyan display and performance
 
 ### [Spout2 Sender](../wiki/Graphics#spout2-sender)
 
-### NDI Sender
-VNyan supports NDI and tools or programs based on the NDI protocol (like MultiV)
+### [NDI Sender](../wiki/Graphics#ndi-sender)
 
 ### Virtual Web Camera
 VNyan can be used as a web camera to be picked up by other Windows programs. You can load a background image that will be applied behind your model.
