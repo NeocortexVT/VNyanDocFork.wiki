@@ -20,6 +20,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [VMC Layers](../wiki/Tracking-Layers#vmc-layers)
 ### [[Tracking Effects|Tracking Effects]]
 - [Expressive Body Tilt](../wiki/Tracking-Effects#expressive-body-tilt)
+- [Breathing Motion](../wiki/Tracking-Effects#breathing-motion)
 ### [[Graphics|Graphics]]
 ### [[Audio|Audio]]
 ### [[Miscellaneous|Miscellaneous]]
