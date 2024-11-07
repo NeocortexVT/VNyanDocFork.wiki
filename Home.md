@@ -10,7 +10,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ### [Updating VNyan](../wiki/Getting-started#updating-vnyan)
 ### [File System](../wiki/Getting-started#file-system)
 ### [Automatic Backups](../wiki/Getting-started#automatic-backups)
-
+***
 ## [[General Settings|General Settings]]
 ### [[Tracking Layers|Tracking Layers]]
 ### [[Tracking Effects|Tracking Effects]]
