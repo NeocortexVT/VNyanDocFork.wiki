@@ -8,6 +8,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [Running VNyan Normally](../wiki/Getting-started#running-vnyan-normally)
 - [GPU Priority Mode](../wiki/Getting-started#gpu-priority-mode)
 ### [Updating VNyan](../wiki/Getting-started#updating-vnyan)
+### [File System](../wiki/Getting-started#file-system)
 <!-- ## [[Getting Started|Getting Started]] -->
 ### [[Expressions, Colliders, Pendulums & Props|Expressions-Colliders-Pendulums-Props]]
 ### [[Settings]]
