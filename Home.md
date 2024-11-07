@@ -26,6 +26,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [Window Size](../wiki/Graphics#window-size)
 - [Graphics Settings](../wiki/Graphics#graphics-settings)
 - [UI Settings](../wiki/Graphics#ui-settings)
+- [Spout2 Sender](../wiki/Graphics#spout2-sender)
 ### [[Audio|Audio]]
 ### [[Miscellaneous|Miscellaneous]]
 ### [[Integrations|Integrations]]
