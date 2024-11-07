@@ -65,8 +65,7 @@ Settings for the various service integrations available for VNyan. To connect to
 
 Alternative, you can use a Video ID. This ID can also be found from the URL: `https://www.youtube.com/watch?v=video_id_is_here`.
 
-### Kick
-Set your Kick username here.
+### [Kick](../wiki/Integrations#kick)
 
 ### Chaturbate
 To use Chaturbate, you'll need to generate an authorization token for VNyan that has rights to the Events API. You can do this by clicking the *Generate Auth Token* found in VNyan or [here](https://chaturbate.com/auth/login/?next=/statsapi/authtoken/). Paste the whole Token URL into the respective field. 
