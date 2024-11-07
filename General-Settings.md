@@ -11,18 +11,7 @@ Unless otherwise specified, you should assume that all tracking layers are blend
 
 ### [Leap Motion Tracking](../wiki/Tracking-Layers#leap-motion-tracking)
 
-### VMC Layers
-VNyan can take in four simultaneous VMC layers that you can use to bring in tracking from external sources.
-
-#### VMC Tracker Mapping
-Allows you to bind tracker names received through VMC-protocol to 32 different VNyan Tracker slots. The tracker slots can then be used with Props.
-
-To use this feature your tracker needs to be able to send Tracker transforms through VMC-protocol. The VMC-addresses used are:
-- `/VMC/Ext/Tra/Pos`
-- `/VMC/Ext/Con/Pos`
-- `/VMC/Ext/Hmd/Pos`
-
-To see a list of your tracker names, load up your avatar and connect VMC-tracking. Then open the Monitor-window and scroll to the bottom to find the VMC Tracker list.
+### [VMC Layers](../wiki/Tracking-Layers#vmc-layers)
 
 ## Tracking Effects
 
