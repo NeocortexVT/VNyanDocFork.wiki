@@ -26,8 +26,7 @@ Various settings for VNyan display and performance
 
 ### [Window Size](../wiki/Graphics#window-size)
 
-### Graphics Settings
-Allows you to set Anti-aliasing, SMAA, and limit the FPS. Some timing within VNyan can depend on the FPS you set, and setting an FPS too high can reduce performance in other games and programs, so it's recommended you set the FPS to 60 here.
+### [Graphics Settings](../wiki/Graphics#graphics-settings)
 
 ### UI Settings
 UI Scale multiplier, colour themes, and a toggle for showing the hotkey help at the bottom left of the screen. You can also create and load your own custom themes to use with VNyan by saving them under `vnyan/Themes`. Refer to the included theme JSON files as a reference.
