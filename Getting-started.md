@@ -22,7 +22,6 @@ When you first open VNyan, you will be greeted by a startup wizard.
 If VNyan was installed through the Itch App, to update, simply open the Itch App, navigate to the [VNyan page](https://suvidriel.itch.io/vnyan), and press Update in the lower right corner. Make sure that the itch.io app updates VNyan into the same installation folder rather than making new folders. 
 
 To update a manual install of VNyan, download the latest version, extract the archive and put it in your pre-existing install folder with replacement.
-
 ## 
 
 If items or plugins are missing after installing a new version, it is possible that you are running VNyan from a different folder as before. Try to find your previous install folder for VNyan and run `VNyan.exe` from there. 
