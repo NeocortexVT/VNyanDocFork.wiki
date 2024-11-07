@@ -7,16 +7,15 @@ Alternatively, VNyan can be installed manually. Download the VNyan .zip folder a
 ### Running VNyan normally
 If VNyan is installed through the Itch App, it can be ran by pressing the Play button in the bottom right on VNyan's Itch page. VNyan can also be launched by opening the `VNyan.exe` file in the install folder without opening the Itch App. Using `VNyan.exe`, Vnyan can also be launched in administrator mode. Running VNyan through the Itch App requires your install be up-to-date.
 
+When you first open VNyan, you will be greeted by a startup wizard.
+<!-- NEEDS EXPANDING -->
+
 ### GPU Priority Mode
 If you experience lag with VNyan, you can start it in GPU Priority mode. There is a cmd file `VNyan_GPUPriority.cmd` that you can run instead of VNyan.exe which will open using this setting. This will also run VNyan with Administrator privileges.
 
 Alternatively, you can create a shortcut for VNyan.exe and put `-gpu` at the end of the Target line (after `<InstallFolder>\vnyan\VNyan.exe`). Just make sure to also set VNyan to run with Admin privileges.
 
 <!--"Note that due to how Windows admin mode works, the Hotkey node will not be able to read keyboard inputs when VNyan is out of focus. You will still be able to use Websocket triggers and those can be set up in place of hotkeys." IS THIS TRUE? IT WORKS FINE ON MY PC-->
-
-## Startup 
-When you first open VNyan, you will be greeted by a startup wizard.
-<!-- NEEDS EXPANDING -->
 
 ## Updating VNyan
 If VNyan was installed through the Itch App, to update, simply open the Itch App, navigate to the [VNyan page](https://suvidriel.itch.io/vnyan), and press Update in the lower right corner. Make sure that the itch.io app updates VNyan into the same installation folder rather than making new folders. 
