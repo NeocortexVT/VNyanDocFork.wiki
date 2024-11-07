@@ -23,7 +23,7 @@ If VNyan was installed through the Itch App, to update, simply open the Itch App
 
 To update a manual install of VNyan, download the latest version, extract the archive and put it in your pre-existing install folder with replacement.
 
-***
+## 
 
 If items or plugins are missing after installing a new version, it is possible that you are running VNyan from a different folder as before. Try to find your previous install folder for VNyan and run `VNyan.exe` from there. 
 
