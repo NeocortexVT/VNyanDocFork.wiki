@@ -59,9 +59,7 @@ Volume sliders for the program as a whole, the built-in Bonk effect, and the bui
 ## [[Integrations|Integrations]]
 Settings for the various service integrations available for VNyan. To connect to these services, you will first need to click the corresponding login buttons in the top left of VNyan's UI.
 
-### Twitch
-- **Settings** - Sets whether you want emotes used in chat to drop in your VNyan world around your avatar. You can specify if you'd like to whitelist/allow a selection of emotes to drop here.
-- **Redeems** - Interface for creating Channel Point Redemptions right within VNyan. Creating your redemptions in VNyan allows for a bit more control over them within VNyan.
+### [Twitch](../wiki/Integrations#twitch)
 
 ### Youtube
 To use the Youtube integration, you'll need to specify the Channel ID (or your current live video's ID). The Channel ID is a cryptic looking number you can find by going to your Youtube channel. It'll show up in the URL. For example, `https://www.youtube.com/channel/channel_id_is_here`
