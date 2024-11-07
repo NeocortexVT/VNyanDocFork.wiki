@@ -6,6 +6,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ### [Installation](../wiki/Getting-started#installation)
 ### [Running VNyan](../wiki/Getting-started#running-vnyan)
 -[Running VNyan Normally](../wiki/Getting-started#running-vnyan-normally)
+-
 <!-- ## [[Getting Started|Getting Started]] -->
 ### [[Expressions, Colliders, Pendulums & Props|Expressions-Colliders-Pendulums-Props]]
 ### [[Settings]]
