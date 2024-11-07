@@ -14,6 +14,10 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ## [[General Settings|General Settings]]
 ### [[Tracking Layers|Tracking Layers]]
 ### [[Tracking Effects|Tracking Effects]]
+### [[Graphics|Graphics]]
+### [[Audio|Audio]]
+### [[Miscellaneous|Miscellaneous]]
+### [[Integrations|Integrations]]
 
 ### [[Expressions, Colliders, Pendulums & Props|Expressions-Colliders-Pendulums-Props]]
 
