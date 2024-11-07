@@ -67,8 +67,7 @@ Alternative, you can use a Video ID. This ID can also be found from the URL: `ht
 
 ### [Kick](../wiki/Integrations#kick)
 
-### Chaturbate
-To use Chaturbate, you'll need to generate an authorization token for VNyan that has rights to the Events API. You can do this by clicking the *Generate Auth Token* found in VNyan or [here](https://chaturbate.com/auth/login/?next=/statsapi/authtoken/). Paste the whole Token URL into the respective field. 
+### [Chaturbate](../wiki/Integrations#chaturbate)
 
 ### Lovense
 VNyan supports commanding your toy using Lovense Game Mode. For this you'll need to turn on Game Mode in the Lovense Remove app on your phone. Both your PC and the Lovense Remote need to be on the same LAN for this to work.
