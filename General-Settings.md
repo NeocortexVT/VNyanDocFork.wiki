@@ -41,8 +41,7 @@ Volume sliders for the program as a whole, the built-in Bonk effect, and the bui
 
 ### [AudioLink Input](../wiki/Audio#audiolink-input)
 
-### Lip Sync Input
-Audio device to use for lip syncing, with Gain and Smoothing sliders. VNyan supports the base viseme blendshapes for `A`, `I`, `U`, `E`, and `O`, as well as the expanded visemes for `SIL`, `CH`,`DD`,`FF`,`KK`,`NN`,`PP`,`RR`,`SS`, and `TH`.
+### [Lip Sync Input](../wiki/Audio#lip-sync-input)
 
 ## [[Miscellaneous|Miscellaneous]]
 ### Camera Settings
