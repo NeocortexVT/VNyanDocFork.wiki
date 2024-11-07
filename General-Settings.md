@@ -9,12 +9,7 @@ Unless otherwise specified, you should assume that all tracking layers are blend
 
 ### [ARKit Tracking](../wiki/Tracking-Layers#arkit-tracking)
 
-### Leap Motion Tracking
-VNyan supports hand and arm tracking through Leap Motion. Make sure you have the latest firmware for your device as VNyan requires at least the Gemini version of the Leap Motion Service.
-
-For the best results with Leap Motion, it's recommended that you turn on the Arm Angle Setting to have your arms fall to the sides when tracking is lost - even when using Arm Sway.
-- Hand Speed sliders apply a smoothing transition between when tracking is lost and found.
-- Mirror Hands reverses the tracking between your left and right arms. Note that this will not be reflected in the Leap Motion nodes nor the builtin hand gesture parameters.
+### [Leap Motion Tracking](../wiki/Tracking-Layers#leap-motion-tracking)
 
 ### VMC Layers
 VNyan can take in four simultaneous VMC layers that you can use to bring in tracking from external sources.
