@@ -33,6 +33,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [AudioLink Input](../wiki/Audio#audiolink-input)
 - [Lip Sync Input](../wiki/Audio#lip-sync-input)
 ### [[Miscellaneous|Miscellaneous]]
+- [Camera Settings](../wiki/Miscellaneous#camera-settings)
 ### [[Integrations|Integrations]]
 
 ## Features
