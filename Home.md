@@ -30,6 +30,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [NDI Sender](../wiki/Graphics#ndi-sender)
 - [Virtual Web Camera](../wiki/Graphics#virtual-web-camera)
 ### [[Audio|Audio]]
+- [AudioLink Input](../wiki/Audio#audiolink-input)
 ### [[Miscellaneous|Miscellaneous]]
 ### [[Integrations|Integrations]]
 
