@@ -9,6 +9,8 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [GPU Priority Mode](../wiki/Getting-started#gpu-priority-mode)
 ### [Updating VNyan](../wiki/Getting-started#updating-vnyan)
 ### [File System](../wiki/Getting-started#file-system)
+### [Automatic Backups](../wiki/Getting-started#automatic-backups)
+
 <!-- ## [[Getting Started|Getting Started]] -->
 ### [[Expressions, Colliders, Pendulums & Props|Expressions-Colliders-Pendulums-Props]]
 ### [[Settings]]
