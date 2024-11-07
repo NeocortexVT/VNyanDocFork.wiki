@@ -37,6 +37,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [Position Settings](../wiki/Miscellaneous#position-settings)
 - [Springbone Wind Settings](../wiki/Miscellaneous#springbone-wind-settings)
 - [Websockets](../wiki/Miscellaneous#websockets)
+- [OSC Receiver Port](../wiki/Miscellaneous#osc-receiver-port)
 ### [[Integrations|Integrations]]
 
 ## Features
