@@ -23,6 +23,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [Breathing Motion](../wiki/Tracking-Effects#breathing-motion)
 - [Arm Sway](../wiki/Tracking-Effects#arm-sway)
 ### [[Graphics|Graphics]]
+- [Window Size](../wiki/Graphics#window-size)
 ### [[Audio|Audio]]
 ### [[Miscellaneous|Miscellaneous]]
 ### [[Integrations|Integrations]]
