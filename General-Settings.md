@@ -30,8 +30,7 @@ Various settings for VNyan display and performance
 
 ### [UI Settings](../wiki/Graphics#ui-settings)
 
-### Spout2 Sender
-VNyan supports sending a clean and resource-light Spout2 feed that can be captured in other programs like OBS
+### [Spout2 Sender](../wiki/Graphics#spout2-sender)
 
 ### NDI Sender
 VNyan supports NDI and tools or programs based on the NDI protocol (like MultiV)
