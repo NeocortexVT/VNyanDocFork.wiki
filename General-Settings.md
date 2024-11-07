@@ -46,11 +46,7 @@ Volume sliders for the program as a whole, the built-in Bonk effect, and the bui
 ## [[Miscellaneous|Miscellaneous]]
 ### [Camera Settings](../wiki/Miscellaneous#camera-settings)
 
-### Position Settings
-Allows you to change and move your avatar's position independent from the camera.
-- **Gizmo Mode** - Reveals either a move or rotate gizmo that you can use to position your avatar. This will be visible in video capture of VNyan, so be sure to turn this off afterwards.
-- **Position Slot** - Allows saving up to 70 different avatar positions. First select the position slot you want to set and enter a name for it. Once your avatar is positioned how you like it, press *Save Current*.
-- **Load Pos** - Loads the currently selected avatar position.
+### [Position Settings](../wiki/Miscellaneous#position-settings)
 
 ### Springbone Wind Settings
 
