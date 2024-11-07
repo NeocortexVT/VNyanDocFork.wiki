@@ -44,7 +44,8 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [Youtube](../wiki/Integrations#youtube)
 - [Kick](../wiki/Integrations#kick)
 - [Chaturbate](../wiki/Integrations#chaturbate)
-
+- [Lovense](../wiki/Integrations#lovense)
+***
 ## Features
 ### [[Expressions, Colliders, Pendulums & Props|Expressions-Colliders-Pendulums-Props]]
 
