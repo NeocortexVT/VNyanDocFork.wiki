@@ -19,6 +19,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [Leap Motion Tracking](../wiki/Tracking-Layers#leap-motion-tracking)
 - [VMC Layers](../wiki/Tracking-Layers#vmc-layers)
 ### [[Tracking Effects|Tracking Effects]]
+- [Expressive Body Tilt](../wiki/Tracking-Effects#expressive-body-tilt)
 ### [[Graphics|Graphics]]
 ### [[Audio|Audio]]
 ### [[Miscellaneous|Miscellaneous]]
