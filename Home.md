@@ -40,6 +40,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [OSC Receiver Port](../wiki/Miscellaneous#osc-receiver-port)
 - [Additional Settings](../wiki/Miscellaneous#additional-settings)
 ### [[Integrations|Integrations]]
+- [Twitch](../wiki/Integrations#twitch)
 
 ## Features
 ### [[Expressions, Colliders, Pendulums & Props|Expressions-Colliders-Pendulums-Props]]
