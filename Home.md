@@ -10,7 +10,9 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ### [Updating VNyan](../wiki/Getting-started#updating-vnyan)
 ### [File System](../wiki/Getting-started#file-system)
 ### [Automatic Backups](../wiki/Getting-started#automatic-backups)
+
 ***
+
 ## [[General Settings|General Settings]]
 ### [[Tracking Layers|Tracking Layers]]
 - [Base Layer](../wiki/Tracking-Layers#base-layer)
@@ -45,14 +47,18 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [Kick](../wiki/Integrations#kick)
 - [Chaturbate](../wiki/Integrations#chaturbate)
 - [Lovense](../wiki/Integrations#lovense)
+
 ***
+
 ## [[Features|Features]]
 ### [Props](../wiki/Features#props)
 ### [Pendulum Chains](../wiki/Features#pendulum-chains)
 ### [Spring Bones](../wiki/Features#spring-bones)
 ### [Expressions](../wiki/Features#expressions)
 ### [Colliders](../wiki/Features#colliders)
-### [[Gestures|Gestures]]
+### [Gestures](../wiki/Features#gestures)
+
+***
 
 ## [[Nodes & Graphs|Node Graphs]]
 ### [[Action Nodes]]
