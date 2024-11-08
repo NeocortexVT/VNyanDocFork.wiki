@@ -111,8 +111,8 @@
 
 </summary>
 
-### [[External Connections|how%u2010to#external-connections]]
-### [[Examples|how%u2010to#example-graphs]]
+### [[External Connections|how-to#external-connections]]
+### [[Examples|how-to#example-graphs]]
 
 </details>
 
