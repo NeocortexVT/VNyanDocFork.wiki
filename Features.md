@@ -17,7 +17,7 @@ There are also settings specific for the placement of food items here.
 
 ## Gestures
 Gestures were introduced in VNyan 1.4.4.
-
+***
 # Model Modifications
 
 ## Props
