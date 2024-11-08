@@ -14,9 +14,9 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ***
 
 ## [[General Settings|General Settings]]
-## [[Tracking Layers|Tracking Layers]] <details open>
+### [[Tracking Layers|Tracking Layers]] <details open>
 
-<summary></summary>
+<summary> </summary>
 
 - [[Base Layer|Tracking-Layers#base-layer]]
 - [[Webcam Tracking|Tracking-Layers#web-camera-tracking]]
