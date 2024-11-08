@@ -17,16 +17,18 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ***
 
 ## [[General Settings|General Settings]]
-### [[Tracking Layers|Tracking Layers]]
-- [[Base Layer|Tracking-Layers#base-layer]]
-- [[Webcam Tracking|Tracking-Layers#web-camera-tracking]]
-- [[ARKit Tracking|Tracking-Layers#arkit-tracking]]
-- [[Leap Motion Tracking|Tracking-Layers#leap-motion-tracking]]
-- [[VMC Layers|Tracking-Layers#vmc-layers]]
-### [[Tracking Effects|Tracking Effects]]
-- [[Expressive Body Tilt|Tracking-Effects#expressive-body-tilt]]
-- [[Breathing Motion|Tracking-Effects#breathing-motion]]
-- [[Arm Sway|Tracking-Effects#arm-sway]]
+
+| [[Tracking Layers|Tracking Layers]] | [[Tracking Effects|Tracking Effects]] |
+| --- | --- |
+| [[Base Layer|Tracking-Layers#base-layer]] | [[Expressive Body Tilt|Tracking-Effects#expressive-body-tilt]] |
+| [[Webcam Tracking|Tracking-Layers#web-camera-tracking]] | [[Breathing Motion|Tracking-Effects#breathing-motion]] |
+| [[ARKit Tracking|Tracking-Layers#arkit-tracking]] | [[Arm Sway|Tracking-Effects#arm-sway]] |
+| [[Leap Motion Tracking|Tracking-Layers#leap-motion-tracking]] | --- |
+| [[VMC Layers|Tracking-Layers#vmc-layers]] | --- |
+
+
+
+
 ### [[Graphics|Graphics]]
 - [[Window Size|Graphics#window-size]]
 - [[Graphics Settings|Graphics#graphics-settings]]
