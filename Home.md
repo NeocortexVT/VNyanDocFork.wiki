@@ -117,6 +117,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - Other
 
 ## [[How-to Guides|how-to]]
+### [[Useful Node Configurations|how-to#useful-node-configurations]]
 ### [[External Connections|how-to#external-connections]]
 ### [[Examples|how-to#example-graphs]]
 ## [[FAQ]]
