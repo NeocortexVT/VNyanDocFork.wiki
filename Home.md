@@ -106,8 +106,8 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ## [[VNyan SDK]]
 
 ## [[Plugins]]
-### [[Creating Plugins|Plugins#plugin-system-features]]
-### [[VNyan Plugin Interface|Plugins#creating-plugins-or-mods]]
+### [[Creating Plugins|Plugins#Plugins#creating-plugins-or-mods]]
+### [[VNyan Plugin Interface]]
 ### [[Example Plugin|Plugins#example-plugin]]
 
 ***
