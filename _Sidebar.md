@@ -7,7 +7,7 @@
 ### [[Running VNyan|Getting-started#running-vnyan]]
 ### [[Updating VNyan|Getting-started#updating-vnyan]]
 ### [[File System|Getting-started#file-system]]
-
+***
 ## [[General Settings|General Settings]]
 ## [[Features|Features]]
 
