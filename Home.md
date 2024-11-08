@@ -47,13 +47,12 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [Lovense](../wiki/Integrations#lovense)
 ***
 ## [[Features|Features]]
+### [Props](../wiki/Features#props)
+### [Pendulums](../wiki/Features#pendulum-chains)
+### [[Spring Bones|Spring Bones]]
 ### [[Expressions, Colliders, Pendulums & Props|Expressions-Colliders-Pendulums-Props]]
 ### [Colliders](../wiki/Features#colliders)
 ### [[Gestures|Gestures]]
-### [Props](../wiki/Features#props)
-### [[Pendulums|Pendulums]]
-### [[Spring Bones|Spring Bones]]
-
 
 ## [[Nodes & Graphs|Node Graphs]]
 ### [[Action Nodes]]
