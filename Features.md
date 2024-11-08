@@ -1,3 +1,4 @@
+# Special Settings
 ## Expressions
 VNyan's Expression menu allows you to create Blendshape rulesets or conditions to trigger or control other blendshapes. For instance, if you want a "laughter" expression to activate when both your eyes are closed and your mouth is smiling and open, you could set an expression that does this.
 
@@ -13,6 +14,30 @@ VNyan has a few built-in colliders that are mainly used for interactions within 
 These colliders might impact other elements on your model if they interact with other colliders in the world, such as particle emitters. For particle emitters, if they are set to collide with only the default setting and nothing else, then they will not interact with VNyan's built-in colliders.
 
 There are also settings specific for the placement of food items here.
+
+## Gestures
+Gestures were introduced in VNyan 1.4.4.
+
+# Model Modifications
+
+## Props
+VNyan has a system for placing props on your model that you can access from the side menu. There are a few types of props you can add: *.png* images, *.gif* animated images, *vnyan props*, *Spout2* sources, Text, and browser sources.
+
+### VNyan Prop object
+VNyan has it's own package bundle for props that can be made in unity using the VNyan SDK. These will have the extension `.vnprop`. Props can have different animators such as Dynamic Bones, particle effects, custom shaders and more.
+
+VNyan Prop objects can be linked to different parameters to control or change them. These would be set in Unity when creating the prop object. For example, you could link animations in the prop to different parameter values. In VNyan, by setting or changing the specified parameter value, this would effect the prop.
+
+### Spout2 prop
+You can load Spout2 sources as props, allowing you to bring in any source that can send Spout2. This could be other instances of VNyan, or a Live2D model from VTube Studio.
+
+You could also use the [Spout2 Plugin for OBS](https://github.com/Off-World-Live/obs-spout2-plugin) to send sources in OBS to VNyan. For example, you could add the FugiTech Reactive discord app by first bringing it into OBS, and then sending it to VNyan as a Spout2 prop.
+
+### Text prop
+You can add simple text linked to your model or the environment. The Text field can be a text *<parameter>/*, allowing you to dynamically change the text displayed using graphs. The font cannot be changed; if you wish to use a different font, it would be better to create your own text vnyan prop in Unity.
+
+### Browser prop
+You can load a website or local html file as a browser prop. This could be used to bring twitch chat or different overlays into your VNyan environment. There is no support for interacting with the browser, so you will not be able to click or navigate within the website itself. If a website requires login or authentication this won't work either.
 
 ## Pendulum Chains
 VNyan features a Pendulum chain physics system. These can be used to create things like eye wobbles, flowy arm or rig movements, or more!
@@ -44,21 +69,5 @@ These four sliders controls the physical motion of your pendulum chain. Here are
 ### Import/Export
 You can export your chain with the *Export Chain* button, and import chains with the *Import Chain* button. Chains are stored as a `.vnchain` file. Importing a new chain will not replace existing chains, and instead add to the list.
 
-## Props
-VNyan has a system for placing props on your model that you can access from the side menu. There are a few types of props you can add: *.png* images, *.gif* animated images, *vnyan props*, *Spout2* sources, Text, and browser sources.
-
-### VNyan Prop object
-VNyan has it's own package bundle for props that can be made in unity using the VNyan SDK. These will have the extension `.vnprop`. Props can have different animators such as Dynamic Bones, particle effects, custom shaders and more.
-
-VNyan Prop objects can be linked to different parameters to control or change them. These would be set in Unity when creating the prop object. For example, you could link animations in the prop to different parameter values. In VNyan, by setting or changing the specified parameter value, this would effect the prop.
-
-### Spout2 prop
-You can load Spout2 sources as props, allowing you to bring in any source that can send Spout2. This could be other instances of VNyan, or a Live2D model from VTube Studio.
-
-You could also use the [Spout2 Plugin for OBS](https://github.com/Off-World-Live/obs-spout2-plugin) to send sources in OBS to VNyan. For example, you could add the FugiTech Reactive discord app by first bringing it into OBS, and then sending it to VNyan as a Spout2 prop.
-
-### Text prop
-You can add simple text linked to your model or the environment. The Text field can be a text *<parameter>/*, allowing you to dynamically change the text displayed using graphs. The font cannot be changed; if you wish to use a different font, it would be better to create your own text vnyan prop in Unity.
-
-### Browser prop
-You can load a website or local html file as a browser prop. This could be used to bring twitch chat or different overlays into your VNyan environment. There is no support for interacting with the browser, so you will not be able to click or navigate within the website itself. If a website requires login or authentication this won't work either.
+## Spring Bones
+Spring bones were added in VNyan 1.4.5.
