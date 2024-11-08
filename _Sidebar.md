@@ -66,9 +66,19 @@
 ## [[Plugins]]
 ## [[Community Resources]]
 
+<details>
+
+<summary>
+
 ## [[How to Guides|how-to]]
+
+</summary>
+
 ### [[External Connections|how-to#external-connections]]
 ### [[Examples|how-to#example-graphs]]
+
+</details>
+
 ## [[FAQ]]
 
 ## [[Release Notes]]
