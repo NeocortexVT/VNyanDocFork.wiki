@@ -5,80 +5,63 @@ VNyan has many layers of animation that are blended and added to your model. Fro
 
 Unless otherwise specified, you should assume that all tracking layers are blended after the base layer. Some exceptions to this are the PoseLayer which applies between tracking and the Additive Bone Rotation nodes, and the Pose and Animation systems which can be set to apply the Leap Motion tracking afterwards.
 
-### [Base Layer](../wiki/Tracking-Layers#base-layer)
+Available tracking layers:
 
-### [Web Camera Tracking](../wiki/Tracking-Layers#web-camera-tracking)
-
-### [ARKit Tracking](../wiki/Tracking-Layers#arkit-tracking)
-
-### [Leap Motion Tracking](../wiki/Tracking-Layers#leap-motion-tracking)
-
-### [VMC Layers](../wiki/Tracking-Layers#vmc-layers)
+- [[Base Layer|Tracking-Layers#base-layer]]
+- [[Web Camera Tracking|Tracking-Layers#web-camera-tracking]]
+- [[ARKit Tracking|Tracking-Layers#arkit-tracking]]
+- [[Leap Motion Tracking|Tracking-Layers#leap-motion-tracking]]
+- [[VMC Layers|Tracking-Layers#vmc-layers]]
 
 ***
 
 ## [[Tracking Effects|Tracking Effects]]
 
-### [Expressive Body Tilt](../wiki/Tracking-Effects#expressive-body-tilt)
-
-### [Breathing Motion](../wiki/Tracking-Effects#breathing-motion)
-
-### [Arm Sway](../wiki/Tracking-Effects#arm-sway)
+Available Tracking Effects:
+- [[Expressive Body Tilt|Tracking-Effects#expressive-body-tilt]]
+- [[Breathing Motion|Tracking-Effects#breathing-motion]]
+- [[Arm Sway|Tracking-Effects#arm-sway]]
 
 ***
 
 ## [[Graphics|Graphics]]
 Various settings for VNyan display and performance
 
-### [Window Size](../wiki/Graphics#window-size)
-
-### [Graphics Settings](../wiki/Graphics#graphics-settings)
-
-### [UI Settings](../wiki/Graphics#ui-settings)
-
-### [Spout2 Sender](../wiki/Graphics#spout2-sender)
-
-### [NDI Sender](../wiki/Graphics#ndi-sender)
-
-### [Virtual Web Camera](../wiki/Graphics#virtual-web-camera)
+Graphics settings options:
+- [[Window Size|Graphics#window-size]]
+- [[Graphics Settings|Graphics#graphics-settings]]
+- [[UI Settings|Graphics#ui-settings]]
+- [[Spout2 Sender|Graphics#spout2-sender]]
+- [[NDI Sender|Graphics#ndi-sender]]
+- [[Virtual Web Camera|Graphics#virtual-web-camera]]
 
 ***
 
 ## [[Audio|Audio]]
 Volume sliders for the program as a whole, the built-in Bonk effect, and the built-in Confetti effect.
 
-### [AudioLink Input](../wiki/Audio#audiolink-input)
-
-### [Lip Sync Input](../wiki/Audio#lip-sync-input)
+Audio settings options:
+- [[AudioLink Input|Audio#audiolink-input]]
+- [[Lip Sync Input|Audio#lip-sync-input]]
 
 ***
 
 ## [[Miscellaneous|Miscellaneous]]
-### [Camera Settings](../wiki/Miscellaneous#camera-settings)
-
-### [Position Settings](../wiki/Miscellaneous#position-settings)
-
-### [Springbone Wind Settings](../wiki/Miscellaneous#springbone-wind-settings)
-
-### [Websockets](../wiki/Miscellaneous#websockets)
-
-### [OSC Receiver Port](../wiki/Miscellaneous#osc-receiver-port)
-
-### [Additional Settings](../wiki/Miscellaneous#additional-settings)
+- [[Camera Settings|Miscellaneous#camera-settings]]
+- [[Position Settings|Miscellaneous#position-settings]]
+- [[Springbone Wind Settings|Miscellaneous#springbone-wind-settings]]
+- [[Websockets|Miscellaneous#websockets]]
+- [[OSC Receiver Port|Miscellaneous#osc-receiver-port]]
+- [[Additional Settings|Miscellaneous#additional-settings]]
 
 ***
 
 ## [[Integrations|Integrations]]
 Settings for the various service integrations available for VNyan. To connect to these services, you will first need to click the corresponding login buttons in the top left of VNyan's UI.
 
-### [Twitch](../wiki/Integrations#twitch)
-
-### [Youtube](../wiki/Integrations#youtube)
-
-Alternative, you can use a Video ID. This ID can also be found from the URL: `https://www.youtube.com/watch?v=video_id_is_here`.
-
-### [Kick](../wiki/Integrations#kick)
-
-### [Chaturbate](../wiki/Integrations#chaturbate)
-
-### [Lovense](../wiki/Integrations#lovense)
+Integration options:
+- [[Twitch|Integrations#twitch]]
+- [[Youtube|Integrations#youtube]]; Alternative, you can use a Video ID. This ID can also be found from the URL: `https://www.youtube.com/watch?v=video_id_is_here`.
+- [[Kick|Integrations#kick]]
+- [[Chaturbate|Integrations#chaturbate]]
+- [[Lovense|Integrations#lovense]]
