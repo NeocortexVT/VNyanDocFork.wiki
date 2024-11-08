@@ -8,9 +8,9 @@
 
 
 ## [[Nodes & Graphs|Node Graphs]]
-### [[Action Nodes]]
 ### [[Callback Nodes]]
-### [[Conditional Nodes]]
+### [[Action Nodes]]
+### [[Gateway Nodes]]
 ### [[Value Nodes]]
 ### [[Parameters]]
 
