@@ -116,7 +116,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - Plugins
 - Other
 
-## [[How to Guides|how-to]]
+## [[How-to Guides|how-to]]
 ### [[External Connections|how-to#external-connections]]
 ### [[Examples|how-to#example-graphs]]
 ## [[FAQ]]
