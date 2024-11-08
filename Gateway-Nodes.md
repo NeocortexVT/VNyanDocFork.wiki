@@ -1,4 +1,4 @@
-# Gateway Nodes
+# Internal Filter Nodes
 ## Filter Blendshape
 [[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_blendshapefilter.png|alt=BlendshapeFilterNode]]
 
@@ -43,7 +43,7 @@ There are two comparisons made by this node. First, it checks if Value 1 equals 
 
 With settings 5, 2, 5, and AND, the Logic Filter node would output False. With settings 5, 2, 5, and OR, the Logic Filter node would output true. 
 
-# External Input Filter Nodes
+# External Filter Nodes
 
 ## Filter Volume
 Chooses output socket based on volume of specific input device. If volume is greater than or equal to the Volume value, then first output is chosen. Otherwise, second output is chosen.
