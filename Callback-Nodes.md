@@ -5,8 +5,10 @@ Different Callback nodes receive signals from VNyan internally, from your system
 Types of Callback nodes:
 - [[Local Callbacks|Callback-Nodes#local-callbacks]]
 - [[Twitch Callbacks|Callback-Nodes#twitch-callbacks]]
-- [[Local Callbacks|Callback-Nodes#local-callbacks]]
-- [[Local Callbacks|Callback-Nodes#local-callbacks]]
+- [[Youtube Callbacks|Callback-Nodes#youtube-callbacks]]
+- [[Kick Callbacks|Callback-Nodes#kick-callbacks]]
+- [[Chaturbate Callbacks|Callback-Nodes#chaturbate-callbacks]]
+- [[Other Callbacks|Callback-Nodes#other-callbacks]]
 
 # Local Callbacks
 Local callbacks are callbacks originating from your own system, like hotkeys, your motion tracking system, or VNyan's trigger system.
