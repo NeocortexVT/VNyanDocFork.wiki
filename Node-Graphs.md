@@ -26,3 +26,11 @@ You can connect multiple wires to each socket. The order that nodes are wired in
 
 ## [[Parameters|Parameters]]
 Most node input fields are able to take in parameters. For text fields (like parameter or blendshape names), use text parameters with angled brackets like this: `<parameter>`. You can also combine text strings with parameters within text fields (for example, if you wanted the id to be `object[parameter]`). For number fields, use number parameters with square brackets like this: `[parameter]`.
+
+### More Info
+- [[Parameter Types|Parameters#parameters-types]]
+- [[Data Types|Parameters#data-types]]
+- [[Converting Parameters|Parameters#converting-parameters]]
+- [[Built-in Parameters|Parameters#built-in-parameters]]
+- [[OSC Parameters|Parameters#osc-parameters]]
+- [[Hand Gestures|Parameters#hand-gestures]]
