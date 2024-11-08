@@ -108,13 +108,13 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ## [[Community Resources]]
 ### [[Video Tutorials|Community-Resources#video-tutorials]]
 ### [[Community Resources|Community-Resources#community-resources]]
-- Live2D Effects
-- Mouse Tracked Movement
-- Avatar Animations
-- Props
-- Worlds
-- Plugins
-- Other
+- [[Live 2D-style effects|Community-Resources#live-2d-style-effects]]
+- [[Mouse Tracked Movement|Community-Resources#mouse-tracked-movement]]
+- [[Avatar Animations|Community-Resources#avatar-animations]]
+- [[Props|Community-Resources#props]]
+- [[Worlds|Community-Resources#worlds]]
+- [[Plugins|Community-Resources#plugins]]
+- [[Other|Community-Resources#other]]
 
 ## [[How-to Guides|how-to]]
 ### [[Useful Node Configurations|how-to#useful-node-configurations]]
