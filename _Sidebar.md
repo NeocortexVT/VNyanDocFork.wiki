@@ -27,15 +27,14 @@
 ### [[Gateway Nodes]]
 ### [[Value Nodes]]
 ### [[Parameters]]
+***
+## [[VNyan SDK]]
+## [[Plugins]]
+## [[Community Resources]]
 
 ## [[How to Guides|how-to]]
 ### [[External Connections|how-to#external-connections]]
 ### [[Examples|how-to#example-graphs]]
 ## [[FAQ]]
-
-## [[VNyan SDK]]
-
-## [[Community Resources]]
-## [[Plugins]]
 
 ## [[Release Notes]]
