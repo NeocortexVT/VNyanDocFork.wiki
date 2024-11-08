@@ -2,7 +2,7 @@
 
 # [[VNyan Wiki|Home]]
 
-[[Getting Started|Getting Started]]
+## [[Getting Started|Getting Started]]
 <details>
 ### [[Installation|Getting-started#installation]]
 ### [[Running VNyan|Getting-started#running-vnyan]]
