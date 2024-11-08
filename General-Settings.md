@@ -1,3 +1,5 @@
+VNyan's general settings can be found under `Menu > Settings` in the top right of your VNyan window. In the settings menu, you will find various options to configure your tracking, video and audio settings, service integrations, and more.
+
 ## [[Tracking Layers|Tracking Layers]]
 VNyan has many layers of animation that are blended and added to your model. From the initial base layer, there are separate layers for each type of tracking (Web Camera, ARKit, Leap Motion, and four VMC layers), the pose system, the animation system, the PoseLayer (used by the Expressive Body Tilt and other plugins), and the Additive Bone Rotation nodes. 
 
