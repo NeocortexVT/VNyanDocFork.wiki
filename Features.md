@@ -51,8 +51,10 @@ You can export your chain with the *Export Chain* button, and import chains with
 
 ## Spring Bones
 Spring bones were added in VNyan 1.4.5.
+
 ***
-# Special Settings
+
+# Model Settings
 ## Expressions
 VNyan's Expression menu allows you to create Blendshape rulesets or conditions to trigger or control other blendshapes. For instance, if you want a "laughter" expression to activate when both your eyes are closed and your mouth is smiling and open, you could set an expression that does this.
 
