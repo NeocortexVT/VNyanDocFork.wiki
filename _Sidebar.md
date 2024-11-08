@@ -1,14 +1,14 @@
 <!--![VNyan Logo](https://github.com/Suvidriel/VNyanDoc/blob/main/images/vnyan.png)-->
 
 # [[VNyan Wiki|Home]]
-<abc>
+<details>
 <summary>## [[Getting Started|Getting Started]]</summary>
 ## [[Getting Started|Getting Started]]
 ### [[Installation|Getting-started#installation]]
 ### [[Running VNyan|Getting-started#running-vnyan]]
 ### [[Updating VNyan|Getting-started#updating-vnyan]]
 ### [[File System|Getting-started#file-system]]
-<abc>
+</details>
 ## [[General Settings|General Settings]]
 ## [[Features|Features]]
 
