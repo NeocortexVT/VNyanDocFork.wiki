@@ -64,6 +64,12 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 
 ## [[Nodes & Graphs|Node Graphs]]
 ### [[Callback Nodes]]
+- [[Local Callbacks|Callback-Nodes#local-callbacks]]
+- [[Twitch Callbacks|Callback-Nodes#twitch-callbacks]]
+- [[Youtube Callbacks|Callback-Nodes#youtube-callbacks]]
+- [[Kick Callbacks|Callback-Nodes#kick-callbacks]]
+- [[Chaturbate Callbacks|Callback-Nodes#chaturbate-callbacks]]
+- [[Other Callbacks|Callback-Nodes#other-callbacks]]
 ### [[Action Nodes]]
 - [[Actions Triggers|Action-Nodes#action-triggers]]
 - [[File Loading|Action-Nodes#file-loading]]
