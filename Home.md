@@ -3,10 +3,11 @@ VNyan is the most Feature-Rich, Free 3D VTuber application for bringing your VTu
 
 It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, and Pulsoid, and offers an easy-to-use, Node Graph-based interface for designing anything from simple chat interaction to more sophisticated events. Using VNyan's plugin interface, only your imagination is the limit.
 
-**This wiki contains everything needed to get started. If you have any further questions, want to share your creations, or are looking to meet other VNyan users, please join [our Discord](https://discord.gg/e2PZfNn).**
+**Below you will find a full overview of VNyan's features. If you have any further questions, want to share your creations, or are looking to meet other VNyan users, please join [our Discord](https://discord.gg/e2PZfNn).**
+
+*This wiki was last updated on 10 Apr 2024*
 
 ## [[Getting Started|Getting Started]]
-This section details different methods of installing, running and updating VNyan, and VNyan's config files.
 ### [[Installation|Getting-started#installation]]
 ### [[Running VNyan|Getting-started#running-vnyan]]
 - [[Running VNyan Normally|Getting-started#running-vnyan-normally]]
