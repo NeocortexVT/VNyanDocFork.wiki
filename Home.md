@@ -48,7 +48,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ***
 ## [[Features|Features]]
 ### [[Expressions, Colliders, Pendulums & Props|Expressions-Colliders-Pendulums-Props]]
-### [[Colliders|../wiki/Features#colliders]]
+### [Colliders](../wiki/Features#colliders)
 ### [[Gestures|Gestures]]
 ### [[Props|Props]]
 ### [[Pendulums|Pendulums]]
