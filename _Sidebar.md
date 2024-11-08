@@ -16,27 +16,52 @@
 
 </details>
 
-***
+<details>
+
+<summary>
+
 ## [[General Settings|General Settings]]
+
+</summary>
+
 ### [[Tracking Layers|Tracking Layers]]
 ### [[Tracking Effects|Tracking Effects]]
 ### [[Graphics|Graphics]]
 ### [[Audio|Audio]]
 ### [[Miscellaneous|Miscellaneous]]
 ### [[Integrations|Integrations]]
-***
+
+</details>
+
+<details>
+
+<summary>
+
 ## [[Features|Features]]
+
+</summary>
+
 ### [[Model Enhancements|Features#model-enhancements]]
 ### [[Model Settings|Features#model-settings]]
-***
+
+</details>
+
+<details>
+
+<summary>
 
 ## [[Nodes & Graphs|Node Graphs]]
+
+</summary>
+
 ### [[Callback Nodes]]
 ### [[Action Nodes]]
 ### [[Gateway Nodes]]
 ### [[Value Nodes]]
 ### [[Parameters]]
-***
+
+</details>
+
 ## [[VNyan SDK]]
 ## [[Plugins]]
 ## [[Community Resources]]
