@@ -93,6 +93,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [[Randomizer Nodes|Gateway-Nodes#randomizer-nodes]]
 - [[Other Nodes|Gateway-Nodes#other-nodes]]
 ### [[Value Nodes]]
+- Placeholder
 ### [[Parameters]]
 
 ***
