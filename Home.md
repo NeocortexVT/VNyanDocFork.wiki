@@ -63,6 +63,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ***
 
 ## [[Nodes & Graphs|Node Graphs]]
+### [[Callback Nodes]]
 ### [[Action Nodes]]
 - [[Actions Triggers|Action-Nodes#action-triggers]]
 - [[File Loading|Action-Nodes#file-loading]]
@@ -80,7 +81,6 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [[Text Parameters|Action-Nodes#text-parameters]]
 - [[Text Arrays|Action-Nodes#text-arrays]]
 - [[Dictionaries|Action-Nodes#dictionaries]]
-### [[Callback Nodes]]
 ### [[Conditional Nodes]]
 ### [[Parameters]]
 
