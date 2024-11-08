@@ -86,6 +86,8 @@
 
 </details>
 
+***
+
 <details>
 
 <summary>
@@ -99,6 +101,8 @@
 
 </details>
 
+***
+
 <details>
 
 <summary>
@@ -111,6 +115,8 @@
 ### [[Examples|how-to#example-graphs]]
 
 </details>
+
+***
 
 ## [[FAQ]]
 
