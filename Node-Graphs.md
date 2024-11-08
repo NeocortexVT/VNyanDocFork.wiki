@@ -14,6 +14,8 @@ You can navigate in graphs by dragging with the middle mouse button, and zooming
 ## Nodes
 Nodes are the main building blocks of VNyan Graphs. They can any number of input sockets and output sockets depending on each node's function. Wires can be drawn between the input and output sockets of other nodes to chain when and how different nodes activate.
 
+ADD SOCKET OVERVIEW
+
 You can connect multiple wires to each socket. The order that nodes are wired into a socket generally dictates the order that the nodes execute. However, this is not always reliable and the order can sometimes change on application restart or when loading the graph (if the order is important for your graph setup, the **Ordered Execution** node should be used).
 
 ### Node Types
