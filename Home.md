@@ -55,6 +55,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [Props](../wiki/Features#props)
 - [Pendulum Chains](../wiki/Features#pendulum-chains)
 - [Spring Bones](../wiki/Features#spring-bones)
+### [Model Settings](../wiki/Features#model-settings)
 - [Expressions](../wiki/Features#expressions)
 - [Colliders](../wiki/Features#colliders)
 - [Gestures](../wiki/Features#gestures)
