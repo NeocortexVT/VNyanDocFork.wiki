@@ -13,6 +13,8 @@ Unless otherwise specified, you should assume that all tracking layers are blend
 
 ### [VMC Layers](../wiki/Tracking-Layers#vmc-layers)
 
+***
+
 ## [[Tracking Effects|Tracking Effects]]
 
 ### [Expressive Body Tilt](../wiki/Tracking-Effects#expressive-body-tilt)
@@ -20,6 +22,8 @@ Unless otherwise specified, you should assume that all tracking layers are blend
 ### [Breathing Motion](../wiki/Tracking-Effects#breathing-motion)
 
 ### [Arm Sway](../wiki/Tracking-Effects#arm-sway)
+
+***
 
 ## [[Graphics|Graphics]]
 Various settings for VNyan display and performance
@@ -36,12 +40,16 @@ Various settings for VNyan display and performance
 
 ### [Virtual Web Camera](../wiki/Graphics#virtual-web-camera)
 
+***
+
 ## [[Audio|Audio]]
 Volume sliders for the program as a whole, the built-in Bonk effect, and the built-in Confetti effect.
 
 ### [AudioLink Input](../wiki/Audio#audiolink-input)
 
 ### [Lip Sync Input](../wiki/Audio#lip-sync-input)
+
+***
 
 ## [[Miscellaneous|Miscellaneous]]
 ### [Camera Settings](../wiki/Miscellaneous#camera-settings)
@@ -55,6 +63,8 @@ Volume sliders for the program as a whole, the built-in Bonk effect, and the bui
 ### [OSC Receiver Port](../wiki/Miscellaneous#osc-receiver-port)
 
 ### [Additional Settings](../wiki/Miscellaneous#additional-settings)
+
+***
 
 ## [[Integrations|Integrations]]
 Settings for the various service integrations available for VNyan. To connect to these services, you will first need to click the corresponding login buttons in the top left of VNyan's UI.
