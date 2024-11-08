@@ -81,7 +81,8 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [[Text Parameters|Action-Nodes#text-parameters]]
 - [[Text Arrays|Action-Nodes#text-arrays]]
 - [[Dictionaries|Action-Nodes#dictionaries]]
-### [[Conditional Nodes]]
+### [[Gateway Nodes]]
+### [[Value Nodes]]
 ### [[Parameters]]
 
 ## [[How to Guides|how-to]]
