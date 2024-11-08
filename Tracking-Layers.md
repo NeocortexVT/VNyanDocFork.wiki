@@ -8,7 +8,7 @@ Unless otherwise specified, you should assume that all tracking layers are blend
 In the Base Layer window, you can apply a default Arm Angle onto the base layer of your model to position your arms out of T-Pose. You can also apply a Root Rotation, which will turn the root of your model if you need to adjust your model's default angle. Arm tracking during vsf-animations can also be toggled here.
 
 ## Web Camera Tracking
-This window lets you configure tracking through your system's webcam. 
+This window lets you configure tracking through your system's webcam. Select your camera device to turn tracking on. You can change the camera settings in case a different mode works better for you. These settings are provided from your device itself, so you will only have what is available to your device.
 
 <details>
 
@@ -43,13 +43,13 @@ This window lets you configure tracking through your system's webcam.
 
 </details>
 
-### Webcam ARKit blendshapes
+**VNyan supports ARKit blendshape and head tracking using your Web Camera.** Using this feature for expression tracking requires that your avatar has all 52 ARKit blendshape clips. Note that *tongueOut* and *cheekPuff* blendshapes are currently not supported this way.
 
-VNyan supports ARKit blendshape and head tracking using your Web Camera. Using this feature for expression tracking requires that your avatar has all 52 ARKit blendshape clips.
+Under Blendshape Adjustment you can modify the weights and transformation curves of ARKit blendshapes. Transformation curves can be adjusted by dragging the purple squares around. Right-clicking adds or removes adjustable points on the curve.
 
-Select your camera device to turn tracking on. You can change the camera settings in case a different mode works better for you. These settings are provided from your device itself, so you will only have what is available to your device.
+Eye movements and blinks can be calibrated under Calibrate Eyes and Blinks. A window will pop up instructing you to look in specific directions before pressing a key to continue. Note that in order to cancel out of the calibration, you will have to close VNyan.
 
-Note that *tongueOut* and *cheekPuff* blendshapes are currently not supported this way.
+# I stopped here
 
 ## ARKit Tracking
 VNyan supports ARKit blendshape and head tracking from most popular phone trackers, such as VTube Studio, MeowFace or iFacialMocap. Using this feature for expression tracking requires that your avatar has the 52 ARKit blendshape clips.
