@@ -4,7 +4,7 @@
 
 ## [[Getting Started|Getting Started]]
 ## [[General Settings|General Settings]]
-### [[Features|Features]]
+## [[Features|Features]]
 
 
 ## [[Nodes & Graphs|Node Graphs]]
