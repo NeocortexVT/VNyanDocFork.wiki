@@ -1,6 +1,6 @@
 For information on how the Node Graph System works, see the [[Node Graphs|Node Graphs]] page.
 
-Action nodes are nodes that perform a specific action. They characteristically consist of a Listener (teal) socket, and optional Variable (red) sockets. The do not have Call (yellow) sockets. They cannot directly activate other nodes (but see [[Trigger Nodes|Action-Nodes#trigger-nodes]]).
+Action nodes are nodes that perform a specific action. They characteristically consist of a Listener (teal) socket, and optional Variable Input (red) sockets. The do not have Call (yellow) sockets. They cannot directly activate other nodes (but see [[Trigger Nodes|Action-Nodes#trigger-nodes]]).
 
 Types of Action Nodes:
 - [[Action Triggers|Action-Nodes#action-triggers]]
