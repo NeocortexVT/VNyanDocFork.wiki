@@ -71,7 +71,21 @@
 ***
 
 ## [[VNyan SDK]]
+
+<details>
+
+<summary>
+
 ## [[Plugins]]
+
+</summary>
+
+### Creating Plugins
+### VNyan Plugin Interface
+### Example Plugin
+
+</details>
+
 ## [[Community Resources]]
 
 <details>
