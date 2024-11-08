@@ -3,13 +3,10 @@
 # [[VNyan Wiki|Home]]
 
 ## [[Getting Started|Getting Started]]
-<details>
-<summary></summary>
-- [[Installation|Getting-started#installation]]
-- [[Running VNyan|Getting-started#running-vnyan]]
-- [[Updating VNyan|Getting-started#updating-vnyan]]
-- [[File System|Getting-started#file-system]]
-</details>
+### [[Installation|Getting-started#installation]]
+### [[Running VNyan|Getting-started#running-vnyan]]
+### [[Updating VNyan|Getting-started#updating-vnyan]]
+### [[File System|Getting-started#file-system]]
 
 ## [[General Settings|General Settings]]
 ## [[Features|Features]]
