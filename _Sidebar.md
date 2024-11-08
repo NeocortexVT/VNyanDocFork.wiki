@@ -5,10 +5,10 @@
 ## [[Getting Started|Getting Started]]
 <details>
 <summary></summary>
-### [[Installation|Getting-started#installation]]
-### [[Running VNyan|Getting-started#running-vnyan]]
-### [[Updating VNyan|Getting-started#updating-vnyan]]
-### [[File System|Getting-started#file-system]]
+- [[Installation|Getting-started#installation]]
+- [[Running VNyan|Getting-started#running-vnyan]]
+- [[Updating VNyan|Getting-started#updating-vnyan]]
+- [[File System|Getting-started#file-system]]
 </details>
 
 ## [[General Settings|General Settings]]
