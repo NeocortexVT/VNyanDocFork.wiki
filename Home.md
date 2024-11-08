@@ -106,6 +106,8 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ***
 
 ## [[Community Resources]]
+### Video Tutorials
+### 
 
 ## [[How to Guides|how-to]]
 ### [[External Connections|how-to#external-connections]]
