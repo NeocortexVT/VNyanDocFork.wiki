@@ -9,6 +9,13 @@
 ### [[File System|Getting-started#file-system]]
 ***
 ## [[General Settings|General Settings]]
+### [[Tracking Layers|Tracking Layers]]
+### [[Tracking Effects|Tracking Effects]]
+### [[Graphics|Graphics]]
+### [[Audio|Audio]]
+### [[Miscellaneous|Miscellaneous]]
+### [[Integrations|Integrations]]
+***
 ## [[Features|Features]]
 
 
