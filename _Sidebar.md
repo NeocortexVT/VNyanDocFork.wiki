@@ -111,6 +111,7 @@
 
 </summary>
 
+### [[Useful Node Configurations|how-to#useful-node-configurations]]
 ### [[External Connections|how-to#external-connections]]
 ### [[Examples|how-to#example-graphs]]
 
