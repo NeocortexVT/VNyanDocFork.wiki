@@ -15,50 +15,50 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 
 ## [[General Settings|General Settings]]
 ### [[Tracking Layers|Tracking Layers]]
-- [Base Layer](../wiki/Tracking-Layers#base-layer)
-- [Webcam Tracking](../wiki/Tracking-Layers#web-camera-tracking)
-- [ARKit Tracking](../wiki/Tracking-Layers#arkit-tracking)
-- [Leap Motion Tracking](../wiki/Tracking-Layers#leap-motion-tracking)
-- [VMC Layers](../wiki/Tracking-Layers#vmc-layers)
+- [[Base Layer|Tracking-Layers#base-layer]]
+- [[Webcam Tracking|Tracking-Layers#web-camera-tracking]]
+- [[ARKit Tracking|Tracking-Layers#arkit-tracking]]
+- [[Leap Motion Tracking|Tracking-Layers#leap-motion-tracking]]
+- [[VMC Layers|Tracking-Layers#vmc-layers]]
 ### [[Tracking Effects|Tracking Effects]]
-- [Expressive Body Tilt](../wiki/Tracking-Effects#expressive-body-tilt)
-- [Breathing Motion](../wiki/Tracking-Effects#breathing-motion)
-- [Arm Sway](../wiki/Tracking-Effects#arm-sway)
+- [[Expressive Body Tilt|Tracking-Effects#expressive-body-tilt]]
+- [[Breathing Motion|Tracking-Effects#breathing-motion]]
+- [[Arm Sway|Tracking-Effects#arm-sway]]
 ### [[Graphics|Graphics]]
-- [Window Size](../wiki/Graphics#window-size)
-- [Graphics Settings](../wiki/Graphics#graphics-settings)
-- [UI Settings](../wiki/Graphics#ui-settings)
-- [Spout2 Sender](../wiki/Graphics#spout2-sender)
-- [NDI Sender](../wiki/Graphics#ndi-sender)
-- [Virtual Web Camera](../wiki/Graphics#virtual-web-camera)
+- [[Window Size|Graphics#window-size]]
+- [[Graphics Settings|Graphics#graphics-settings]]
+- [[UI Settings|Graphics#ui-settings]]
+- [[Spout2 Sender|Graphics#spout2-sender]]
+- [[NDI Sender|Graphics#ndi-sender]]
+- [[Virtual Web Camera|Graphics#virtual-web-camera]]
 ### [[Audio|Audio]]
-- [AudioLink Input](../wiki/Audio#audiolink-input)
-- [Lip Sync Input](../wiki/Audio#lip-sync-input)
+- [[AudioLink Input|Audio#audiolink-input]]
+- [[Lip Sync Input|Audio#lip-sync-input]]
 ### [[Miscellaneous|Miscellaneous]]
-- [Camera Settings](../wiki/Miscellaneous#camera-settings)
-- [Position Settings](../wiki/Miscellaneous#position-settings)
-- [Springbone Wind Settings](../wiki/Miscellaneous#springbone-wind-settings)
-- [Websockets](../wiki/Miscellaneous#websockets)
-- [OSC Receiver Port](../wiki/Miscellaneous#osc-receiver-port)
-- [Additional Settings](../wiki/Miscellaneous#additional-settings)
+- [[Camera Settings|Miscellaneous#camera-settings]]
+- [[Position Settings|Miscellaneous#position-settings]]
+- [[Springbone Wind Settings|Miscellaneous#springbone-wind-settings]]
+- [[Websockets|Miscellaneous#websockets]]
+- [[OSC Receiver Port|Miscellaneous#osc-receiver-port]]
+- [[Additional Settings|Miscellaneous#additional-settings]]
 ### [[Integrations|Integrations]]
-- [Twitch](../wiki/Integrations#twitch)
-- [Youtube](../wiki/Integrations#youtube)
-- [Kick](../wiki/Integrations#kick)
-- [Chaturbate](../wiki/Integrations#chaturbate)
-- [Lovense](../wiki/Integrations#lovense)
+- [[Twitch|Integrations#twitch]]
+- [[Youtube|Integrations#youtube]]
+- [[Kick|Integrations#kick]]
+- [[Chaturbate|Integrations#chaturbate]]
+- [[Lovense|Integrations#lovense]]
 
 ***
 
 ## [[Features|Features]]
-### [Model Enhancements](../wiki/Features#model-enhancements)
-- [Props](../wiki/Features#props)
-- [Pendulum Chains](../wiki/Features#pendulum-chains)
-- [Spring Bones](../wiki/Features#spring-bones)
-### [Model Settings](../wiki/Features#model-settings)
-- [Expressions](../wiki/Features#expressions)
-- [Colliders](../wiki/Features#colliders)
-- [Gestures](../wiki/Features#gestures)
+### [[Model Enhancements|Features#model-enhancements]]
+- [[Props|Features#props]]
+- [[Pendulum Chains|Features#pendulum-chains]]
+- [[Spring Bones|Features#spring-bones]]
+### [[Model Settings|Features#model-settings]]
+- [[Expressions|Features#expressions]]
+- [[Colliders|Features#colliders]]
+- [[Gestures|Features#gestures]]
 
 ***
 
