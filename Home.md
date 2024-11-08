@@ -48,8 +48,8 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ***
 ## [[Features|Features]]
 ### [Props](../wiki/Features#props)
-### [Pendulums](../wiki/Features#pendulum-chains)
-### [[Spring Bones|Spring Bones]]
+### [Pendulum Chains](../wiki/Features#pendulum-chains)
+### [Spring Bones](../wiki/Features#spring-bones)
 ### [[Expressions, Colliders, Pendulums & Props|Expressions-Colliders-Pendulums-Props]]
 ### [Colliders](../wiki/Features#colliders)
 ### [[Gestures|Gestures]]
