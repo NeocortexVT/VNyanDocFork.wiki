@@ -51,12 +51,13 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ***
 
 ## [[Features|Features]]
-### [Props](../wiki/Features#props)
-### [Pendulum Chains](../wiki/Features#pendulum-chains)
-### [Spring Bones](../wiki/Features#spring-bones)
-### [Expressions](../wiki/Features#expressions)
-### [Colliders](../wiki/Features#colliders)
-### [Gestures](../wiki/Features#gestures)
+### [Model Enhancements](../wiki/Features#model-enhancements)
+- [Props](../wiki/Features#props)
+- [Pendulum Chains](../wiki/Features#pendulum-chains)
+- [Spring Bones](../wiki/Features#spring-bones)
+- [Expressions](../wiki/Features#expressions)
+- [Colliders](../wiki/Features#colliders)
+- [Gestures](../wiki/Features#gestures)
 
 ***
 
