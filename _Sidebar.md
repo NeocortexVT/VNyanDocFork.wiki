@@ -17,7 +17,9 @@
 ### [[Integrations|Integrations]]
 ***
 ## [[Features|Features]]
-
+### [[Model Enhancements|Features#model-enhancements]]
+### [[Model Settings|Features#model-settings]]
+***
 
 ## [[Nodes & Graphs|Node Graphs]]
 ### [[Callback Nodes]]
