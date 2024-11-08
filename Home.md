@@ -6,6 +6,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 **This wiki contains everything needed to get started. If you have any further questions, want to share your creations, or are looking to meet other VNyan users, please join [our Discord](https://discord.gg/e2PZfNn).**
 
 ## [[Getting Started|Getting Started]]
+This section details different methods of installing, running and updating VNyan, and VNyan's config files.
 ### [[Installation|Getting-started#installation]]
 ### [[Running VNyan|Getting-started#running-vnyan]]
 - [[Running VNyan Normally|Getting-started#running-vnyan-normally]]
