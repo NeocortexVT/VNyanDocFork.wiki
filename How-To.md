@@ -55,6 +55,7 @@ If you want to show the username of someone who triggered a chat blob drop (like
 
 [[https://github.com/Suvidriel/VNyanDoc/blob/main/images/howto/example_chatblob.png|alt=chatblob]]
 
+***
 
 # External Connections
 ## VNyan Rest API
@@ -117,6 +118,8 @@ Node Graphs can override VMC tracking too, such as if you have a pose, animation
 Bone Rotation nodes will also override this tracking, but Additive Bone Rotation nodes will not.
 
 ## How to connect Fingie Controller
+
+***
 
 # Example Graphs
 Here are a bunch of example graphs for you to use as reference in your projects! Feel free to adapt or modify any of these
