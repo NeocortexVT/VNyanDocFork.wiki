@@ -86,7 +86,18 @@
 
 </details>
 
+<details>
+
+<summary>
+
 ## [[Community Resources]]
+
+</summary>
+
+### Video Tutorials
+### Community Resources
+
+</details>
 
 <details>
 
