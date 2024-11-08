@@ -88,6 +88,10 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 - [[Text Arrays|Action-Nodes#text-arrays]]
 - [[Dictionaries|Action-Nodes#dictionaries]]
 ### [[Gateway Nodes]]
+- [[Value Filter Nodes|Gateway-Nodes#value-filter-nodes]]
+- [[Input Filter Nodes|Gateway-Nodes#input-filter-nodes]]
+- [[Randomizer Nodes|Gateway-Nodes#randomizer-nodes]]
+- [[Other Nodes|Gateway-Nodes#other-nodes]]
 ### [[Value Nodes]]
 ### [[Parameters]]
 
