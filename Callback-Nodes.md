@@ -1,4 +1,8 @@
-# Internal Callbacks
+Callback nodes are nodes that call other nodes when they receive a signal. They consist of a (yellow) Call socket, and optional (red) variable Output sockets. They do not have (teal) Listen sockets to receive a signal from other nodes (but see Triggers).
+
+Different Callback nodes receive signals from VNyan internally, from your system, or even from places like your Twitch or YouTube streams.
+
+# System Callbacks
 
 ## Hotkey
 Triggered by the press of a global hotkey.
