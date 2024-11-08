@@ -1,4 +1,4 @@
-# How To Guide's
+# How-To Guides
 
 ## How to set up Toggles or Hotkeys
 If you want to set different hotkeys or buttons to toggle blendshapes, animations, or anything else, you can do so with either the `Hotkey` node or the `WebSocket` node. 
