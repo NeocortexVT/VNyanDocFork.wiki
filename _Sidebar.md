@@ -4,6 +4,7 @@
 
 ## [[Getting Started|Getting Started]]
 <details>
+<summary></summary>
 ### [[Installation|Getting-started#installation]]
 ### [[Running VNyan|Getting-started#running-vnyan]]
 ### [[Updating VNyan|Getting-started#updating-vnyan]]
