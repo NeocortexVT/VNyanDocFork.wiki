@@ -109,7 +109,12 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ### Video Tutorials
 ### Community Resources
 - Live2D Effects
--
+- Mouse Tracked Movement
+- Avatar Animations
+- Props
+- Worlds
+- Plugins
+- Other
 
 ## [[How to Guides|how-to]]
 ### [[External Connections|how-to#external-connections]]
