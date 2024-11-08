@@ -14,12 +14,14 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ***
 
 ## [[General Settings|General Settings]]
-### [[Tracking Layers|Tracking Layers]]
+<details>
+<summary>### [[Tracking Layers|Tracking Layers]]</summary>
 - [[Base Layer|Tracking-Layers#base-layer]]
 - [[Webcam Tracking|Tracking-Layers#web-camera-tracking]]
 - [[ARKit Tracking|Tracking-Layers#arkit-tracking]]
 - [[Leap Motion Tracking|Tracking-Layers#leap-motion-tracking]]
 - [[VMC Layers|Tracking-Layers#vmc-layers]]
+</details>
 ### [[Tracking Effects|Tracking Effects]]
 - [[Expressive Body Tilt|Tracking-Effects#expressive-body-tilt]]
 - [[Breathing Motion|Tracking-Effects#breathing-motion]]
