@@ -50,7 +50,7 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ### [[Expressions, Colliders, Pendulums & Props|Expressions-Colliders-Pendulums-Props]]
 ### [Colliders](../wiki/Features#colliders)
 ### [[Gestures|Gestures]]
-### [[Props|Props]]
+### [Props](../wiki/Features#props)
 ### [[Pendulums|Pendulums]]
 ### [[Spring Bones|Spring Bones]]
 
