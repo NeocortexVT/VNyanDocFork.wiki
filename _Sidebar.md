@@ -16,6 +16,8 @@
 
 </details>
 
+***
+
 <details>
 
 <summary>
@@ -33,6 +35,8 @@
 
 </details>
 
+***
+
 <details>
 
 <summary>
@@ -45,6 +49,8 @@
 ### [[Model Settings|Features#model-settings]]
 
 </details>
+
+***
 
 <details>
 
