@@ -106,8 +106,8 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ***
 
 ## [[Community Resources]]
-### Video Tutorials
-### Community Resources
+### [[Video Tutorials|Community-Resources#video-tutorials]]
+### [[Community Resources|Community-Resources#community-resources]]
 - Live2D Effects
 - Mouse Tracked Movement
 - Avatar Animations
