@@ -5,7 +5,7 @@ Alternatively, VNyan can be installed manually. Download the VNyan .zip folder o
 
 ## Running VNyan
 ### Running VNyan normally
-If VNyan is installed through the Itch App, it can be ran by pressing the Play button in the bottom right on VNyan's Itch page. VNyan can also be launched by opening the `VNyan.exe` file in the install folder without opening the Itch App. Using `VNyan.exe`, Vnyan can also be launched in administrator mode. Running VNyan through the Itch App requires your install be up-to-date.
+If VNyan is installed through the Itch App, it can be ran by pressing the Play button in the bottom right of VNyan's Itch page. VNyan can also be launched by opening the `VNyan.exe` file in the install folder without opening the Itch App. Using `VNyan.exe`, Vnyan can also be launched in administrator mode. Opening VNyan through the Itch App requires your install be up-to-date.
 
 When you first open VNyan, you will be greeted by a startup wizard.
 <!-- NEEDS EXPANDING -->
