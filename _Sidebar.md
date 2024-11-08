@@ -107,7 +107,7 @@
 
 <summary>
 
-## [[How-to Guides|How%u2010To]]
+## [[How-to Guides|How-To]]
 
 </summary>
 
