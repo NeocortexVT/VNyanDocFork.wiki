@@ -1,12 +1,20 @@
 <!--![VNyan Logo](https://github.com/Suvidriel/VNyanDoc/blob/main/images/vnyan.png)-->
 
 # [[VNyan Wiki|Home]]
+<details>
+
+<summary>
 
 ## [[Getting Started|Getting Started]]
+
+</summary>
+
 ### [[Installation|Getting-started#installation]]
 ### [[Running VNyan|Getting-started#running-vnyan]]
 ### [[Updating VNyan|Getting-started#updating-vnyan]]
 ### [[File System|Getting-started#file-system]]
+
+</details>
 ***
 ## [[General Settings|General Settings]]
 ### [[Tracking Layers|Tracking Layers]]
