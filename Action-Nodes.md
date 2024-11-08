@@ -1,10 +1,14 @@
+For information on how the Node Graph System works, see the [[Node Graphs|Node Graphs]] page.
+
+Action nodes are nodes that perform a specific action. They characteristically consist of a Listener (teal) socket, and optional Variable (red) sockets. The do not have Call (yellow) sockets. They cannot directly activate other nodes (but see [[Trigger Nodes|Action-Nodes#trigger-nodes]]).
+
 Types of Action Nodes:
 - [[Actions Triggers|Action-Nodes#action-triggers]]
 - [[File Loading|Action-Nodes#file-loading]]
 - [[Animations|Action-Nodes#aanimations]]
 - [[Camera Nodes|Action-Nodes#camera-nodes]]
 - [[Custom Objects|Action-Nodes#custom-objects]]
-- [[Triggers|Action-Nodes#trigger-nodes]]
+- [[Trigger Nodes|Action-Nodes#trigger-nodes]]
 - [[Toggles|Action-Nodes#toggles]]
 - [[Lovense Integration|Action-Nodes#lovense-integration]]
 - [[Avatar Settings|Action-Nodes#avatar-settings]]
