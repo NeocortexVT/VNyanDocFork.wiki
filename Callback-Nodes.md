@@ -2,7 +2,8 @@ Callback nodes are nodes that call other nodes when they receive a signal. They 
 
 Different Callback nodes receive signals from VNyan internally, from your system, or even from places like your Twitch or YouTube streams.
 
-# System Callbacks
+# Local Callbacks
+Local callbacks are callbacks originating from your own system, like hotkeys or VNyan's trigger nodes.
 
 ## Hotkey
 Triggered by the press of a global hotkey.
