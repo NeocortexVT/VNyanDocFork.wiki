@@ -95,6 +95,12 @@ It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, a
 ### [[Value Nodes]]
 - Placeholder
 ### [[Parameters]]
+- [[Parameter Types|Parameters#parameters-types]]
+- [[Data Types|Parameters#data-types]]
+- [[Converting Parameters|Parameters#converting-parameters]]
+- [[Built-in Parameters|Parameters#built-in-parameters]]
+- [[OSC Parameters|Parameters#osc-parameters]]
+- [[Hand Gestures|Parameters#hand-gestures]]
 
 ***
 ## [[VNyan SDK]]
