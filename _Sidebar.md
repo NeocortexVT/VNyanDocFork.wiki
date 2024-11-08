@@ -107,12 +107,12 @@
 
 <summary>
 
-## [[How-to Guides|How-To]]
+## [[How-to Guides|How%u2010To]]
 
 </summary>
 
-### [[External Connections|how-to#external-connections]]
-### [[Examples|how-to#example-graphs]]
+### [[External Connections|how%u2010to#external-connections]]
+### [[Examples|how%u2010to#example-graphs]]
 
 </details>
 
