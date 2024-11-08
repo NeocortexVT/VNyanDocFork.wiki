@@ -1,5 +1,11 @@
 Gateway nodes are nodes that receive a signal, and forward that signal on the basis of different conditions. They can be used to change effects based on different values, randomize actions, or time actions, among other things. They are characterized by both a (teal) Listener socket, and one or more (yellow) Call sockets, as well as optional (red) Value Input sockets.
 
+Types of Gateway nodes:
+- [[Internal Filter Nodes|Gateway-Nodes#internal-filter-nodes]]
+- [[External Filter Nodes|Gateway-Nodes#external-filter-nodes]]
+- [[Randomizer Nodes|Gateway-Nodes#randomizer-nodes]]
+- [[Other Nodes|Gateway-Nodes#other-nodes]]
+
 # Internal Filter Nodes
 ## Filter Blendshape
 [[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_blendshapefilter.png|alt=BlendshapeFilterNode]]
