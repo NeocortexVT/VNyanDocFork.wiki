@@ -1,3 +1,5 @@
+Gateway nodes are nodes that 
+
 # Internal Filter Nodes
 ## Filter Blendshape
 [[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_blendshapefilter.png|alt=BlendshapeFilterNode]]
