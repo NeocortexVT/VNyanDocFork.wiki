@@ -11,6 +11,8 @@ Expressive Body Tilt has the following settings:
 | Tilt | Influences how much your body sways left or right along with the head movement. |
 | Lift | Influence how much the body is lifted up or down as you look up or down. |
 
+<br />
+
 ### Breathing Motion
 The Breathing Motion effect is based on graphs originally developed by Lunazera.
 Breathing Motion can be used to automatically move your model in a way that simulates breathing. 
@@ -24,6 +26,8 @@ Breathing Motion has the following settings:
 
 Breathing effects are applied to the Upper Chest bones and child bones connected to that. 
 The Link to Heart Rate toggle links breathing rate (i.e. speed) to the built-in heart-rate parameter driven by Pulsoid, if connected.
+
+<br />
 
 ### Arm Sway
 The Arm Sway effect is based on graphs originally developed by Hebi.
