@@ -37,7 +37,7 @@ This window lets you configure tracking through your system's webcam. Select you
 | Blendshape Smoothing | ??? |
 | Jitter Removal | Reduces jitter in model movement. **not recommended**. |
 | Hand Offset X/Y/Z | Offset the standard hand position of the model. |
-| Apply <bone> | Adjust how much webcam tracking contributes to bone movements. |
+| Apply <bone> | Adjust how much webcam tracking contributes to specific bone movements. |
 | Locomotion | ??? |
 | Gaze Strength | ??? |
 
@@ -45,16 +45,46 @@ This window lets you configure tracking through your system's webcam. Select you
 
 **VNyan supports ARKit blendshape and head tracking using your Web Camera.** Using this feature for expression tracking requires that your avatar has all 52 ARKit blendshape clips. Note that *tongueOut* and *cheekPuff* blendshapes are currently not supported this way.
 
-Under Blendshape Adjustment you can modify the weights and transformation curves of ARKit blendshapes. Transformation curves can be adjusted by dragging the purple squares around. Right-clicking adds or removes adjustable points on the curve.
+Under Blendshape Adjustment you can modify the weights and transformation curves of ARKit blendshapes as read by your webcam. Transformation curves can be adjusted by dragging the purple squares around. Right-clicking adds or removes adjustable points on the curve. **Note that these values do not affect the ARKit tracking described below.**
 
 Eye movements and blinks can be calibrated under Calibrate Eyes and Blinks. A window will pop up instructing you to look in specific directions before pressing a key to continue. Note that in order to cancel out of the calibration, you will have to close VNyan.
 
-# I stopped here
 
 ## ARKit Tracking
-VNyan supports ARKit blendshape and head tracking from most popular phone trackers, such as VTube Studio, MeowFace or iFacialMocap. Using this feature for expression tracking requires that your avatar has the 52 ARKit blendshape clips.
+VNyan supports ARKit blendshape and head tracking from most popular phone trackers, such as VTube Studio, MeowFace or iFacialMocap. Using this feature for expression tracking requires that your avatar has the 52 ARKit blendshape clips. Select your tracking method and enter the IP address of your device found within your tracking app. Tracking will start as soon as it is found by VNyan. Connection status is indicated by the coloured dot, which will show red when it is unavailable and green when connected successfully. Make sure to configure your firewall to give VNyan access to the internet.
 
-Select your tracking method and enter the IP address of your device found within your tracking app. Tracking will start as soon as it is found by VNyan. Connection status is indicated by the coloured dot, which will show red when it is unavailable and green when connected successfully.
+<details>
+
+<summary>Click here for a detailed overview of adjustable tracking settings.</summary>
+
+| Setting Name | Description |
+| --- | --- |
+| Use Eye Bones | Use eye bones to map eye tracking. |
+| Linked Eye Blinks | Force both eyes on your model to blink if one of them blinks. |
+| Linked Blink Threshold | Adjust how sensitive Linked Eye Blinks' activation is, for example to allow winking. |
+| Mirror Tracking | Inverts left and right during tracking; makes ARKit tracking function as a mirror. |
+| Convert ARKit Tracking to Simple Blendshapes | ??? |
+| Plant Feet | Forces your model's feet to remain planted on the floor. |
+| Track Blendshapes | ?? |
+| Movement Range | Caps the overall movement range of your model. |
+| Rotation Range | Caps the overall rotation range of your model. |
+| Head Tilt Range | Caps the roll of the head rotation. |
+| Nod Range | Caps the pitch of the head rotation. |
+| Altitude Range | Caps how much your model can move up and down. |
+| Depth Range | Caps how much your model can move forwards and backwards. |
+| Pelvis Stiffness | Adjusts rotation of the hip bone. ??? |
+| Maintain Hip Position | Adjusts movement of the hip bone. |
+| Smoothing | ??? |
+| Jitter Removal | Reduces jitter in model movement. **not recommended**. |
+| Apply <bone> | Adjust how much ARKit tracking contributes to specific bone movements. |
+| Locomotion | ??? |
+| Gaze Strength | ??? |
+
+</details>
+
+Under Blendshape Adjustment you can modify the weights and transformation curves of ARKit blendshapes as read by your ARKit tracking software. Transformation curves can be adjusted by dragging the purple squares around. Right-clicking adds or removes adjustable points on the curve. **Note that these values do not affect the ARKit webcam tracking described above.**
+
+Eye movements and blinks can be calibrated under Calibrate Eyes and Blinks. A window will pop up instructing you to look in specific directions before pressing a key to continue. Note that in order to cancel out of the calibration, you will have to close VNyan.
 
 ## Leap Motion Tracking
 VNyan supports hand and arm tracking through Leap Motion. Make sure you have the latest firmware for your device as VNyan requires at least the Gemini version of the Leap Motion Service.
@@ -63,8 +93,31 @@ For the best results with Leap Motion, it's recommended that you turn on the Arm
 - Hand Speed sliders apply a smoothing transition between when tracking is lost and found.
 - Mirror Hands reverses the tracking between your left and right arms. Note that this will not be reflected in the Leap Motion nodes nor the builtin hand gesture parameters.
 
+<details>
+
+<summary>Click here for a detailed overview of adjustable Leap Motion settings.</summary>
+
+| Setting Name | Description |
+| --- | --- |
+| Tracker Position | Indicate where the Leap Motion tracker is located. |
+| Show Device | Shows a digital version of your Leap Motion tracker in front of your model to compare assumed placement and real placement. |
+| Position <Dimension> | Adjust where Leap Motion is relative to your model. |
+| Hand Distance | Indicate how far from your tracker your hands are located. |
+| Scale | ??? |
+| Rotation X/Y/Z | ??? |
+| Track Blendshapes | ?? |
+| Hand Down Speed | Adjust how fast your model's hands move when tracking is lost. |
+| Hand Up Speed | Adjust how fast your model's hands move when tracking is found. |
+| Mirror Hands | Swap how your hands are mapped to your model; makes Leap Motion tracking function as a mirror. |
+| Tracking Mode | Select whether Leap Motion should track your hole arms, only hand and finger movements, or only finger movements. |
+
+</details>
+
 ## VMC Layers
-VNyan can take in four simultaneous VMC layers that you can use to bring in tracking from external sources.
+
+# May need updating/expansion!
+
+Virtual Motion Capture-protocol is supoorted in VNyan. You can use up to four simultaneous VMC layers that you can use to bring in tracking from external sources.
 
 ### VMC Tracker Mapping
 Allows you to bind tracker names received through VMC-protocol to 32 different VNyan Tracker slots. The tracker slots can then be used with Props.
