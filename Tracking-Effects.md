@@ -22,6 +22,7 @@ Breathing Motion has the following settings:
 | Lift | Affects how strongly breathing effects lift your model up and down. |
 | Scale | Affects how strongly breathing effects scale your model up and down. |
 Breathing effects are applied to the Upper Chest bones and child bones connected to that. 
+
 The Link to Heart Rate toggle links breathing rate (i.e. speed) to the built-in heart-rate parameter driven by Pulsoid, if connected.
 
 ### Arm Sway
