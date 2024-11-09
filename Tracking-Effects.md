@@ -1,6 +1,8 @@
+Tracking Effects are special movement effects added to your model to make it look more alive.
+
 ### Expressive Body Tilt
-Based on graph originally developed by Nile.
-Contains three sliders for Rotating, Tilting, and Lifting your model's body based on your head-tracking. 
+The Expressive Body Tilt settings are based on graphs originally developed by Nile.
+Expressive Body Tilt can be used to automatically move your model's body based on your head movements, similar to body movement in Live2D. The three sliders can be adjusted to tweak how your head movements translate to body movements. Rotation affect the yaw rotation, tilt affects the left-to-right sway of the body, and Lift affects how far the body follows pitch rotation up and down.
 
 
 ### Breathing Motion
