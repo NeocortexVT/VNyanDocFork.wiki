@@ -22,7 +22,7 @@ This window lets you configure tracking through your system's webcam. Select you
 | Mirror Tracking | Inverts left and right during tracking; makes webcam tracking function as a mirror. |
 | Convert ARKit Tracking to Simple Blendshapes | ??? |
 | Plant Feet | Forces your model's feet to remain planted on the floor. |
-| Track Blendshapes | ?? |
+| Track Blendshapes | Toggle whether webcam tracking should be used for facial tracking. |
 | Track Hands | Enables hand tracking through webcam (Experimental) |
 | Movement Range | Caps the overall movement range of your model. |
 | Rotation Range | Caps the overall rotation range of your model. |
@@ -65,7 +65,7 @@ VNyan supports ARKit blendshape and head tracking from most popular phone tracke
 | Mirror Tracking | Inverts left and right during tracking; makes ARKit tracking function as a mirror. |
 | Convert ARKit Tracking to Simple Blendshapes | ??? |
 | Plant Feet | Forces your model's feet to remain planted on the floor. |
-| Track Blendshapes | ?? |
+| Track Blendshapes | Toggle whether webcam tracking should be used for facial tracking. |
 | Movement Range | Caps the overall movement range of your model. |
 | Rotation Range | Caps the overall rotation range of your model. |
 | Head Tilt Range | Caps the roll of the head rotation. |
@@ -105,7 +105,7 @@ For the best results with Leap Motion, it's recommended that you turn on the Arm
 | Hand Distance | Indicate how far from your tracker your hands are located. |
 | Scale | ??? |
 | Rotation X/Y/Z | ??? |
-| Track Blendshapes | ?? |
+| Track Blendshapes | Toggle whether webcam tracking should be used for facial tracking. |
 | Hand Down Speed | Adjust how fast your model's hands move when tracking is lost. |
 | Hand Up Speed | Adjust how fast your model's hands move when tracking is found. |
 | Mirror Hands | Swap how your hands are mapped to your model; makes Leap Motion tracking function as a mirror. |
