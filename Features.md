@@ -9,46 +9,54 @@ Props can have different animators such as Dynamic Bones, particle effects, cust
 
 VNyan Prop objects can be linked to different parameters to control or change them. These need to be set in Unity when creating the prop object. For example, you could link animations in the prop to different parameter values. In VNyan, by setting or changing the specified parameter value, this would effect the prop.
 
-### Spout2 prop
+### Spout2 Prop
 You can load Spout2 sources as props, allowing you to bring in any source that can send Spout2. This could be other instances of VNyan, or a Live2D model from VTube Studio.
 
 You could also use the [Spout2 Plugin for OBS](https://github.com/Off-World-Live/obs-spout2-plugin) to send sources in OBS to VNyan. For example, you could add the FugiTech Reactive discord app by first bringing it into OBS, and then sending it to VNyan as a Spout2 prop.
 
-### Text prop
-You can add simple text linked to your model or the environment. The Text field can be a text *<parameter>/*, allowing you to dynamically change the text displayed using graphs. The font cannot be changed; if you wish to use a different font, it would be better to create your own text vnyan prop in Unity.
+### Text Prop
+Through the prop system. you can add simple text linked to your model or the environment. You can set the text of a text prop to change automatically by setting its text value to a parameter name like so: *\<parameter-name\>*. The font of the text prop cannot be altered; if you wish to use a different font, you will need to create your own text VNyan prop in Unity using the [[VNyan DSK|VNyan-SDK]].
 
-### Browser prop
-You can load a website or local html file as a browser prop. This could be used to bring twitch chat or different overlays into your VNyan environment. There is no support for interacting with the browser, so you will not be able to click or navigate within the website itself. If a website requires login or authentication this won't work either.
+### Browser Prop
+You can load a website or local html file as a browser prop. This could be used to bring twitch chat or different overlays into your VNyan environment. There is no support for interacting with the browser, so you will not be able to click or navigate within the website itself. Websites that require login or authentication do not work either.
+
+### NDI Prop
+<!-- Currently bugged? Unsure how to use -->
+
+### VMC Tracker Mapping
+<!-- Not sure how this works --> 
 
 ## Pendulum Chains
-VNyan features a Pendulum chain physics system. These can be used to create things like eye wobbles, flowy arm or rig movements, or more!
+VNyan features a Pendulum chain physics system. These can be used to create things like eye wobbles, flowy arm or rig movements, and more!
 
 ### How to create a Chain
-Use the *Amount of Pendulums* slider to set how long you want your pendulum (up to 10 bones), and then press *Add Chain*. The chain length cannot be changed once created, so make sure you make it as long as you need. Generally it's better to have the chain be a bit longer than what length you will use, as more joints will help stabilize the chain's movement.
+Use the *Amount of Pendulums* slider to set how long you want your pendulum to be (up to 10 bones), and then press *Add Chain*. The chain length cannot be changed once created, so make sure you make it as long as you need. Generally it's better to have the chain be a bit longer than what length you will use, as more joints will help stabilize the chain's movement.
 
 ### Input Values
-Pendulum chains are moved or driven by either parameters or blendshapes. You can set multiple inputs to drive the chain by pressing the *+* icon. Set whether the input is a parameter or a blendshape, and what name it should be listening for. Movement will always be based on the first point in the chain.
+Pendulum chains are moved or driven by either parameters or blendshapes. You can set multiple inputs to drive the chain by pressing the *+* icon. Set whether the input is a parameter or a blendshape, and the name of the parameter or blendshape it should be listening for. Movement will always be applied to the first point in the chain. 
 
-- **Multiplier** scales how much the input values move the chain. Setting a negative scale number here will also reverse the driven motion.
-- **Effect** sets whether the parameter will move the chain horizontally, or rotate the angle of the chain. When using Pos X, the whole chain will sway and come to rest in a vertical line. When using angle, the whole chain will rotate and sway, but come to rest at that new rotation. This might be useful if you want parameter changes to maintain some change in movement.
+The movement behavior can be adjusted with the following settings:
+- **Multiplier** - Scale how much the input values move the chain. Setting a negative scale number here will also reverse the driven motion. **Multiplier must be set in order for the pendulum to be affected by the input!**
+- **Effect** - Set whether the parameter will move the top pendulum bone horizontally, or rotate the angle of the top pendulum bone. When using Pos X, the whole chain will sway and come to rest in a vertical line. When using angle, the whole chain will rotate and sway, but come to rest at that new rotation. This might be useful if you want parameter changes to maintain some change in movement.
 
 ### Output Values
-You can set multiple outputs from your pendulum chain which can either affect a blendshape, parameter, or the rotation of a game object attached to your model.
+You can set multiple outputs for your pendulum chain to affect either a blendshape, a parameter, or the rotation of a game object attached to your model.
 
-- **Bone #** sets which pendulum bone to use. Bone # **1** corresponds to the first bone or point in the chain, however as this is used to drive the chain it will not give you any useful output. Instead, start with at least bone # **2**.
-- **Blendshape/Negative Blendshape** will have the pendulum bone drive two opposing blendshape values. This can be useful if you have two blendshapes you want to correspond with movement back and forth.
-- **Parameter** will have the pendulum bone output into your named parameter, allowing you to use that in other graphs. *Multiplier* scales this output if you need the bone to result in larger number changes, and *Offset* additively shifts this parameter (for example, if you wanted the bone to output values around a rest value of 5, you would put 5 for your offset).
-- **Avatar GameObject** will have the pendulum bone transform a game object attached to your avatar. This could be your model's main skeleton bone, additional bones like for ears or a tail, or any prop. You can choose to transform the rotation in the X, Y, or Z axis.
+- **Bone #** sets which pendulum bone to use. Bone # **1** corresponds to the first bone or point in the chain. However, as this is used to drive the chain it will not give you any useful output. Instead, Bone # should be # **2** or higher.
+- **Blendshape/Negative Blendshape** will have the pendulum bone drive two opposing blendshape values. This can be useful if you have two blendshapes you want to correspond with movement back and forth. Positive X-positions of the pendulum bones (the right) correspond to higher blendshape values corresponding to the blendshape specified in **Blendshape**, and negative X-positions of the pendulum bones (the left) correspond to higher blendshape values to the blendshape specified in **Negative Blendshape**.
+- **Parameter** will output the pendulum bone position value into your named parameter, allowing you to use it in other graphs. *Offset* additively shifts this parameter (for example, if you want default value of the pendulum bone output to be 5, you would put 5 for your offset).
+- **Avatar GameObject** will cause pendulum bone movement to rotate a game object attached to your avatar. This could be your model's main skeleton bone, additional bones like for ears or a tail, or any mesh that is part of you model. You can choose to transform the rotation in the X, Y, or Z axis.
+- *Multiplier* scales pendulum bone output by the specified value. This can be used to effect larger/smaller changes. **Multiplier must be set in order for the pendulum to have any effect on the output!** 
 
 ### Pendulum Settings
-These four sliders controls the physical motion of your pendulum chain. Here are some descriptions on how the sliders work, however your best bet will be to 
-- **Damping** - Drag on the pendulums motion, reducing oscillations or how long it swings for. Higher damping results in slower movement with less swings, while lower damping results in more chaotic movement with more swings.
-- **Elasticity** - How much force each bone transfers to the next bone. High elasticity will result in the chain moving all together in a straight line, while low elasticity will result in the chain not following the previous bones motion
-- **Stiffness** - How stiff the links are between each bone. Higher stiffness results in the chain moving altogether.
-- **Inert** - How resistive each bone is to movement. Higher inertia means that more force/movement from each bone will be required to swing the next bone.
+These sliders control the physical motion of your pendulum chain. Each slider works as follows:
+- **Damping** - Determined the drag on the pendulum motion, reducing oscillations or how long it swings for. Higher damping results in slower movement with fewer swings, while lower damping results in more chaotic movement with more swings.
+- **Elasticity** - How much force each bone transfers to the next bone. High elasticity will result in the chain moving in a straight line, while low elasticity will result in pendulum bones largely maintaining their individual positions.
+- **Stiffness** - How stiff the links are between each bone. Higher stiffness results in the chain moving altogether, while lower stiffness causes pendulum bones to have more swing.
+- **Inert** - How resistant each bone is to movement. Higher inertia means that more force/movement from each bone will be required to swing the next bone, resulting in more rigid left-to-right movement.
 
 ### Import/Export
-You can export your chain with the *Export Chain* button, and import chains with the *Import Chain* button. Chains are stored as a `.vnchain` file. Importing a new chain will not replace existing chains, and instead add to the list.
+You can export your chain with the *Export Chain* button in that specific pendulum's window, and import chains with the *Import Chain* button. Chains are stored as a `.vnchain` file. Importing a new chain will not replace existing chains, but add them to the list.
 
 ## Stretch Bones
 Stretch bones were added in VNyan 1.4.5.
@@ -57,6 +65,7 @@ Stretch bones were added in VNyan 1.4.5.
 Stickers were added in VNyan 1.4.6. 
 
 ***
+# I got to here
 
 # Model Settings
 ## Expressions
