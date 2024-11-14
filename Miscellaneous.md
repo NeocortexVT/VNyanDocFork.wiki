@@ -29,7 +29,7 @@ Allows use of websocket integration, which can be used for things like Stream De
 VNyan can receive OSC parameters through this specified port. You can read more about OSC parameters [[here|Parameters#osc-parameters]].
 
 ### Additional Settings
-- **Accumulate Blendshapes with Add instead of Max** - ??
+- **Accumulate Blendshapes with ADD instead of MAX** - ??
 - **Don't update avatar meshes when off screen** - Prevents mesh updates when avatar meshes are off-screen boosting performance if your avatar is not on screen.
 - **Allow 3rd party Mods/Plugins** - This setting must be enabled to allow mods and plugins to run. To load mods and plugins, restart VNyan after enabling this setting.
 - **Cache VSFAvatars for fast reload** - Caches your avatars. Allows for smoother transitions when loading models through the node graphs, at the cost of using more memory.
