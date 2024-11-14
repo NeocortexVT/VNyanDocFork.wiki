@@ -1,12 +1,13 @@
 # Model Enhancements
 
 ## Props
-VNyan has a system for placing props on your model that you can access from the side menu. There are a few types of props you can add: *.png* images, *.gif* animated images, *vnyan props*, *Spout2* sources, Text, and browser sources.
+VNyan has a system for placing props on your model that you can access from the side menu. There are a few types of props you can add: *.png* images, *.gif* animated images, *vnyan props*, *Spout2* sources, Text props, browser sources, and NDI sources.
 
 ### VNyan Prop object
-VNyan has it's own package bundle for props that can be made in unity using the VNyan SDK. These will have the extension `.vnprop`. Props can have different animators such as Dynamic Bones, particle effects, custom shaders and more.
+Users can make custom props for VNyan in Unity using the [[VNyan SDK|VNyan-SDK]]. VNyan props can be recognized by their `.vnprop` extensions. 
+Props can have different animators such as Dynamic Bones, particle effects, custom shaders and more. See [[this tutorial|https://www.youtube.com/watch?v=xynbV7uSRTk]] for instructions on how to make custom props (as well as other objects for VNyan).
 
-VNyan Prop objects can be linked to different parameters to control or change them. These would be set in Unity when creating the prop object. For example, you could link animations in the prop to different parameter values. In VNyan, by setting or changing the specified parameter value, this would effect the prop.
+VNyan Prop objects can be linked to different parameters to control or change them. These need to be set in Unity when creating the prop object. For example, you could link animations in the prop to different parameter values. In VNyan, by setting or changing the specified parameter value, this would effect the prop.
 
 ### Spout2 prop
 You can load Spout2 sources as props, allowing you to bring in any source that can send Spout2. This could be other instances of VNyan, or a Live2D model from VTube Studio.
@@ -49,8 +50,11 @@ These four sliders controls the physical motion of your pendulum chain. Here are
 ### Import/Export
 You can export your chain with the *Export Chain* button, and import chains with the *Import Chain* button. Chains are stored as a `.vnchain` file. Importing a new chain will not replace existing chains, and instead add to the list.
 
-## Spring Bones
-Spring bones were added in VNyan 1.4.5.
+## Stretch Bones
+Stretch bones were added in VNyan 1.4.5.
+
+## Stickers
+Stickers were added in VNyan 1.4.6. 
 
 ***
 
