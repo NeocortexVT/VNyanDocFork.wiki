@@ -1,4 +1,5 @@
 # Model Enhancements
+Model enhancements are special features in VNyan that allow you to add objects and behaviors to your model from within VNyan. The menus for these features can be found in the list on the right of VNyan. Currently these include Props, Pendulums and Stretch Bones.
 
 ## Props
 VNyan has a system for placing props on your model that you can access from the side menu. There are a few types of props you can add: *.png* images, *.gif* animated images, *vnyan props*, *Spout2* sources, Text props, browser sources, and NDI sources.
@@ -77,6 +78,8 @@ Stickers were added in VNyan 1.4.6.
 ***
 
 # Model Settings
+Model settings are special settings that let you tweak how you control your model and how your model interacts with effects in VNyan. These settings can be found on the top of the screen when the menu button is selected. These settings currently include Expressions, Colliders and Gestures.
+
 ## Expressions
 VNyan's Expression menu allows you to create Blendshape rulesets or conditions to trigger or control other blendshapes. For instance, if you want a "laughter" expression to activate when both your eyes are closed and your mouth is smiling and open, you could set an expression that does this. 
 
@@ -102,9 +105,15 @@ Your expression can either set a static value of different blendshapes as long a
 | Smooth Seconds | Used by both **Set Value** and **Multiply**. Set how fast the output blendshape value transitions to the target value when the Blendshape Condition first changes from false to true or vice versa. |
 
 ## Colliders
-VNyan has a few built-in colliders that are mainly used for interactions within VNyan. Many physics effects like the water and slime nodes, or item interactions like for the drop node or food node rely on these colliders. You can adjust the size and placement of these colliders to your avatar in the Colliders etc menu.
+VNyan has a few built-in colliders that are mainly used for interactions within VNyan. Many physics effects like the water and slime nodes, or item interactions like for the drop node or food node rely on these colliders. You can adjust the size and placement of these colliders to your avatar in the **Colliders etc** menu.
 
 These colliders might impact other elements on your model if they interact with other colliders in the world, such as particle emitters. For particle emitters, if they are set to collide with only the default setting and nothing else, then they will not interact with VNyan's built-in colliders.
+
+You will find the following options in the **Colliders etc** menu:
+| Window name | Setting Name | Description |
+| --- | --- | --- |
+| Avatar Colliders | Show Colliders | Activates a green sphere that indicates the collider boundary of you avatar's head and torso. It is recommended not to adjust collider settings while this setting is off. |
+| | Head Size | Adjust the size of your avatar's head collider. |
 
 There are also settings specific for the placement of food items here.
 
