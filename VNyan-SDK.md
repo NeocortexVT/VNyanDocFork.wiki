@@ -50,7 +50,10 @@ This component links the blendshape value of a mesh's blendshape on the attached
 |Update Mode | - | Indicate at which events the Animator Parameter value should be updated. This setting has three options: <ul><li>**Every Frame** - The Animator parameter is updated every frame (default).</li><li>**On Enable** - Update the Animoator Parameter when the animation is triggered.</li><li>**On Awake** - Update the Animator Parameter only when the animated object is first loaded in.</li></ul> | 
 
 ### Call VNyan Trigger
-Calls a Trigger-callback node in VNyan's Node Graph
+This component will make the GameObject call a Trigger-callback node in VNyan's Node Graph. <!--???When is it called???-->
+| Name | Type | Description |
+| --- | --- | --- |
+| Trigger Name | String | The name of the trigger to call, as used in VNyan. |
 
 ### Camera Look At
 Orients the GameObject to always look at the camera
