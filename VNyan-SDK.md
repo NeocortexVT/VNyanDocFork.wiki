@@ -7,14 +7,15 @@ The following is an overview of all of the VNyan SDK's custom components and the
 
 ### Anim Param Link
 Used to link VNyan parameters to the float parameters of an animator. You can use these parameters to control blendtrees.
-| Name | Description |
-| --- | --- |
-| VNyan Parameter Name | The name of the parameter in VNyan that should be linked with the animator. |
-| Animator Parameter Name | The name of the parameter in the animator that should be linked with the given VNyan parameter. |
-| Animator | The animator object that needs to be controlled with the given VNyan parameter. |
-| Update Mode | Indicate at which events the Animator Parameter value should be updated: | Every Frame | The Animator parameter is updated every frame (default). |
-| On Enable | Update the Animoator Parameter when the animation is triggered. |
-| On Awake | Update the Animator Parameter only when the animated object is first loaded in. | |
+| Name | Description | |
+| --- | --- | --- |
+| VNyan Parameter Name | The name of the parameter in VNyan that should be linked with the animator. | |
+| Animator Parameter Name | The name of the parameter in the animator that should be linked with the given VNyan parameter. | |
+| Animator | The animator object that needs to be controlled with the given VNyan parameter. | |
+| Update Mode | Indicate at which events the Animator Parameter value should be updated: | |
+| | Every Frame | The Animator parameter is updated every frame (default). |
+| | On Enable | Update the Animoator Parameter when the animation is triggered. |
+| | On Awake | Update the Animator Parameter only when the animated object is first loaded in. | |
 
 ### Avatar Bone Follower
 Used to link GameObject to specific bone of the loaded avatar
