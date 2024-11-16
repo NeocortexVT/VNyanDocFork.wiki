@@ -6,7 +6,7 @@ You can find the VNyan SDK under downloads on our [[Itch page|https://suvidriel.
 The following is an overview of all of the VNyan SDK's custom components and their variables.
 
 ### Anim Param Link
-Used to link VNyan parameters to the float parameters of an animator. You can use these parameters to control blendtrees.
+This component is used to link VNyan parameters to the float parameters of an animator. You can use these parameters to control blendtrees.
 | Name | Type | Description |
 | --- | --- | --- |
 | VNyan Parameter Name | String | The name of the parameter in VNyan that should be linked with the animator. | 
@@ -14,18 +14,40 @@ Used to link VNyan parameters to the float parameters of an animator. You can us
 | Animator | Animator|  The animator object that needs to be controlled with the given VNyan parameter. | 
 | Update Mode | - | Indicate at which events the Animator Parameter value should be updated. This setting has three options: <ul><li>**Every Frame** - The Animator parameter is updated every frame (default).</li><li>**On Enable** - Update the Animoator Parameter when the animation is triggered.</li><li>**On Awake** - Update the Animator Parameter only when the animated object is first loaded in.</li></ul> | 
 
-
 ### Avatar Bone Follower
-Used to link GameObject to specific bone of the loaded avatar
+This component is used to link a GameObject asset's movement to the movement of a specific bone of the loaded avatar.
+| Name | Type | Description |
+| --- | --- | --- |
+| Link Bone | Bone | Select which bone the GameObject's movement is linked to. |
+| Link Scale | Bool | Toggle whether the GameObject should copy the linked bone's scale transformations. |
+| Link Rotation | Bool | Toggle whether the GameObject should copy the linked bone's global rotation transformations (i.e. rotation relative to the world origin). |
+| Link Local Rotation | Bool | Toggle whether the GameObject should copy the linked bone's local rotation transformations (i.e. rotation relative to the parent bone). |
+| Link Position | Bool | Toggle whether the GameObject should copy the linked bone's position transformations. |
 
 ### Avatar Object Follower
-Links the GameObject's transform to a specific GameObject found inside the loaded Avatar
+This component links the GameObject's transform to the transform of a specific GameObject found inside the loaded Avatar (e.g. a mesh).
+| Name | Type | Description |
+| --- | --- | --- |
+| Link Game Object Name | String | The name of the GameObject on the avatar that your GameObject should be linked to. |
+| Link Scale | Bool | Toggle whether the GameObject should copy the linked GameObject's scale transformations. |
+| Link Rotation | Bool | Toggle whether the GameObject should copy the linked GameObject's global rotation transformations. |
+| Link Position | Bool | Toggle whether the GameObject should copy the linked GameObject's global position transformations. |
 
 ### Avatar Transform Link
-Links the loaded avatar to the position and/or rotation of the GameObject. This can be used to create animations that move around the avatar
+Links the loaded avatar to the position and/or rotation of the GameObject (your avatar will follow this GameObject). This can be used to create animations that move your avatar around.
+| Name | Type | Description | 
+| --- | --- | --- |
+| Link Position | Bool | Toggle whether your avatar should follow the GameObject's position transformations. |
+| Link Rotation | Bool | Toggle whether your avatar should follow the GameObject's global rotation. |
 
 ### Blendshape Param Link
-Sets specific mesh blendshape value based on a parameter. This can be used to control blendshapes of non-Avatar meshes
+This component links the blendshape value of a mesh's blendshape on the attached GameObject to a parameter in VNyan. This component can be used to control blendshapes of non-Avatar meshes.
+| Name | Type | Description |
+| --- | --- | --- |
+| VNyan Parameter Name | String | The name of the parameter used in VNyan to control the mesh blendshape. |
+| Blendshape Name | String | The name of the blendshape on the mesh to be controlled by the specified parameter. |
+| Mesh | SkinnedMeshRenderer | The SkinnedMeshRenderer component of the target mesh. |
+|Update Mode | - | Indicate at which events the Animator Parameter value should be updated. This setting has three options: <ul><li>**Every Frame** - The Animator parameter is updated every frame (default).</li><li>**On Enable** - Update the Animoator Parameter when the animation is triggered.</li><li>**On Awake** - Update the Animator Parameter only when the animated object is first loaded in.</li></ul> | 
 
 ### Call VNyan Trigger
 Calls a Trigger-callback node in VNyan's Node Graph
