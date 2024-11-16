@@ -56,7 +56,9 @@ This component will make the GameObject call a Trigger-callback node in VNyan's 
 | Trigger Name | String | The name of the trigger to call, as used in VNyan. |
 
 ### Camera Look At
-Orients the GameObject to always look at the camera
+This component will force the GameObject to which it is attached to always face the camera. The side of the GameObject that faces the Game camera in Unity will be the side facing the camera in VNyan.
+
+# I GOT TO HERE
 
 ### Droppable Object
 Include this script on your game object to export the prop as a droppable object (with the extension `.vndrop`). You can set a separate game object to render on collision, allowing you to set up particle effects. You can also set whether the object should be sticky and whether they will destroy when colliding with your avatar or another object.
