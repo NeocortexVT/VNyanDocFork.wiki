@@ -2,7 +2,7 @@ The VNyan SDK is used to turn your Unity projects into assets for VNyan. With th
 
 You can find the VNyan SDK under downloads on our [[Itch page|https://suvidriel.itch.io/vnyan]]. Once downloaded and extracted, you can add the SDK to your unity project by importing the .unitypackage file. When using the VNyan SDK, it is recommended to work in Unity version: **[Unity 2020.3.48](https://unity.com/releases/editor/whats-new/2020.3.48)** with **[UniVRM 0.104](https://github.com/vrm-c/UniVRM/releases/tag/v0.104.0)**. Issues may arise when the VNyan SDK is used with other versions of Unity or uniVRM. 
 
-## Making Custom Assets
+## Converting Custom Assets for VNyan
 ### Dropable Objects
 ### Throwable Items
 ### Edible Items
