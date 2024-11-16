@@ -12,8 +12,7 @@ Used to link VNyan parameters to the float parameters of an animator. You can us
 | VNyan Parameter Name | String | The name of the parameter in VNyan that should be linked with the animator. | 
 | Animator Parameter Name | String | The name of the parameter in the animator that should be linked with the given VNyan parameter. | 
 | Animator | Animator|  The animator object that needs to be controlled with the given VNyan parameter. | 
-| Update Mode | - | Indicate at which events the Animator Parameter value should be updated. This setting has three options: 
-<ul><li>**Every Frame** - The Animator parameter is updated every frame (default).</li><li>On Enable - Update the Animoator Parameter when the animation is triggered.</li><li>On Awake | Update the Animator Parameter only when the animated object is first loaded in.</li></ul> | 
+| Update Mode | - | Indicate at which events the Animator Parameter value should be updated. This setting has three options: <ul><li>**Every Frame** - The Animator parameter is updated every frame (default).</li><li>On Enable - Update the Animoator Parameter when the animation is triggered.</li><li>On Awake | Update the Animator Parameter only when the animated object is first loaded in.</li></ul> | 
 
 
 ### Avatar Bone Follower
