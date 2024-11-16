@@ -114,8 +114,15 @@ You will find the following options in the **Colliders etc** menu:
 | --- | --- | --- |
 | Avatar Colliders | Show Colliders | Activates a green sphere that indicates the collider boundary of you avatar's head and torso. It is recommended not to adjust collider settings while this setting is off. |
 | | Head Size | Adjust the size of your avatar's head collider. |
-
-There are also settings specific for the placement of food items here.
+| | Head Offset | Adjust the height of your avatar's head collider. |
+| | Torso Size | Adjust the size of your avatar's torso collider. |
+| | Torso Offset | Adjust the height of your avatar's torso collider. |
+| Mouth Collider | Show Collider | Activates a green sphere that indicates the collider boundary of you avatar's mouth. This collider detects when edible objects are treated as being eaten. It is recommended not to adjust collider settings while this setting is off. |
+| | Size | Adjust the size of your avatar's mouth collider. |
+| | Depth | Adjust your avatar's mouth collider forwards or backwards. |
+| | Height | Adjust the height of your avatar's mouth collider. |
+| Right/Left Food Offsets | Pos X/Y/Z | Adjust the position of food items that are spawned in your right/left hand. |
+| Right/Left Food Offsets | Rot X/Y/Z | Adjust the rotiation of food items that are spawned in your right/left hand. |
 
 ## Gestures
 Gestures were introduced in VNyan 1.4.4.
