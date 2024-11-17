@@ -3,7 +3,13 @@ The VNyan SDK is used to turn your Unity projects into assets for VNyan. With th
 You can find the VNyan SDK under downloads on our [[Itch page|https://suvidriel.itch.io/vnyan]]. Once downloaded and extracted, you can add the SDK to your unity project by importing the .unitypackage file. When using the VNyan SDK, it is recommended to work in Unity version: **[Unity 2020.3.48](https://unity.com/releases/editor/whats-new/2020.3.48)** with **[UniVRM 0.104](https://github.com/vrm-c/UniVRM/releases/tag/v0.104.0)**. Issues may arise when the VNyan SDK is used with other versions of Unity or uniVRM. 
 
 ## Converting Custom Assets for VNyan
-### Dropable Objects
+### [[Droppable ObjectsVNyan-SDK#droppable-object]]
+To convert a Unity GameObject to a VNyan droppable object, first import the VNyan SDK to your Unity project. Then, you must make sure the GameObject you want to convert is placed in a new, empty GameObject. Next, attach a [[VNyan Droppable Object component|VNyan-SDK#droppable-object]], as well as a Unity Rigid Body component to the top-level, empty GameObject. Then select the top-level GameObject, open the VNyan SDK dropdown menu in the menu bar at the top of the screen and select `Export Droppable`. 
+
+If you want the object to collide with your avatar or other objects, you must also add a collider component (either a Box or Capsule collider). You will need to set a Physic Material for the collider as well. If you want audio to play upon collision, you can add an Audio Source. You can set a separate game object to render on collision, allowing you to set up particle effects. You can also set whether the object should be sticky and whether they will destroy when colliding with your avatar or another object.
+
+Droppable objects can collide with each other, meaning that they can pile up on top of each other over time. When making a droppable object, don't include other conflicting scripts on the object (like the Throwable Object script), otherwise collision with other dropped items might not function properly.
+
 ### Throwable Items
 ### Edible Items
 ### Worlds
@@ -66,14 +72,13 @@ This component will make the GameObject call a Trigger-callback node in VNyan's 
 ### Camera Look At
 This component will force the GameObject to which it is attached to always face the camera. The side of the GameObject that faces the Game camera in Unity will be the side facing the camera in VNyan.
 
-# I GOT TO HERE
-
 ### Droppable Object
-Include this script on your game object to export the prop as a droppable object (with the extension `.vndrop`). You can set a separate game object to render on collision, allowing you to set up particle effects. You can also set whether the object should be sticky and whether they will destroy when colliding with your avatar or another object.
-
-The script expects a Rigidbody applied to the game object to work. If you want the object to collide with your avatar or other objects, you must also add a collider (either a Box or Capsule collider). The collider will need you to set a Physic Material as well. If you want audio to play upon collision, you can add an Audio Source.
-
-Droppable objects can collide with each other, meaning that they can pile up on top of each other over time. When making a droppable object, don't include other conflicting scripts on the object (like the Throwable Object script), otherwise collision with other dropped items might not function properly.
+This script must be included on your game object to export the prop as a droppable object (with the extension `.vndrop`), together with a rigid body component.
+| Name | Type | Description |
+| --- | --- | --- |
+| Collision Particle Prefab | GameObject | A prefab of a GameObject with particle effects. These particle effects will play when the droppable object collides with another object. |
+| Destroy On Collision | Bool | Toggle whether the droppable object should despawn upon colliding with another object. The object despawns after any attached particle effect is triggered, so particles will still spawn if the droppable object is destroyed <!--Double Check--> |
+| Object Is Sticky | Bool | Toggle whether the droppable object should stick to objects it collides with. |
 
 ### Edible Item
 Include this script in your GameObject when making Edible Items
