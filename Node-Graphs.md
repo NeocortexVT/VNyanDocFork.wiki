@@ -3,16 +3,21 @@ VNyan uses an easy to use Node Graph-based interface allowing you to design chat
 
 ## Graphs
 
-VNyan graphs are separated pages for your node setups. They can be exported and loaded, allowing for sharing with others.
+VNyan graphs are separated pages for your node setups. They can be exported and loaded as JSON files, allowing you to share them with others.
 
-Graphs can be rearranged using the arrows on the top right of the menu and can be toggled off, preventing them from running. The graph order can dictate the order that nodes execute, which may sometimes be relevant if two graphs are connected in some way by using the same parameters, triggers, or if they activate nodes that override each other.
-
-Graphs are saved as JSON files.
+The graph order can be rearranged using the arrows on the top right of the menu. At the bottom of the node graph window, you can toggle graphs on and off, preventing them from running, as well as rename them. The graph order can dictate the order that nodes execute, which may sometimes be relevant if two graphs are connected in some way by using the same parameters, triggers, or if they activate nodes that override each other.
 
 You can navigate in graphs by dragging with the middle mouse button, and zooming in and out with the scroll wheel.
 
 ## Nodes
-Nodes are the main building blocks of VNyan Graphs. They can any number of input sockets and output sockets depending on each node's function. Wires can be drawn between the input and output sockets of other nodes to chain when and how different nodes activate.
+Nodes are the main building blocks of VNyan Graphs. They can have any number of input and/or output sockets depending on each node's function. Wires can be drawn between the output socket of one node and the input socket of another node. There is no limit to the amount of nodes that can be chained together, or how many nodes are connected with each socket (though connecting too many nodes to one socket may make it difficult to troubleshoot your graphs).
+
+VNyan nodes have three types of sockets:
+| Type | Color | Description |
+| --- | --- | --- |
+| Call sockets | Yellow | Output sockets send a signal to  |
+| Listener Sockets | Teal | |
+| Value Sockets | Red | |
 
 ADD SOCKET OVERVIEW: CALL, LISTEN, INPUT SOCKETS
 
