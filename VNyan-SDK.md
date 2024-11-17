@@ -81,7 +81,10 @@ This script must be included on your game object to export the prop as a droppab
 | Object Is Sticky | Bool | Toggle whether the droppable object should stick to objects it collides with. |
 
 ### Edible Item
-Include this script in your GameObject when making Edible Items
+This script must be included on your game object to export the prop as an edible item (with the extension `.vnnom`), together with a collider component.
+| Name | Type | Description |
+| --- | --- | --- |
+| Eat Particle | GameObject | A prefab of a GameObject with particle effects that play when the edible object is eaten. |
 
 ### Injected Anim
 Used to create vnanim-files. Place this inside an empty GameObject and link a Unity Humanoid anim-file
