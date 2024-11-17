@@ -224,7 +224,7 @@ This component is used to set up the Lightmap of your custom world.
 Lightmap textures:
 | Name | Type | Description | 
 | --- | --- | --- |
-| Lightmap Index | List of Classes | Lightmap Index has the following fields:<ul><li> **Renderer** - ??? </li><li>**Lightmap Index** - ???</li><li>**Offset Scale X/Y/Z/W** - ???</li><li>**Stitch Seams** - ???</li></ul> |
+| Lightmap Index | List of Classes | ???. Lightmap Index has the following fields:<ul><li> **Renderer** - ??? </li><li>**Lightmap Index** - ???</li><li>**Offset Scale X/Y/Z/W** - ???</li><li>**Stitch Seams** - ???</li></ul> |
 | LightMap | List of Textures | ??? |
 | LightMapDir | List of Textures | ??? |
 | LightMapShadow | List of Textures | ??? |
@@ -245,6 +245,6 @@ Lightmap textures:
 - VSFavatar
 
 ## VSeeFace SDK
-[VSeeFace SDK](https://github.com/emilianavt/VSeeFaceSDK) can be used with VNyan for both avatars and other assets. If the avatar model is only to be used in VNyan then **[Unity 2020.3.48](https://unity.com/releases/editor/whats-new/2020.3.48)** and **[UniVRM 0.104](https://github.com/vrm-c/UniVRM/releases/tag/v0.104.0)** should be used. However, if the model is also required to work with VSeeFace, then it's recommended to use **Unity 2019.4.31** and **[UniVRM 0.89](https://github.com/vrm-c/UniVRM/releases/tag/v0.89.0)**
+[VSeeFace SDK](https://github.com/emilianavt/VSeeFaceSDK) can be used with VNyan for both avatars and other assets. If the avatar model is only to be used in VNyan then **[Unity 2020.3.48](https://unity.com/releases/editor/whats-new/2020.3.48)** and **[UniVRM 0.104](https://github.com/vrm-c/UniVRM/releases/tag/v0.104.0)** should be used, and it is recommened to use the VNyan SDK. However, if the model is also required to work with VSeeFace, then it's recommended to use **Unity 2019.4.31** and **[UniVRM 0.89](https://github.com/vrm-c/UniVRM/releases/tag/v0.89.0)**
 
-If you require any VNyan SDK components to work on a vsfavatar, you can add them to the whitelist export in `AvatarCheck.cs` (found [here in the VSF SDK](https://github.com/emilianavt/VSeeFaceSDK/blob/master/VSF%20SDK/AvatarCheck.cs)). Or disable this check from the vsfavatar export completely. Likely the model will not work in VSeeFace anymore, but should load without issue in VNyan.
+If you require any VNyan SDK components to work on a vsfavatar exported from the VSF SDK, you can add them to the whitelist export in `AvatarCheck.cs` (found [here in the VSF SDK](https://github.com/emilianavt/VSeeFaceSDK/blob/master/VSF%20SDK/AvatarCheck.cs)), or disable this check from the vsfavatar export completely. Likely the model will not work in VSeeFace anymore, but should load without issue in VNyan. This is not necessary when exporting a vsfavatar through the VNyan SDK.
