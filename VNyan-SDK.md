@@ -87,10 +87,21 @@ This script must be included on your game object to export the prop as an edible
 | Eat Particle | GameObject | A prefab of a GameObject with particle effects that play when the edible object is eaten. |
 
 ### Injected Anim
-Used to create vnanim-files. Place this inside an empty GameObject and link a Unity Humanoid anim-file
+This script is used to create vnanim-files. This component must be attached to an empty GameObject. and link a Unity Humanoid anim-file
+| Name | Type | Description |
+| --- | --- | --- |
+| Animation Name | String | Name of the animation used in VNyan. |
+| Animation Clip | Animation Clip | A Unity Humanoid anim-file that should be imposed onto your avatar when playing the animation. |
 
 ### Orientation Trigger
-Triggers Unity Events based on GameObject's orientation in world space
+This script will trigger Unity Events based on the orientation of the GameObject it is attached to, relative to world space.
+| Name | Type | Description |
+| --- | --- | --- |
+| Transform Vector | - | ???. This setting has three options: <ul><li>**Up** - ??? (default).</li><li>**Forward** - ???.</li><li>**Right** - ???.</li></ul> |
+| World Orientation Vector X/Y/Z | Float | A vector indicating the baseline orientation of the world that the Orientation Trigger is relative to. Used in case the intended world orientation is not aligned with the default orthogonal directions.??? |
+| Dot Product Value | Float | ??? |
+| On Action | Unity Event | Unity events that should trigger when... ??? |
+| Off Action | Unity Event | Unity events that should trigger when... ??? |
 
 ### Particle Object
 Used with destruction particles linked to Throwable Items
