@@ -26,7 +26,7 @@ This component is used to link VNyan parameters to the float parameters of an an
 | VNyan Parameter Name | String | The name of the parameter in VNyan that should be linked with the animator. | 
 | Animator Parameter Name | String | The name of the parameter in the animator that should be linked with the given VNyan parameter. | 
 | Animator | Animator|  The animator object that needs to be controlled with the given VNyan parameter. | 
-| Update Mode | - | Indicate at which events the Animator Parameter value should be updated. This setting has three options: <ul><li>**Every Frame** - The Animator parameter is updated every frame (default).</li><li>**On Enable** - Update the Animoator Parameter when the animation is triggered.</li><li>**On Awake** - Update the Animator Parameter only when the animated object is first loaded in.</li></ul> | 
+| Update Mode | - | Indicate at which events the Animator Parameter value should be updated. This setting has three options: <ul><li>**Every Frame** - The Animator parameter is updated every frame (default).</li><li>**On Enable** - Update the Animator Parameter when the animation is triggered.</li><li>**On Awake** - Update the Animator Parameter only when the animated object is first loaded in.</li></ul> | 
 
 ### Avatar Bone Follower
 This component is used to link a GameObject asset's movement to the movement of a specific bone of the loaded avatar.
@@ -61,7 +61,7 @@ This component links the blendshape value of a mesh's blendshape on the attached
 | VNyan Parameter Name | String | The name of the parameter used in VNyan to control the mesh blendshape. |
 | Blendshape Name | String | The name of the blendshape on the mesh to be controlled by the specified parameter. |
 | Mesh | SkinnedMeshRenderer | The SkinnedMeshRenderer component of the target mesh. |
-|Update Mode | - | Indicate at which events the Animator Parameter value should be updated. This setting has three options: <ul><li>**Every Frame** - The Animator parameter is updated every frame (default).</li><li>**On Enable** - Update the Animoator Parameter when the animation is triggered.</li><li>**On Awake** - Update the Animator Parameter only when the animated object is first loaded in.</li></ul> | 
+|Update Mode | - | Indicate at which events the Blendshape Parameter value should be updated. This setting has three options: <ul><li>**Every Frame** - The Blendshape parameter is updated every frame (default).</li><li>**On Enable** - Update the Blendshape Parameter when the mesh is triggered.</li><li>**On Awake** - Update the Blendshape Parameter only when the blendshape mesh is first loaded in.</li></ul> | 
 
 ### Call VNyan Trigger
 This component will make the GameObject call a Trigger-callback node in VNyan's Node Graph. <!--???When is it called???-->
@@ -124,10 +124,23 @@ This component triggers Unity Events based on the proximity of the parent GameOb
 | Sensor Bone | Humanoid Bone | The humanoid bone to which the proximity trigger is linked. |
 
 ### Set Browser Content
+A component to set the content using local HTML-files for a [[UI Browser object|VNyan-SDK#ui-browser]]. ???
+| Name | Type | Description |
+| --- | --- | --- |
+| HTLM | String | The path to the local HTML file that the UI Browser should be set to. |
+| Browser | UI Browser | The UI Browser object whose content is to be set to the specified HTML file. |
+| Update Mode | - | Indicate at which events the Browser Content should be updated. This setting has three options: <ul><li>**Every Frame** - The Browser Content is updated every frame (default).</li><li>**On Enable** - Update the Browser Content when the Set Browser Content object is triggered.</li><li>**On Awake** - Update the Browser Content only when the Set Browser Content object is first loaded in.</li></ul> |
 
 ### Set Browser URL
+A component to set the content using URLs for a [[UI Browser object|VNyan-SDK#ui-browser]]. ???
+| Name | Type | Description |
+| --- | --- | --- |
+| HTLM | String | The URL of the webpage that the UI Browser should be set to. |
+| Browser | UI Browser | The UI Browser object whose content is to be set to the specified URL file. |
+| Update Mode | - | Indicate at which events the Browser Content should be updated. This setting has three options: <ul><li>**Every Frame** - The Browser Content is updated every frame (default).</li><li>**On Enable** - Update the Browser Content when the Set Browser Content object is triggered.</li><li>**On Awake** - Update the Browser Content only when the Set Browser Content object is first loaded in.</li></ul> |
 
 ### Set Layer
+
 
 ### Set Parameter
 
