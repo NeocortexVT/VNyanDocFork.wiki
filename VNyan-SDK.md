@@ -142,6 +142,7 @@ A component to set the content using URLs for a [[UI Browser object|VNyan-SDK#ui
 ### Set Layer
 Set the Rendering Layer in which the parent GameObject will be rendered in VNyan. ??? Use???
 | Name | Type | Description |
+| --- | --- | --- |
 | Layer Name | String | The name of the layer that the GameObject will be rendered in. |
 
 ### Set Parameter
@@ -152,6 +153,12 @@ Set a parameter value. ??? When ???
 | Parameter value | Float | Value that the named parameter should be set to. |
 
 ### Set Shader Float From Param
+Adjust a float value in the shader of the targeted material to the value of a VNyan parameter.
+| Name | Type | Description |
+| Target Material | Material | The material whose shader should be reactive to the specified VNyan parameter. |
+| Shader Parameter | String | The name of the parameter in the target material's shader that should be adjusted based on the specified VNyan Parameter. |
+| Vnyan Parameter | String | The name of the parameter in VNyan that should be linked with the shader parameter. |
+| Update Mode | - | Indicate at which events the shader parameter should be updated. This setting has three options: <ul><li>**Every Frame** - The shader parameter is updated every frame.</li><li>**On Enable** - Update the shader parameter when the parent GameObject is triggered.</li><li>**On Awake** - Update the shader parameter only when the parent GameObject is first loaded in (default).</li></ul> |
 
 ### Set Text Value
 
