@@ -220,7 +220,23 @@ This script must be included on your game object to export the GameObject as a w
 | Post Process Volume Container | GameObject | ??? |
 
 ### World Lightmap Settings
-|
+This component is used to set up the Lightmap of your custom world.
+Lightmap textures:
+| Name | Type | Description | 
+| --- | --- | --- |
+| Lightmap Index | List of Classes | Lightmap Index has the following fields:<br /> **Renderer** - ??? <br /> **Lightmap Index** - ??? <br /> **Offset Scale X/Y/Z/W** - ??? <br /> **Stitch Seams** - ??? |
+| LightMap | List of Textures | ??? |
+| LightMapDir | List of Textures | ??? |
+| LightMapShadow | List of Textures | ??? |
+| LightMaps Mode | - | ??? |
+| Ambient Mode | - | ??? |
+| Ambient Color | Color | ??? |
+| Ambient Skybox | Material | ??? |
+| Ambient Equator | Color | ??? |
+| Ambient Ground | Color | ??? |
+| Ambient Sky Color | Color | ??? |
+| Ambient Probe | List of Floats | ??? |
+| Ambient Intensity | Float | ??? |
 
 ## Other Whitelisted Components
 - uWindowCapture
