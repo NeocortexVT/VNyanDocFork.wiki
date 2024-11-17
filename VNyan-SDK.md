@@ -224,12 +224,12 @@ This component is used to set up the Lightmap of your custom world.
 Lightmap textures:
 | Name | Type | Description | 
 | --- | --- | --- |
-| Lightmap Index | List of Classes | Lightmap Index has the following fields:<br /> **Renderer** - ??? <br /> **Lightmap Index** - ??? <br /> **Offset Scale X/Y/Z/W** - ??? <br /> **Stitch Seams** - ??? |
+| Lightmap Index | List of Classes | Lightmap Index has the following fields:<ul><li> **Renderer** - ??? </li><li>**Lightmap Index** - ???</li><li>**Offset Scale X/Y/Z/W** - ???</li><li>**Stitch Seams** - ???</li></ul> |
 | LightMap | List of Textures | ??? |
 | LightMapDir | List of Textures | ??? |
 | LightMapShadow | List of Textures | ??? |
-| LightMaps Mode | - | ??? |
-| Ambient Mode | - | ??? |
+| LightMaps Mode | - | ???. This setting has three options:<ul><li>**Non-Directional** - ??? (Default)</li><li>**Everything** - ???</li><li>**Combined Directional** - ???</li></ul> |
+| Ambient Mode | - | ???. This setting has four options:<ul><li>**Trilight** - ???</li><li>**Skybox** - ???</li><li>**Flat** - ???</li><li>**Custom** - ???</li></ul> |
 | Ambient Color | Color | ??? |
 | Ambient Skybox | Material | ??? |
 | Ambient Equator | Color | ??? |
