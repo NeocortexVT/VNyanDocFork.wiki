@@ -189,7 +189,12 @@ This script must be included on your game object to export the item as a throwab
 | Look At Target At Spawn | Bool | Toggle whether the throwable object should be reoriented towards its target upon spawning. |
 
 ### UI Browser
-Use this component to bind a VNyan UI Browser to the GameObject. Contents can be changed using the [[Set Browser Content|VNyan-SDK#set-browser-content]] and [[Set Browser URL|VNyan-SDK#set-browser-url]] components.
+Use this component to bind a VNyan UI Browser to specific GameObjects. Contents can be changed using the [[Set Browser Content|VNyan-SDK#set-browser-content]] and [[Set Browser URL|VNyan-SDK#set-browser-url]] components. 
+| Name | Type | Description |
+| --- | --- | --- |
+| URL | String | URL of the page that should be loaded into the UI Browser by default. |
+| Height | Int | Specify the height of the UI Browser window in pixels. |
+| Width | Int | Specify the width of the UI Browser window in pixels. |
 
 ### VNyan Camera
 
