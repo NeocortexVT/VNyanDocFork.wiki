@@ -3,7 +3,7 @@ The VNyan SDK is used to turn your Unity projects into assets for VNyan. With th
 You can find the VNyan SDK under downloads on our [[Itch page|https://suvidriel.itch.io/vnyan]]. Once downloaded and extracted, you can add the SDK to your unity project by importing the .unitypackage file. When using the VNyan SDK, it is recommended to work in Unity version: **[Unity 2020.3.48](https://unity.com/releases/editor/whats-new/2020.3.48)** with **[UniVRM 0.104](https://github.com/vrm-c/UniVRM/releases/tag/v0.104.0)**. Issues may arise when the VNyan SDK is used with other versions of Unity or uniVRM. 
 
 ## Converting Custom Assets for VNyan
-### [[Droppable ObjectsVNyan-SDK#droppable-object]]
+### [[Droppable Objects|VNyan-SDK#droppable-object]]
 To convert a Unity GameObject to a VNyan droppable object, first import the VNyan SDK to your Unity project. Then, you must make sure the GameObject you want to convert is placed in a new, empty GameObject. Next, attach a [[VNyan Droppable Object component|VNyan-SDK#droppable-object]], as well as a Unity Rigid Body component to the top-level, empty GameObject. Then select the top-level GameObject, open the VNyan SDK dropdown menu in the menu bar at the top of the screen and select `Export Droppable`. 
 
 If you want the object to collide with your avatar or other objects, you must also add a collider component (either a Box or Capsule collider). You will need to set a Physic Material for the collider as well. If you want audio to play upon collision, you can add an Audio Source. You can set a separate game object to render on collision, allowing you to set up particle effects. You can also set whether the object should be sticky and whether they will destroy when colliding with your avatar or another object.
