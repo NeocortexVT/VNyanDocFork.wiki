@@ -102,12 +102,13 @@ This script will trigger Unity Events based on the orientation of the GameObject
 | Transform Vector | - | ???. This setting has three options: <ul><li>**Up** - ??? (default).</li><li>**Forward** - ???.</li><li>**Right** - ???.</li></ul> |
 | World Orientation Vector X/Y/Z | Float | A vector indicating the baseline orientation of the world that the Orientation Trigger is relative to. Used in case the intended world orientation is not aligned with the default orthogonal directions.??? |
 | Dot Product Value | Float | ??? |
-| On Action | Unity Event | Unity events that should trigger when... ??? |
-| Off Action | Unity Event | Unity events that should trigger when... ??? |
+| On Action | Unity Event | A list of Unity events that should trigger when... ??? |
+| Off Action | Unity Event | A list of Unity events that should trigger when... ??? |
 
 ### Particle Object
 This script is used to create destruction particles linked to Throwable Items (and Droppables???)
 | Name | Type | Description |
+| --- | --- | --- |
 | Destroy Seconds | Float | Amount of time to pass before particles despawn after spawning. |
 | Spawn With Parent Rotation | Bool | Toggle whether the Particle Object should copy the rotation transformation of the object that spawned it. |
 | Copy Parent Velocity | Bool | Toggle whether spawned particles should maintain the movement of the object that spawned it. |
