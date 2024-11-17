@@ -39,10 +39,10 @@ To convert a Unity GameObject to a VNyan prop item, first import the VNyan SDK t
 ### Custom Objects
 ???
 
-### [[Injected Animations|Injected Anim]]
+### [[Injected Animations|VNyan-SDK#injected-anim]]
 Injected animations are animations that describe bone movements of a humanoid avatar. They do not contain any specific information on the mesh or bone shapes, and so can be applied to any model with the humanoid armature. VNyan injected animations are stored as `.vnanim` files.
 
-To create injected animations, create a Unity Humanoid Animation file of the desired animation first. Then create an empty GameObject, and attach the [[Injected Animation component|Injected Anim]] to it. Provide a name for the animation that is used in VNyan to select the animation and add a reference to the Unity Humanoid Animation file. Then select the GameObject, open the VNyan SDK dropdown menu in the menu bar at the top of the screen and select `Export Injected Anim`. 
+To create injected animations, create a Unity Humanoid Animation file of the desired animation first. Then create an empty GameObject, and attach the [[Injected Animation component|VNyan-SDK#injected-anim]] to it. Provide a name for the animation that is used in VNyan to select the animation and add a reference to the Unity Humanoid Animation file. Then select the GameObject, open the VNyan SDK dropdown menu in the menu bar at the top of the screen and select `Export Injected Anim`. 
 
 ???
 
