@@ -23,7 +23,7 @@ VNyan nodes have three types of sockets:
 There are four main categories of nodes in VNyan:
 | Type | Description |
 | --- | --- |
-| [[Callback nodes|Callback Nodes]] | Nodes that send triggers on different events |
+| [Callback nodes](Callback Nodes) | Nodes that send triggers on different events |
 | [[Action nodes|Action Nodes]] | Nodes that apply an action or effect when triggered. |
 | [[Gateway nodes|Gateway Nodes]] | Conditional Nodes, Filter Nodes, and Nodes with more specific or complex operations. |
 | [[Value nodes|Value Nodes]] | Nodes used to manipulate input and output values from parameters or other nodes. |
