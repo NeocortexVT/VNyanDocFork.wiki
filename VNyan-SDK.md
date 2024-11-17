@@ -4,6 +4,8 @@ You can find the VNyan SDK under downloads on our [[Itch page|https://suvidriel.
 
 ## Converting Custom Assets for VNyan
 ### [[Droppable Objects|VNyan-SDK#droppable-object]]
+Droppable items are items that can be dropped onto your avatar. These can be used to set up toggles, redeems or other effects, so that a specified number of these objects drop onto your avatar when triggered. Droppable objects can be configured to trigger other effects on collision. VNyan droppable items are `.vndrop` files.
+
 To convert a Unity GameObject to a VNyan droppable object, first import the VNyan SDK to your Unity project. Then, you must make sure the GameObject you want to convert is placed in a new, empty GameObject. Next, attach a [[VNyan Droppable Object component|VNyan-SDK#droppable-object]], as well as a Unity Rigid Body component to the top-level, empty GameObject. Then select the top-level GameObject, open the VNyan SDK dropdown menu in the menu bar at the top of the screen and select `Export Droppable`. 
 
 If you want the object to collide with your avatar or other objects, you must also add a collider component (either a Box or Capsule collider). You will need to set a Physic Material for the collider as well. If you want audio to play upon collision, you can add an Audio Source. You can set a separate game object to render on collision, allowing you to set up particle effects. You can also set whether the object should be sticky and whether they will destroy when colliding with your avatar or another object.
@@ -11,16 +13,45 @@ If you want the object to collide with your avatar or other objects, you must al
 Droppable objects can collide with each other, meaning that they can pile up on top of each other over time. When making a droppable object, don't include other conflicting scripts on the object (like the Throwable Object script), otherwise collision with other dropped items might not function properly.
 
 ### [[Throwable Items|VNyan-SDK#throwable-object]]
+Throwable items are items that can be thrown at your avatar. These can be used to set up toggles, redeems or other effects, so that a specified number of these objects are thrown at your avatar when triggered. Throwable items can be configured to trigger other effects on collision. VNyan throwable items are `.vnthrow` files.
+
 To convert a Unity GameObject to a VNyan throwable object, first import the VNyan SDK to your Unity project. Then, you must make sure the GameObject you want to convert is placed in a new, empty GameObject. Next, attach a [[VNyan Throwable Object component|VNyan-SDK#throwable-object]], as well as a Unity Rigid Body component and a collider component (either a Box or Capsule collider) to the top-level, empty GameObject. Then select the top-level GameObject, open the VNyan SDK dropdown menu in the menu bar at the top of the screen and select `Export Throwable`. 
 
 If you want audio to play upon collision, you can add an Audio Source. You can set a separate game object to render on collision, allowing you to set up particle effects. You can also set whether the object should be sticky and whether they will destroy when colliding with your avatar or another object.
 
 Throwable objects can collide with each other???, meaning that they can pile up on top of each other over time. When making a throwable object, don't include other conflicting scripts on the object (like the Droppable Object script), otherwise collision with other thrown items might not function properly.
 
-### Edible Items
+### [[Edible Items|VNyan-SDK#edible-item]]
+Edible items are items that can be eaten by your avatar. The item is eaten when it is made to collide with your avatar's [[mouth collider|Features]]. Edible items can be configured to trigger other effects on consumption. VNyan edible items are `.vnnom` files.
+
+To convert a Unity GameObject to a VNyan edible item, first import the VNyan SDK to your Unity project. Then, you must make sure the GameObject you want to convert is placed in a new, empty GameObject. Next, attach a [[VNyan Edible Item component|VNyan-SDK#edible-item]], as well as a collider component (either a Box or Capsule collider) to the top-level, empty GameObject. Then select the top-level GameObject, open the VNyan SDK dropdown menu in the menu bar at the top of the screen and select `Export Edible`. 
+
+If you want audio to play upon eating the item, you can add an Audio Source. You can set a separate game object to render on consumpion, allowing you to set up particle effects.
+
 ### Worlds
-### Props
+???
+
+### [[Props|Features#props]]
+Props are objects that are linked to one of your avatar's bones. These could, for example, be glasses for your avatar that can be toggled on and off. VNyan props are `.vnprop` files.
+
+To convert a Unity GameObject to a VNyan prop item, first import the VNyan SDK to your Unity project. Then, you must make sure the GameObject you want to convert is placed in a new, empty GameObject. Then select the top-level GameObject, open the VNyan SDK dropdown menu in the menu bar at the top of the screen and select `Export Prop`. No special components are required for prop exports, but optional ones may be added.
+
 ### Custom Objects
+???
+
+### [[Injected Animations|Injected Anim]]
+Injected animations are animations that describe bone movements of a humanoid avatar. They do not contain any specific information on the mesh or bone shapes, and so can be applied to any model with the humanoid armature. VNyan injected animations are stored as `.vnanim` files.
+
+To create injected animations, create a Unity Humanoid Animation file of the desired animation first. Then create an empty GameObject, and attach the [[Injected Animation component|Injected Anim]] to it. Provide a name for the animation that is used in VNyan to select the animation and add a reference to the Unity Humanoid Animation file. Then select the GameObject, open the VNyan SDK dropdown menu in the menu bar at the top of the screen and select `Export Injected Anim`. 
+
+???
+
+### Bone Rotations as JSON
+???
+
+### Export VSFavatar for VNyan
+This option can be used to export `.vsfavatar` files for VNyan with requiring the VSF SDK. `.vsfavatar` files are VRM-based models, but unlike VRM files, can contain custom shaders, among other features. Contrary to the VSF SDK export, VNyan's `.vsfavatar` export does not rely on a whitelist, and so custom components are not removed from your avatar. This can be used to create custom behavior through [[VNyan plugins|Plugins]]
+
 
 ## VNyan Components
 The following is an overview of all of the VNyan SDK's custom components and their variables.
@@ -95,7 +126,7 @@ This script must be included on your game object to export the prop as an edible
 | Eat Particle | GameObject | A prefab of a GameObject with particle effects that play when the edible object is eaten. |
 
 ### Injected Anim
-This script is used to create vnanim-files. This component must be attached to an empty GameObject. and link a Unity Humanoid anim-file
+This script is used to create vnanim-files. This component must be attached to an empty GameObject.
 | Name | Type | Description |
 | --- | --- | --- |
 | Animation Name | String | Name of the animation used in VNyan. |
