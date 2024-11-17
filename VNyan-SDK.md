@@ -155,12 +155,21 @@ Set a parameter value. ??? When ???
 ### Set Shader Float From Param
 Adjust a float value in the shader of the targeted material to the value of a VNyan parameter.
 | Name | Type | Description |
+| --- | --- | --- |
 | Target Material | Material | The material whose shader should be reactive to the specified VNyan parameter. |
 | Shader Parameter | String | The name of the parameter in the target material's shader that should be adjusted based on the specified VNyan Parameter. |
 | Vnyan Parameter | String | The name of the parameter in VNyan that should be linked with the shader parameter. |
 | Update Mode | - | Indicate at which events the shader parameter should be updated. This setting has three options: <ul><li>**Every Frame** - The shader parameter is updated every frame.</li><li>**On Enable** - Update the shader parameter when the parent GameObject is triggered.</li><li>**On Awake** - Update the shader parameter only when the parent GameObject is first loaded in (default).</li></ul> |
 
 ### Set Text Value
+A script that will adjust the text value of a Text component. 
+| Name | Type | Description |
+| --- | --- | --- |
+| Text Component | Text | A Text component that will be adjusted by the script. Only one type of Text component is required. |
+| TMPro Component | TextMeshPro | A TextMeshPro component that will be adjusted by the script. Only one type of Text component is required. |
+| Text Mesh Component | Text Mesh Component | A Text Mesh component that will be adjusted by the script. Only one type of Text component is required. |
+| Text Value | String | The text that the text value of the specified Text component should be set to upon update. |
+| Update Mode | - | Indicate at which events the Text component should be updated. This setting has three options: <ul><li>**Every Frame** - The Text component is updated every frame.</li><li>**On Enable** - Update the Text component when the parent GameObject is triggered.</li><li>**On Awake** - Update the Text component only when the parent GameObject is first loaded in (default).</li></ul> |
 
 ### Set Transform From Param
 
