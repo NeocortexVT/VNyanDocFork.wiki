@@ -79,7 +79,7 @@ This script must be included on your game object to export the prop as a droppab
 | Name | Type | Description |
 | --- | --- | --- |
 | Collision Particle Prefab | GameObject | A prefab of a GameObject with particle effects. These particle effects will play when the droppable object collides with another object. |
-| Destroy On Collision | Bool | Toggle whether the droppable object should despawn upon colliding with another object. The object despawns after any attached particle effect is triggered, so particles will still spawn if the droppable object is destroyed <!--Double Check--> |
+| Destroy On Collision | Bool | Toggle whether the droppable object should despawn upon colliding with another object. The object despawns after any attached particle effect is triggered, so particles will still spawn if the droppable object is destroyed ??? |
 | Object Is Sticky | Bool | Toggle whether the droppable object should stick to objects it collides with. |
 
 ### Edible Item
@@ -172,7 +172,7 @@ A script that will adjust the text value of a Text component.
 | Update Mode | - | Indicate at which events the Text component should be updated. This setting has three options: <ul><li>**Every Frame** - The Text component is updated every frame.</li><li>**On Enable** - Update the Text component when the parent GameObject is triggered.</li><li>**On Awake** - Update the Text component only when the parent GameObject is first loaded in (default).</li></ul> |
 
 ### Set Transform From Param
-Set the transform values of the parent GameObject based on specified VNyan Parameters.
+Link the transform values of the parent GameObject based on specified VNyan Parameters.
 | Name | Type | Description |
 | --- | --- | --- |
 | Set Position <br /> Set Rotation <br /> Set Scale | Bool | Toggle whether the specific transformation values should be adjusted by a VNyan parameter. |
@@ -180,7 +180,13 @@ Set the transform values of the parent GameObject based on specified VNyan Param
 | Use World Space | Bool | Toggle whether the VNyan parameters encode the local or global transformation values of the target GameObject. |
 
 ### Throwable Object
-
+This script must be included on your game object to export the item as a throwable object (with the extension `.vnthrow`), together with a rigid body component and a collider component.
+| Name | Type | Description |
+| --- | --- | --- |
+| Collision Particle Prefab | GameObject | A prefab of a GameObject with particle effects. These particle effects will play when the throwable object collides with another object. |
+| Destroy On Collision | Bool | Toggle whether the throwable object should despawn upon colliding with another object. The object despawns after any attached particle effect is triggered, so particles will still spawn if the throwable object is destroyed ??? |
+| Object Is Sticky | Bool | Toggle whether the throwable object should stick to objects it collides with. |
+| Look At Target At Spawn | Bool | Toggle whether the throwable object should be reoriented towards its target upon spawning. |
 
 ### UI Browser
 
