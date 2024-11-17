@@ -176,7 +176,7 @@ Link the transform values of the parent GameObject based on specified VNyan Para
 | Name | Type | Description |
 | --- | --- | --- |
 | Set Position <br /> Set Rotation <br /> Set Scale | Bool | Toggle whether the specific transformation values should be adjusted by a VNyan parameter. |
-| Param Pos X/Y/Z <br /> Param Rot X/Y/Z <br /> Param Scale X/Y/Z | String | Specify the names of the parameter that should be linked with the GameObject's transformation values. |
+| <div class="box nowrap"> Param Pos X/Y/Z <br /> Param Rot X/Y/Z <br /> Param Scale X/Y/Z </div> | String | Specify the names of the parameter that should be linked with the GameObject's transformation values. |
 | Use World Space | Bool | Toggle whether the VNyan parameters encode the local or global transformation values of the target GameObject. |
 
 ### Throwable Object
