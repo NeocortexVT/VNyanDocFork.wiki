@@ -104,7 +104,12 @@ This script will trigger Unity Events based on the orientation of the GameObject
 | Off Action | Unity Event | Unity events that should trigger when... ??? |
 
 ### Particle Object
-Used with destruction particles linked to Throwable Items
+This script is used to create destruction particles linked to Throwable Items (and Droppables???)
+| Name | Type | Description |
+| Destroy Seconds | Float | Amount of time to pass before particles despawn after spawning. |
+| Spawn With Parent Rotation | Bool | Toggle whether the Particle Object should copy the rotation transformation of the object that spawned it. |
+| Copy Parent Velocity | Bool | Toggle whether spawned particles should maintain the movement of the object that spawned it. |
+| Spawn With Parent Scale | Bool | Toggle whether the spawned particles should inherit the scale transformation of the object that spawned it. |
 
 ### Proximity Trigger
 Triggers Unity Events based on GameObject's proximity to loaded Avatar's bone
