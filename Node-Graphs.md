@@ -24,9 +24,9 @@ There are four main categories of nodes in VNyan:
 | Type | Description |
 | --- | --- |
 | [Callback nodes](./Callback-Nodes) | Nodes that send triggers on different events |
-| [[Action nodes|Action Nodes]] | Nodes that apply an action or effect when triggered. |
-| [[Gateway nodes|Gateway Nodes]] | Conditional Nodes, Filter Nodes, and Nodes with more specific or complex operations. |
-| [[Value nodes|Value Nodes]] | Nodes used to manipulate input and output values from parameters or other nodes. |
+| [Action nodes](./Action-Nodes) | Nodes that apply an action or effect when triggered. |
+| [Gateway nodes](./Gateway-Nodes) | Conditional Nodes, Filter Nodes, and Nodes with more specific or complex operations. |
+| [Value nodes](./Value-Nodes) | Nodes used to manipulate input and output values from parameters or other nodes. |
 
 ## [[Parameters|Parameters]]
 Most node input fields are able to take parameters as input. For text fields (like parameter or blendshape names), use text parameters with angled brackets like this: `<parameter>`. You can also combine text strings with parameters within text fields (for example, if you wanted the id to be `object[parameter]`). For number fields, use number parameters with square brackets like this: `[parameter]`.
