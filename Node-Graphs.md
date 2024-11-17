@@ -24,7 +24,7 @@ There are four main categories of nodes in VNyan:
 | [Value nodes](./Value-Nodes) | Nodes used to manipulate input and output values from parameters or other nodes. |
 
 ### Socket Types
-Sockets are sued to connect different inputs and output from nodes with one another. VNyan nodes have three types of sockets:
+Sockets are used to connect different inputs and outputs from nodes with one another. VNyan nodes have three types of sockets:
 | Type | Color | Description |
 | --- | --- | --- |
 | Call sockets | Yellow | These sockets send a trigger to all connected Listener sockets, activating the nodes it is connected to. Call Sockets can be found on Callback Nodes and Gateway Nodes. At least one Call Socket per node should be connected to at least one Listener Socket for the node to have an effect. Call Sockets do **not** send over values from one node to another. For this, see Value Sockets. |
