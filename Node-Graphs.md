@@ -10,27 +10,26 @@ The graph order can be rearranged using the arrows on the top right of the menu.
 You can navigate in graphs by dragging with the middle mouse button, and zooming in and out with the scroll wheel.
 
 ## Nodes
-Nodes are the main building blocks of VNyan Graphs. They can have any number of input and/or output sockets depending on each node's function. Wires can be drawn between the output socket of one node and the input socket of another node. There is no limit to the amount of nodes that can be chained together, or how many nodes are connected with each socket (though connecting too many nodes to one socket may make it difficult to troubleshoot your graphs).
+Nodes are the main building blocks of VNyan Graphs. They can have any number of input and/or output sockets depending on each node's function. Wires can be drawn between the output socket of one node and the input socket of another node. There is no limit to the amount of nodes that can be chained together, or how many nodes are connected with each socket, but activation triggers will only flow from Call Sockets to Listener sockets (connecting too many nodes to one socket may make it difficult to troubleshoot your graphs). The order that nodes are wired into a socket generally dictates the order that the nodes execute. However, this is not always reliable and the order can sometimes change on application restart or when loading the graph (when the order of execution is important for your graph setup, the **Ordered Execution** node should be used).
 
 VNyan nodes have three types of sockets:
 | Type | Color | Description |
 | --- | --- | --- |
-| Call sockets | Yellow | Output sockets send a signal to  |
-| Listener Sockets | Teal | |
-| Value Sockets | Red | |
-
-ADD SOCKET OVERVIEW: CALL, LISTEN, INPUT SOCKETS
-
-You can connect multiple wires to each socket. The order that nodes are wired into a socket generally dictates the order that the nodes execute. However, this is not always reliable and the order can sometimes change on application restart or when loading the graph (if the order is important for your graph setup, the **Ordered Execution** node should be used).
+| Call sockets | Yellow | These sockets send a trigger to all connected Listener sockets, activating the nodes it is connected to. Call Sockets can be found on Callback Nodes and Gateway Nodes. At least one Call Socket per node should be connected to at least one Listener Socket for the node to have an effect. Call Sockets do **not** send over values from one node to another. For this, see Value Sockets. |
+| Listener Sockets | Teal | These sockets listen for a trigger signal from all connected Call sockets. These triggers will activate the node these Listener Sockets are on. They can be found on Action Nodes and Gateway Nodes. All nodes have a maximum of one Listener Socket. Listener Sockets do **not** receive values from other nodes. For this, see Value Sockets. |
+| Value Sockets | Red | Value Sockets can be both input and output sockets, depending on their position on the node. Input Value Sockets are aligned on the left side of the node, and Output Value Sockets are aligned on the right of the node. Connecting Output Value Sockets to Input Value Sockets allows you to easily assign output values from one node to the variables of another. Output Value Sockets are typically found on Callback Node and Value Nodes, and Input Value Sockets are typically found on Action Nodes, Gateway Nodes and Value Nodes. |
 
 ### Node Types
-* [[Callback nodes|Callback Nodes]] - Nodes that send trigger on different events.
-* [[Action nodes|Action Nodes]] - Nodes that apply an action or effect when triggered.
-* [[Gateway nodes|Gateway Nodes]] - Conditional Nodes and Nodes with more specific or complex operations
-* [[Value nodes|Value Nodes]] - Nodes used to manipulate input and output values from parameters or other nodes.
+There are four main categories of nodes in VNyan:
+| Type | Description |
+| --- | --- |
+|[[Callback nodes|Callback Nodes]] | Nodes that send triggers on different events |
+|[[Action nodes|Action Nodes]] | Nodes that apply an action or effect when triggered. |
+|[[Gateway nodes|Gateway Nodes]] | Conditional Nodes, Filter Nodes, and Nodes with more specific or complex operations. |
+|[[Value nodes|Value Nodes]] | Nodes used to manipulate input and output values from parameters or other nodes. |
 
 ## [[Parameters|Parameters]]
-Most node input fields are able to take in parameters. For text fields (like parameter or blendshape names), use text parameters with angled brackets like this: `<parameter>`. You can also combine text strings with parameters within text fields (for example, if you wanted the id to be `object[parameter]`). For number fields, use number parameters with square brackets like this: `[parameter]`.
+Most node input fields are able to take parameters as input. For text fields (like parameter or blendshape names), use text parameters with angled brackets like this: `<parameter>`. You can also combine text strings with parameters within text fields (for example, if you wanted the id to be `object[parameter]`). For number fields, use number parameters with square brackets like this: `[parameter]`.
 
 ### More Info
 - [[Parameter Types|Parameters#parameters-types]]
