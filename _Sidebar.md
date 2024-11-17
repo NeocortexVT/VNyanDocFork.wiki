@@ -70,7 +70,15 @@
 
 ***
 
+<details>
+
+<summary>
+
 ## [[VNyan SDK]]
+
+</summary>
+
+
 
 <details>
 
