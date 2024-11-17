@@ -204,11 +204,23 @@ This component is used to specify the behavior of VNyan's main camera. Using thi
 | Camera Speed | Float | Specify the movement speed of the main camera. ??? |
 | Camera Smoothing | Float | Specify the amount of smoothing to apply to the main camera's movements. ??? |
 
+### Liquid Collider
+Enables VNyan's liquids to collide with the attached GameObject. Requires a collider component is attached to the GameObject. ???
 
+This component has no values that can be adjusted.
 
 ### World
+This script must be included on your game object to export the GameObject as a world (with the extension `.vnworld`).
+| Name | Type | Description |
+| --- | --- | --- |
+| Spawn Point | Transform | Specify where in the world avatars should spawn when loaded in. |
+| Skybox Material | Material | The material used for the skybox of the world. |
+| Override VNyan Ambient Light | Bool | Toggle whether the world should allow VNyan's ambient light to be active or not. |
+| Skip VNyan Direct Light | Bool | Toggle whether VNyan's direct light should be used when the world is active. |
+| Post Process Volume Container | GameObject | ??? |
 
 ### World Lightmap Settings
+|
 
 ## Other Whitelisted Components
 - uWindowCapture
