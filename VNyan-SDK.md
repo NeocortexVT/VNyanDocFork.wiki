@@ -72,6 +72,8 @@ This component will make the GameObject call a Trigger-callback node in VNyan's 
 ### Camera Look At
 This component will force the GameObject to which it is attached to always face the camera. The side of the GameObject that faces the Game camera in Unity will be the side facing the camera in VNyan.
 
+This component has no values that can be adjusted.
+
 ### Droppable Object
 This script must be included on your game object to export the prop as a droppable object (with the extension `.vndrop`), together with a rigid body component.
 | Name | Type | Description |
