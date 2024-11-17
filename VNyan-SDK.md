@@ -54,34 +54,33 @@ This option can be used to export `.vsfavatar` files for VNyan with requiring th
 
 
 ## VNyan Components
-The following is an overview of all of the VNyan SDK's custom components and their variables.
+The following is an overview of all of the VNyan SDK's custom components, their function and their settings.
 - [[Anim Param Link|VNyan-SDK#Anim-Param-Link]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
-- [[Anim Param Link|VNyan-SDK#]]
+- [[Avatar Bone Follower|VNyan-SDK#Avatar-Bone-Follower]]
+- [[Avatar Object Follower|VNyan-SDK#Avatar-Object-Follower]]
+- [[Avatar Transform Link|VNyan-SDK#Avatar-Transform-Link]]
+- [[Blendshape Param Link|VNyan-SDK#Blendshape-Param-Link]]
+- [[Call VNyan Trigger|VNyan-SDK#Call-VNyan-Trigger]]
+- [[Camera Look At|VNyan-SDK#Camera-Look-At]]
+- [[Droppable Object|VNyan-SDK#Droppable-Object]]
+- [[Edible Item|VNyan-SDK#Edible-Item]]
+- [[Injected Anim|VNyan-SDK#Injected-Anim]]
+- [[Orientation Trigger|VNyan-SDK#Orientation-Trigger]]
+- [[Particle Object|VNyan-SDK#Particle-Object]]
+- [[Proximity Trigger|VNyan-SDK#Proximity-Trigger]]
+- [[Set Browser Content|VNyan-SDK#Set-Browser-Content]]
+- [[Set Browser URL|VNyan-SDK#Set-Browser-URL]]
+- [[Set Layer|VNyan-SDK#Set-Layer]]
+- [[Set Parameter|VNyan-SDK#Set-Parameter]]
+- [[Set Shader Float From Param|VNyan-SDK#Set-Shader-Float-From-Param]]
+- [[Set Text Value|VNyan-SDK#Set-Text-Value]]
+- [[Set Transform From Param|VNyan-SDK#Set-Transform-From-Param]]
+- [[Throwable Object|VNyan-SDK#Throwable-Object]]
+- [[UI Browser|VNyan-SDK#UI-Browser]]
+- [[VNyan Camera|VNyan-SDK#VNyan-Camera]]
+- [[VNyan Liquid Collider|VNyan-SDK#VNyan-Liquid-Collider]]
+- [[World|VNyan-SDK#World]]
+- [[World Lightmap Settings|VNyan-SDK#World-Lightmap-Settings]]
 
 
 ### Anim Param Link
@@ -269,7 +268,7 @@ This component is used to specify the behavior of VNyan's main camera. Using thi
 | Camera Speed | Float | Specify the movement speed of the main camera. ??? |
 | Camera Smoothing | Float | Specify the amount of smoothing to apply to the main camera's movements. ??? |
 
-### Liquid Collider
+### VNyan Liquid Collider
 Enables VNyan's liquids to collide with the attached GameObject. Requires a collider component is attached to the GameObject. ???
 
 This component has no values that can be adjusted.
