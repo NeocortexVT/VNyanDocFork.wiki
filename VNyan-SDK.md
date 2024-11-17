@@ -140,9 +140,16 @@ A component to set the content using URLs for a [[UI Browser object|VNyan-SDK#ui
 | Update Mode | - | Indicate at which events the Browser Content should be updated. This setting has three options: <ul><li>**Every Frame** - The Browser Content is updated every frame (default).</li><li>**On Enable** - Update the Browser Content when the Set Browser Content object is triggered.</li><li>**On Awake** - Update the Browser Content only when the Set Browser Content object is first loaded in.</li></ul> |
 
 ### Set Layer
-
+Set the Rendering Layer in which the parent GameObject will be rendered in VNyan. ??? Use???
+| Name | Type | Description |
+| Layer Name | String | The name of the layer that the GameObject will be rendered in. |
 
 ### Set Parameter
+Set a parameter value. ??? When ???
+| Name | Type | Description |
+| --- | --- | --- |
+| Parameter Name | String | Name of the parameter that should be set. ??? |
+| Parameter value | Float | Value that the named parameter should be set to. |
 
 ### Set Shader Float From Param
 
