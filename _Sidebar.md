@@ -78,10 +78,10 @@
 
 </summary>
 
-[[Converting Custom Assets for VNyan|VNyan-SDK#Converting-Custom-Assets-for-VNyan]]
-[[VNyan Components|VNyan-SDK#VNyan-Components]]
-[[|]]
-[[|]]
+### [[Converting Custom Assets for VNyan|VNyan-SDK#Converting-Custom-Assets-for-VNyan]]
+### [[VNyan Components|VNyan-SDK#VNyan-Components]]
+### [[Other Whitelisted Components|VNyan-SDK#Other-Whitelisted-Components]]
+### [[VSeeFace SDK|VNyan-SDK#vseeface-sdk]]
 
 </details>
 
