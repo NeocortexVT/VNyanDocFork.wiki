@@ -28,7 +28,7 @@ To convert a Unity GameObject to a VNyan edible item, first import the VNyan SDK
 
 If you want audio to play upon eating the item, you can add an Audio Source. You can set a separate game object to render on consumpion, allowing you to set up particle effects.
 
-### Worlds
+### [[Worlds|VNyan-SDK#world]]
 ???
 
 ### [[Props|Features#props]]
