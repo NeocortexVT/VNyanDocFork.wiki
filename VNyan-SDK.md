@@ -176,7 +176,7 @@ Link the transform values of the parent GameObject based on specified VNyan Para
 | Name | Type | Description |
 | --- | --- | --- |
 | Set Position <br /> Set Rotation <br /> Set Scale | Bool | Toggle whether the specific transformation values should be adjusted by a VNyan parameter. |
-| Param Pos X/Y/Z\ <br /> Param Rot X/Y/Z\ <br /> Param Scale X/Y/Z\  | String | Specify the names of the parameter that should be linked with the GameObject's transformation values. |
+| Param Pos X/Y/Z<br /> Param Rot X/Y/Z<br /> Param Scale X/Y/Z | String | Specify the names of the parameter that should be linked with the GameObject's transformation values. |
 | Use World Space | Bool | Toggle whether the VNyan parameters encode the local or global transformation values of the target GameObject. |
 
 ### Throwable Object
@@ -189,6 +189,7 @@ This script must be included on your game object to export the item as a throwab
 | Look At Target At Spawn | Bool | Toggle whether the throwable object should be reoriented towards its target upon spawning. |
 
 ### UI Browser
+Use this component to bind a VNyan UI Browser to the GameObject. Contents can be changed using the [[Set Browser Content|VNyan-SDK#set-browser-content]] and [[Set Browser URL|VNyan-SDK#set-browser-url]] components.
 
 ### VNyan Camera
 
