@@ -197,6 +197,14 @@ Use this component to bind a VNyan UI Browser to specific GameObjects. Contents 
 | Width | Int | Specify the width of the UI Browser window in pixels. |
 
 ### VNyan Camera
+This component is used to specify the behavior of VNyan's main camera. Using this component overwrites the default behavior of VNyan's main camera.
+| Name | Type | Description |
+| --- | --- | --- |
+| Transition To/From Seconds | Float | Specify the transition time to/from camera positions. ??? |
+| Camera Speed | Float | Specify the movement speed of the main camera. ??? |
+| Camera Smoothing | Float | Specify the amount of smoothing to apply to the main camera's movements. ??? |
+
+
 
 ### World
 
