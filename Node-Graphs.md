@@ -1,5 +1,5 @@
 # Node Graph System
-VNyan uses an easy to use Node Graph-based interface allowing you to design chat interactions, model movements, and more!
+VNyan uses an easy-to-use Node Graph-based interface allowing you to design chat interactions, model movements, and more!
 
 ## Graphs
 
