@@ -63,7 +63,7 @@ Settings for the various service integrations available for VNyan. To connect to
 
 Integration options:
 - [[Twitch|Integrations#twitch]]
-- [[Youtube|Integrations#youtube]]; Alternative, you can use a Video ID. This ID can also be found from the URL: `https://www.youtube.com/watch?v=video_id_is_here`.
+- [[Youtube|Integrations#youtube]]; Alternatively, you can use a Video ID. This ID can also be found from the URL: `https://www.youtube.com/watch?v=video_id_is_here`.
 - [[Kick|Integrations#kick]]
 - [[Chaturbate|Integrations#chaturbate]]
 - [[Lovense|Integrations#lovense]]
