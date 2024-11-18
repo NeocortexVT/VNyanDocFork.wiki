@@ -35,7 +35,8 @@ Sends a trigger signal when a timer of the specified name runs out. Timers are s
 | Timer Name | String | Name of the timer to to listen to as specified by a [[Start Timer|Action-Nodes#start-timer]] node. |
 
 **Builtin Parameters**
-- *{timer name}* - Contains the named timer's value.
+| Name | Description |
+| {*timer name*} | A parameter that contains the named timer's value. The timer value can be read with a [[Set Parameter|Action-Nodes#set-param]] node, where the Parameter value is set to {*timer name*} (including curly brackets, replace *timer name* with the name of your timer). |
 
 **Note**
 
