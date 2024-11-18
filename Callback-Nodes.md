@@ -24,8 +24,8 @@ Sends a trigger when the specified hotkey is pressed.
 **Note**
 
 Running any application as Administrator in Windows can prevent hotkeys from being sent to the application.
-
 <br />
+
 ## Timer
 Sends a trigger signal when a timer of the specified name runs out. Timers are started with the [[Start Timer|Action-Nodes#start-timer]] node. Timer nodes can be triggered by timers started on other graphs (see noted below).
 
@@ -44,8 +44,8 @@ Sends a trigger signal when a timer of the specified name runs out. Timers are s
 If there are multiple Timer callback nodes listening for the same timer, the nodes will trigger in the order that they were created. Whenever VNyan is opened, Timer node creation order is generally dictated by Graph order, so if you are using the same timer for multiple graphs, then these graphs should activate in order left to right.
 
 In cases where two differently named Timer callback nodes are either wired into the same Action or Gateway node, two Timer nodes listen for the same timer, or multiple Timer nodes trigger nodes that would overwrite each other like Bone Rotation nodes, the *Timer that is created first in memory takes priority*. Order of execution is based on first the order that timers are wired, then on graph order. What matters is when the Timer is named and put into memory.
-
 <br />
+
 ## Trigger
 Sends a trigger signal when a [[Call Trigger|Action-Nodes#call-trigger]] node is activated.
 
@@ -67,14 +67,14 @@ Sends a trigger signal when a [[Call Trigger|Action-Nodes#call-trigger]] node is
 **Note**
 
 [[Plugins|Plugins]] can use trigger signals to interact with VNyan's node graph system. Plugins can also use the Trigger node output values to send values to the node graph, which can then be forwarded by the Trigger node's Output Value Sockets.
-
 <br />
+
 ## Application Start
 Sends a trigger signal when the application starts. This node can be used to automatically load in your avatar, set certain Blendshapes and parameters, spawn in props and custom objects, etc, on application start.
 
 This node has no input our output values.
-
 <br />
+
 ## Avatar Loaded
 Sends a trigger signal whenever an avatar is successfully loaded in.
 
@@ -82,8 +82,8 @@ Sends a trigger signal whenever an avatar is successfully loaded in.
 | Name | Type | Description |
 | --- | --- | --- |
 | Avatar | String | The file name of the avatar that was loaded in. This can be used to trigger specific effects based on which avatar was loaded in, for example using the [[Case|Gateway_nodes#Case]] node. |
-
 <br />
+
 ## World Loaded
 Sends a trigger signal whenever a world is successfully loaded in.
 
@@ -91,8 +91,8 @@ Sends a trigger signal whenever a world is successfully loaded in.
 | Name | Type | Description |
 | --- | --- | --- |
 | World | Output String | The file name of the world that was loaded in. This can be used to trigger specific effects based on which world was loaded in, for example using the [[Case|Gateway_nodes#Case]] node. |
-
 <br />
+
 ## Collision
 Sends a trigger signal whenever a specified type collision occurs.
 
@@ -107,8 +107,8 @@ Sends a trigger signal whenever a specified type collision occurs.
 | --- | --- | --- |
 | Collision Type | String | A string containing the name of the collision type that activated the node. |
 | Item Tag Filter | String | A string containing the name of the Item Tag Filter that was specified for the Collision node. |
-
 <br />
+
 ## CObject Collision
 Triggered on custom objects collision against anything
 - **Collision Type** - Collision event type to listen to
