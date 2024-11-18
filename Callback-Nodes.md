@@ -44,7 +44,7 @@ Sends a trigger signal when a timer of the specified name runs out. Timers are s
 If there are multiple Timer callback nodes listening for the same timer, the nodes will trigger in the order that they were created. Whenever VNyan is opened, Timer node creation order is generally dictated by Graph order, so if you are using the same timer for multiple graphs, then these graphs should activate in order left to right.
 
 In cases where two differently named Timer callback nodes are either wired into the same Action or Gateway node, two Timer nodes listen for the same timer, or multiple Timer nodes trigger nodes that would overwrite each other like Bone Rotation nodes, the *Timer that is created first in memory takes priority*. Order of execution is based on first the order that timers are wired, then on graph order. What matters is when the Timer is named and put into memory.
-<br />
+<br /><br />
 
 ## Trigger
 Sends a trigger signal when a [[Call Trigger|Action-Nodes#call-trigger]] node is activated.
@@ -67,13 +67,13 @@ Sends a trigger signal when a [[Call Trigger|Action-Nodes#call-trigger]] node is
 **Note**
 
 [[Plugins|Plugins]] can use trigger signals to interact with VNyan's node graph system. Plugins can also use the Trigger node output values to send values to the node graph, which can then be forwarded by the Trigger node's Output Value Sockets.
-<br />
+<br /><br />
 
 ## Application Start
 Sends a trigger signal when the application starts. This node can be used to automatically load in your avatar, set certain Blendshapes and parameters, spawn in props and custom objects, etc, on application start.
 
 This node has no input our output values.
-<br />
+<br /><br />
 
 ## Avatar Loaded
 Sends a trigger signal whenever an avatar is successfully loaded in.
