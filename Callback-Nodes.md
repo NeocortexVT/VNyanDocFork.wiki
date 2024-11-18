@@ -16,7 +16,7 @@ Local callbacks are callbacks originating from your own system, like hotkeys, yo
 ## Hotkey
 Sends a trigger when the specified hotkey is pressed.
 
-- Input Values:
+**Input Values:**
 | Name | Type | Description |
 | --- | --- | --- |
 | Set Hotkey | Hotkey | Click the button and press the key (combination) you want to set as hotkey. The node accepts most keyboard inputs except for TAB, Caps Lock, or punctuations like the semi-colon, period, etc. CTRL, ALT and SHIFT can be used as modifiers with other keys. |
@@ -29,7 +29,7 @@ Running any application as Administrator in Windows can prevent hotkeys from bei
 ## Timer
 Sends a trigger signal when a timer of the specified name runs out. Timers are started with the [[Start Timer|Action-Nodes#start-timer]] node. Timer nodes can be triggered by timers started on other graphs (see noted below).
 
-- Input Values:
+**Input Values:**
 | Name | Type | Description |
 | --- | --- | ---|
 | Timer Name | String | Name of the timer to to listen to as specified by a [[Start Timer|Action-Nodes#start-timer]] node. |
@@ -46,12 +46,12 @@ In cases where two differently named Timer callback nodes are either wired into 
 ## Trigger
 Sends a trigger signal when a [[Call Trigger|Action-Nodes#call-trigger]] node is activated.
 
-- Input Values:
+**Input Values:**
 | Name | Type | Description |
 | --- | --- | --- |
 | Trigger Name | String | The name of the Trigger that a [[Call Trigger|Action-Nodes#call-trigger]] node can call out to. |
 
-- Output Values:
+**Output Values:**
 | Name | Type | Description |
 | --- | --- | --- |
 | Value 1 | Int | An integer value provided by the Call Trigger. |
@@ -72,7 +72,7 @@ This node has no input our output values.
 ## Avatar Loaded
 Sends a trigger signal whenever an avatar is successfully loaded in.
 
-- Output Values:
+**Output Values:**
 | Name | Type | Description |
 | --- | --- | --- |
 | Avatar | String | The file name of the avatar that was loaded in. This can be used to trigger specific effects based on which avatar was loaded in, for example using the [[Case|Gateway_nodes#Case]] node. |
@@ -80,7 +80,7 @@ Sends a trigger signal whenever an avatar is successfully loaded in.
 ## World Loaded
 Sends a trigger signal whenever a world is successfully loaded in.
 
-- Output Values:
+**Output Values:**
 | Name | Type | Description |
 | --- | --- | --- |
 | World | Output String | The file name of the world that was loaded in. This can be used to trigger specific effects based on which world was loaded in, for example using the [[Case|Gateway_nodes#Case]] node. |
@@ -88,13 +88,13 @@ Sends a trigger signal whenever a world is successfully loaded in.
 ## Collision
 Sends a trigger signal whenever a specified type collision occurs.
 
-- Input Values:
+**Input Values:**
 | Name | Type | Description |
 | --- | --- | --- |
 | Collision Type | - | Which type of collision the node listens for. The node can listen for the following types of collisions: <ul><il>**Throwable** - When a [[throwable item|Action-Nodes#throw-item]] collides with another object. </li><li> **Dropable** - When a [[droppable item|Action-Nodes#drop-item]] collides with another object. </li><li>**Food** - When an [[edible item|Action-Nodes#food]] collides with another object.</li><li>**Ground** - When an object collides with the ground.</li><li>**Liquid** - When VNyan's [[water|Action-Nodes#water]] collides with an object. </li><li>**Slime** - When VNyan's [[slime|Action-Nodes#slime]] collides with an object.</li><li>**Bubble** - When one of VNyan's [[bubbles|Action-Nodes#bubble]] collides with an object. </li><ul> |
 | Item Tag Filter | Input String | Filter to only send trigger signals if the colliding items have the specified Item Tag. Item Tags are assigned to items then their item spawn-node (e.g. [[throw item|Action-Nodes#throw-item]] node) has an Item Tag value specified. If left empty, the Collision node will trigger on every item of the selected type. |
 
-- Output Values:
+**Output Values:**
 | Name | Type | Description |
 | --- | --- | --- |
 | Collision Type | String | A string containing the name of the collision type that activated the node. |
