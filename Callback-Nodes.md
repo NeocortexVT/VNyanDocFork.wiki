@@ -64,6 +64,7 @@ Sends a trigger signal when a [[Call Trigger|Action-Nodes#call-trigger]] node is
 | Text 3 | String | A string value provided by the Call Trigger. |
 
 **Note**
+
 Plugins can use trigger signals to interact with VNyan's node graph system. Plugins can also use the Trigger node output values to send values to the node graph, which can then be forwarded by the Trigger node's Output Value Sockets.
 
 ## Application Start
