@@ -112,7 +112,12 @@ It integrates with several services such as Twitch, YouTube, Chaturbate, Pulsoid
 
 ***
 ## [[VNyan SDK]]
+### [[Converting Custom Assets for VNyan|VNyan-SDK#Converting-Custom-Assets-for-VNyan]]
+### [[VNyan Components|VNyan-SDK#VNyan-Components]]
+### [[Other Whitelisted Components|VNyan-SDK#Other-Whitelisted-Components]]
+### [[VSeeFace SDK|VNyan-SDK#vseeface-sdk]]
 
+***
 ## [[Plugins]]
 ### [[Creating Plugins|Plugins#Plugins#creating-plugins-or-mods]]
 ### [[VNyan Plugin Interface]]
