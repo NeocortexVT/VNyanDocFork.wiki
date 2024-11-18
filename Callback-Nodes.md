@@ -14,9 +14,12 @@ Types of Callback nodes:
 Local callbacks are callbacks originating from your own system, like hotkeys, your motion tracking system, or VNyan's trigger system.
 
 ## Hotkey
-Triggered by the press of a global hotkey.
+Sends a trigger when the specified hotkey is pressed.
 
-- **Set Hotkey** - Choose your specified hotkey by pressing the button and inputting the key on your keyboard. Accepts most keyboard inputs except for TAB, Caps Lock, or punctuations like the semi-colon, period, etc. CTRL, ALT and SHIFT can be used as modifiers with other keys.
+Input Values:
+| Name | Type | Description |
+| --- | --- | --- |
+| Set Hotkey | Hotkey | Click the button and press the key (combination) you want to set as hotkey. The node accepts most keyboard inputs except for TAB, Caps Lock, or punctuations like the semi-colon, period, etc. CTRL, ALT and SHIFT can be used as modifiers with other keys. |
 
 **Note**
 
@@ -24,32 +27,78 @@ Running any application as Administrator in Windows can prevent hotkeys from bei
 
 
 ## Timer
-Triggers on the Start Timer node.
-- **Timer Name** - Name of the timer to trigger on
+Sends a trigger signal when a timer of the specified name runs out. Timers are started with the [[Start Timer|Action-Nodes#start-timer]] node. Timer nodes can be triggered by timers started on other graphs (see noted below).
+
+Input Values:
+| Name | Type | Description |
+| --- | --- | ---|
+| Timer Name | String | Name of the timer to to listen to as specified by a [[Start Timer|Action-Nodes#start-timer]] node. |
 
 **Builtin Parameters**
 - *{timer name}* - Contains the named timer's value.
 
 **Note**
 
-If there are multiple Timer callback nodes with the same name, the nodes will trigger in the order that they were created. Graph order generally dictates Timer node creation order on load, so if you are using the same timer for multiple graphs then they should activate in order left to right.
+If there are multiple Timer callback nodes listening for the same timer, the nodes will trigger in the order that they were created. Whenever VNyan is opened, Timer node creation order is generally dictated by Graph order, so if you are using the same timer for multiple graphs, then these graphs should activate in order left to right.
 
-In cases where two differently named Timer callback noded are either wired into the node, or access the same parameter, or trigger nodes that would overwrite each other like Bone Rotation nodes, the Timer that is created *first* in memory takes priority. Order of execution will be first based on the order that timers are wired, then on  graph order. What matters is when the Timer is named and put into memory.
+In cases where two differently named Timer callback nodes are either wired into the same Action or Gateway node, two Timer nodes listen for the same timer, or multiple Timer nodes trigger nodes that would overwrite each other like Bone Rotation nodes, the *Timer that is created first in memory takes priority*. Order of execution is based on first the order that timers are wired, then on graph order. What matters is when the Timer is named and put into memory.
 
 ## Trigger
-Triggers with Call Trigger-node
-- **Trigger Name** - Trigger Name to trigger on
+Sends a trigger signal when a [[Call Trigger|Action-Nodes#call-trigger]] node is activated.
+
+Input Values:
+| Name | Type | Description |
+| --- | --- | --- |
+| Trigger Name | String | The name of the Trigger that a [[Call Trigger|Action-Nodes#call-trigger]] node can call out to. |
+
+Output Values:
+| Name | Type | Description |
+| --- | --- | --- |
+| Value 1 | Int | An integer value provided by the Call Trigger. |
+| Value 2 | Int | An integer value provided by the Call Trigger. | 
+| Value 3 | Int | An integer value provided by the Call Trigger. |
+| Text 1 | String | A string value provided by the Call Trigger. |
+| Text 2 | String | A string value provided by the Call Trigger. |
+| Text 3 | String | A string value provided by the Call Trigger. |
+
+**Note**
+Plugins can use trigger signals to interact with VNyan's node graph system. Plugins can also use the Trigger node output values to send values to the node graph, which can then be forwarded by the Trigger node's Output Value Sockets.
 
 ## Application Start
-Triggers on application start
+Sends a trigger signal when the application starts. This node can be used to automatically load in your avatar, set certain Blendshapes and parameters, spawn in props and custom objects, etc, on application start.
+
+This node has no input our output values.
+
 ## Avatar Loaded
-Triggers after loading avatar
+Sends a trigger signal whenever an avatar is successfully loaded in.
+
+Output Values:
+| Name | Type | Description |
+| --- | --- | --- |
+| Avatar | String | The file name of the avatar that was loaded in. This can be used to trigger specific effects based on which avatar was loaded in, for example using the [[Case|Gateway_nodes#Case]] node. |
+
 ## World Loaded
-Triggers after loading world
+Sends a trigger signal whenever a world is successfully loaded in.
+
+Output Values:
+| Name | Type | Description |
+| --- | --- | --- |
+| World | Output String | The file name of the world that was loaded in. This can be used to trigger specific effects based on which world was loaded in, for example using the [[Case|Gateway_nodes#Case]] node. |
+
 ## Collision
-Triggers on collision
-- **Collision Type** - Collision type to trigger on
-- **Item Tag Filter** - Filter by item type specified in item spawn-node. Empty will trigger on every item.
+Sends a trigger signal whenever a specified type collision occurs.
+
+Input Values:
+| Name | Type | Description |
+| --- | --- | --- |
+| Collision Type | - | Which type of collision the node listens for. The node can listen for the following types of collisions: <ul><il>**Throwable** - When a [[throwable item|Action-Nodes#throw-item]] collides with another object. </li><li> **Dropable** - When a [[droppable item|Action-Nodes#drop-item]] collides with another object. </li><li>**Food** - When an [[edible item|Action-Nodes#food]] collides with another object.</li><li>**Ground** - When an object collides with the ground.</li><li>**Liquid** - When VNyan's [[water|Action-Nodes#water]] collides with an object. </li><li>**Slime** - When VNyan's [[slime|Action-Nodes#slime]] collides with an object.</li><li>**Bubble** - When one of VNyan's [[bubbles|Action-Nodes#bubble]] collides with an object. </li><ul> |
+| Item Tag Filter | Input String | Filter to only send trigger signals if the colliding items have the specified Item Tag. Item Tags are assigned to items then their item spawn-node (e.g. [[throw item|Action-Nodes#throw-item]] node) has an Item Tag value specified. If left empty, the Collision node will trigger on every item of the selected type. |
+
+Output Values:
+| Name | Type | Description |
+| --- | --- | --- |
+| Collision Type | String | A string containing the name of the collision type that activated the node. |
+| Item Tag Filter | String | A string containing the name of the Item Tag Filter that was specified for the Collision node. |
 
 ## CObject Collision
 Triggered on custom objects collision against anything
