@@ -65,7 +65,7 @@ Sends a trigger signal when a [[Call Trigger|Action-Nodes#call-trigger]] node is
 
 **Note**
 
-Plugins can use trigger signals to interact with VNyan's node graph system. Plugins can also use the Trigger node output values to send values to the node graph, which can then be forwarded by the Trigger node's Output Value Sockets.
+[[Plugins|Plugins]] can use trigger signals to interact with VNyan's node graph system. Plugins can also use the Trigger node output values to send values to the node graph, which can then be forwarded by the Trigger node's Output Value Sockets.
 
 ## Application Start
 Sends a trigger signal when the application starts. This node can be used to automatically load in your avatar, set certain Blendshapes and parameters, spawn in props and custom objects, etc, on application start.
