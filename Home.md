@@ -1,5 +1,5 @@
 # VNyan
-VNyan is the most Feature-Rich, Free 3D VTuber application for bringing your VTubing to the next level.
+VNyan is the most Feature-Rich, Free 3D VTuber application to bring your VTubing to the next level.
 
 It integrates with several services such as Twitch, YouTube, Kick, Chaturbate, and Pulsoid, and offers an easy-to-use, Node Graph-based interface for designing anything from simple chat interaction to more sophisticated events. Using VNyan's plugin interface, only your imagination is the limit.
 
