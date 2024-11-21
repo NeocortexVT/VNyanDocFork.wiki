@@ -12,6 +12,7 @@ Types of Callback nodes:
 - **M** - Manual input
 - **T** - Trigger output\*
 - **S** - Socket input/output\*\*
+
 \* \- Callback Nodes exclusively have _one_ Call Socket that signals if the the Callback Node was activated or not. Trigger output will not be described in the overviews below.
 \*\* \- Callback Nodes do not have Input Socket Values, and so **S** will exclusively refer to Socket Output.
 
