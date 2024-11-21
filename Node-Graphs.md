@@ -31,6 +31,16 @@ Sockets are used to connect different outputs and inputs from nodes with one ano
 | Listener Sockets | Teal | These sockets listen for a trigger signal from all connected Call sockets. These triggers will activate the node these Listener Sockets are on. They can be found on Action Nodes and Gateway Nodes. All nodes have a maximum of one Listener Socket. Listener Sockets do **not** receive values from other nodes. For this, see Value Sockets. |
 | Value Sockets | Red | Value Sockets can be both input and output sockets, depending on their position on the node. Input Value Sockets are aligned on the left side of the node, and Output Value Sockets are aligned on the right of the node. Connecting Output Value Sockets to Input Value Sockets allows you to easily assign output values from one node to the variables of another. Output Value Sockets are typically found on Callback Node and Value Nodes, and Input Value Sockets are typically found on Action Nodes, Gateway Nodes and Value Nodes. |
 
+### Input and Output types
+There are two main ways that input values can be specified in VNyan nodes. One is through Value Sockets described above. The other is manually. Value Socket input is particularly useful when the parameters of your node can vary depending on the output of another node, for example when setting up different actions for different stream redeems. Manual input easily lets you specify values that do not ever change, or values that you control yourself though parameters.
+The different types of input are: 
+| Name | Description |
+| --- | --- |
+| Input Field | The most flexible and most common of the different input methods. Depending on the context, can either take any numerical or any text input. Many Input Fields also allow you to specify a parameter as input ([see below](./Node-Graphs#Parameters)) |
+| Dropdown | A dropdown menu with predetermined options. |
+| Slider | A slider used for numerical input that must fall within a predefined range. Often accompanied with an Input Field to easily set precise values. |
+| Checkbox | A checkbox to turn a specific option on or off. Values are a boolean True or False. |
+| Socket | A Value Input Socket described above. These sockets can be used to feed input directly from other nodes. To be able to to connect an input socket, its value type must match that of the output socket. If types do not match, [Value nodes](./Value-Nodes) can be used to convert them first. |
 ***
 
 ## [[Parameters|Parameters]]
