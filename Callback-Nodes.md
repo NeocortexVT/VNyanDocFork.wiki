@@ -1,5 +1,7 @@
 Callback nodes are nodes that call other nodes when they receive a signal. They consist of a (yellow) Call socket, and optional (red) variable Output sockets. They do not have (teal) Listen sockets to receive a signal from other nodes (but see Triggers).
 
+Different Callback nodes receive signals from VNyan internally, from your system, or even from places like your Twitch or YouTube streams.
+
 Callback nodes have the following input options: 
 | Name | Description |
 | --- | --- |
@@ -8,13 +10,11 @@ Callback nodes have the following input options:
 | Slider | A slider used for numerical input that must fall within a predefined range. Often accompanied with an Input Field to easily set precise values. |
 | Checkbox | A checkbox to turn a specific option on or off. Values are a boolean True or False. |
 
-Callback nodes also have two different types of outputs:
+Callback nodes also have two different forms of output:
 | Name | Description |
 | --- | --- |
 | Trigger Output | Output from a node that sends a trigger signal to activate another node. This signal is sent through yellow Call Sockets described above. In particular, some [Gateway Nodes](./Gateway-Nodes) can send several different Trigger Outputs depending on certain conditions. Trigger outputs do not forward any values into the next node. |
 | Socket | A red Output Value Socket described above. These sockets can be used to feed values directly to other nodes. To be able to to connect an output socket, its value type must match that of the input socket. If types do not match, [Value nodes](./Value-Nodes) can be used to convert them first. Output Value Sockets do not send a trigger signal, and so cannot be used to trigger other nodes. |
-
-Different Callback nodes receive signals from VNyan internally, from your system, or even from places like your Twitch or YouTube streams.
 
 Types of Callback nodes:
 - [[Local Callbacks|Callback-Nodes#local-callbacks]]
