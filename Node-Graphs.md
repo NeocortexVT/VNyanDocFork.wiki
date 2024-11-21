@@ -31,7 +31,7 @@ Sockets are used to connect different outputs and inputs from nodes with one ano
 | Listener Sockets | Teal | These sockets listen for a trigger signal from all connected Call sockets. These triggers will activate the node these Listener Sockets are on. They can be found on Action Nodes and Gateway Nodes. All nodes have a maximum of one Listener Socket. Listener Sockets do **not** receive values from other nodes. For this, see Value Sockets. |
 | Value Sockets | Red | Value Sockets can be both input and output sockets, depending on their position on the node. Input Value Sockets are aligned on the left side of the node, and Output Value Sockets are aligned on the right of the node. Connecting Output Value Sockets to Input Value Sockets allows you to easily assign output values from one node to the variables of another. Output Value Sockets are typically found on Callback Node and Value Nodes, and Input Value Sockets are typically found on Action Nodes, Gateway Nodes and Value Nodes. |
 
-### Input and Output types
+### Input and Output methods
 There are two main ways that input values can be specified in VNyan nodes. One is through Value Sockets described above. The other is manually. Value Socket input is particularly useful when the parameters of your node can vary depending on the output of another node, for example when setting up different actions for different stream redeems. Manual input easily lets you specify values that do not ever change, or values that you control yourself though parameters.
 
 The different types of input are: 
