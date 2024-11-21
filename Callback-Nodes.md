@@ -57,19 +57,19 @@ In cases where two differently named Timer callback nodes are either wired into 
 Sends a trigger signal when a [[Call Trigger|Action-Nodes#call-trigger]] node is activated.
 
 **Input Values:**
-| Name | Type | Description |
-| --- | --- | --- |
-| Trigger Name | String | The name of the Trigger that a [Call Trigger](./Action-Nodes#call-trigger) node can call out to. |
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Trigger Name | M | String | The name of the Trigger that a [Call Trigger](./Action-Nodes#call-trigger) node can call out to. |
 
 **Output Values:**
-| Name | Type | Description |
+| Name | Method | Type | Description |
 | --- | --- | --- |
-| Value 1 | Int | An integer value provided by the Call Trigger. |
-| Value 2 | Int | An integer value provided by the Call Trigger. | 
-| Value 3 | Int | An integer value provided by the Call Trigger. |
-| Text 1 | String | A string value provided by the Call Trigger. |
-| Text 2 | String | A string value provided by the Call Trigger. |
-| Text 3 | String | A string value provided by the Call Trigger. |
+| Value 1 | S | Int | An integer value provided by the Call Trigger. |
+| Value 2 | S | Int | An integer value provided by the Call Trigger. | 
+| Value 3 | S | Int | An integer value provided by the Call Trigger. |
+| Text 1 | S | String | A string value provided by the Call Trigger. |
+| Text 2 | S | String | A string value provided by the Call Trigger. |
+| Text 3 | S | String | A string value provided by the Call Trigger. |
 
 **Note**
 
