@@ -63,7 +63,7 @@ Sends a trigger signal when a [[Call Trigger|Action-Nodes#call-trigger]] node is
 
 **Output Values:**
 | Name | Method | Type | Description |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | Value 1 | S | Int | An integer value provided by the Call Trigger. |
 | Value 2 | S | Int | An integer value provided by the Call Trigger. | 
 | Value 3 | S | Int | An integer value provided by the Call Trigger. |
