@@ -1,4 +1,4 @@
-Callback nodes listen for specific events called callbacks (e.g. hotkey pressed, Twitch redeems, application start, etc.). For each occurrence of the event, callback nodes send a trigger signal to all nodes connected via its  (yellow) Call socket. Callback nodes may also have (red) Output Value Sockets. They do not have (teal) Listen sockets to receive a signal from other nodes (but see [[Timers|Callback-Nodes#timer]] and [[Triggers|Callback-Nodes#trigger]]). Different Callback nodes listen for events from VNyan internally, from your system, or even from places like your Twitch or YouTube streams.
+Callback nodes listen for specific events (e.g. hotkey pressed, Twitch redeems, application start, etc.). For each occurrence of the event, callback nodes send a trigger signal to all nodes connected via its  (yellow) Call socket. Callback nodes may also have (red) Output Value Sockets. They do not have (teal) Listen sockets to receive a signal from other nodes (but see [[Timers|Callback-Nodes#timer]] and [[Triggers|Callback-Nodes#trigger]]). Different Callback nodes listen for events from VNyan internally, from your system, or even from places like your Twitch or YouTube streams.
 
 Types of Callback nodes:
 - [[Local Callbacks|Callback-Nodes#local-callbacks]]
@@ -14,6 +14,7 @@ Types of Callback nodes:
 - **S** - Socket input/output\*\*
 <br />\*Callback Nodes exclusively have _one_ Call Socket that signals if the the Callback Node was activated or not. Trigger output will not be described in the overviews below.
 <br />\*\*Callback Nodes do not have Input Socket Values, and so **S** will exclusively refer to Socket Output.
+For more details on node input and output, see [[Input and Output methods|Node-Graphs#input-and-output-methods]]
 
 # Local Callbacks
 Local callbacks are callbacks originating from your own system, like hotkeys, your motion tracking system, or VNyan's trigger system.
@@ -35,9 +36,9 @@ Running any application as Administrator in Windows can prevent hotkeys from bei
 Sends a trigger signal when a timer of the specified name runs out. Timers are started with the [[Start Timer|Action-Nodes#start-timer]] node. Timer nodes can be triggered by timers started on other graphs (see noted below).
 
 **Input Values:**
-| Name | Type | Description |
-| --- | --- | ---|
-| Timer Name | String | Name of the timer to to listen to as specified by a [Start Timer](./Action-Nodes#start-timer)  node. |
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Timer Name | M | String | Name of the timer to to listen to as specified by a [Start Timer](./Action-Nodes#start-timer)  node. |
 
 **Builtin Parameters**
 | Name | Description |
