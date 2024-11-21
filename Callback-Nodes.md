@@ -15,6 +15,7 @@ Callback nodes also have two different forms of output:
 | --- | --- |
 | Trigger Output* | Output from a node that sends a trigger signal to activate another node. This signal is sent through yellow Call Sockets described above. In particular, some [Gateway Nodes](./Gateway-Nodes) can send several different Trigger Outputs depending on certain conditions. Trigger outputs do not forward any values into the next node. |
 | Socket | A red Output Value Socket described above. These sockets can be used to feed values directly to other nodes. To be able to to connect an output socket, its value type must match that of the input socket. If types do not match, [Value nodes](./Value-Nodes) can be used to convert them first. Output Value Sockets do not send a trigger signal, and so cannot be used to trigger other nodes. |
+
 **\* Callback Nodes are limited to _one_ Trigger Output, i.e. one Call Socket.**
 
 Types of Callback nodes:
