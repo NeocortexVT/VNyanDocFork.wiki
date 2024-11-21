@@ -86,34 +86,34 @@ This node has no input our output values.
 Sends a trigger signal whenever an avatar is successfully loaded in.
 
 **Output Values:**
-| Name | Type | Description |
-| --- | --- | --- |
-| Avatar | String | The file name of the avatar that was loaded in. This can be used to trigger specific effects based on which avatar was loaded in, for example using the [Case](./Gateway_nodes#Case) node. |
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Avatar | S | String | The file name of the avatar that was loaded in. This can be used to trigger specific effects based on which avatar was loaded in, for example using the [Case](./Gateway_nodes#Case) node. |
 <br />
 
 ## World Loaded
 Sends a trigger signal whenever a world is successfully loaded in.
 
 **Output Values:**
-| Name | Type | Description |
-| --- | --- | --- |
-| World | Output String | The file name of the world that was loaded in. This can be used to trigger specific effects based on which world was loaded in, for example using the [[Case|Gateway_nodes#Case]] node. |
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| World | S | String | The file name of the world that was loaded in. This can be used to trigger specific effects based on which world was loaded in, for example using the [[Case|Gateway_nodes#Case]] node. |
 <br />
 
 ## Collision
 Sends a trigger signal whenever a specified type collision occurs.
 
 **Input Values:**
-| Name | Type | Description |
-| --- | --- | --- |
-| Collision Type | - | Which type of collision the node listens for. The node can listen for the following types of collisions: <ul><li>**Throwable** - When a [throwable item](./Action-Nodes#throw-item) collides with another object. </li><li> **Dropable** - When a [droppable item](./Action-Nodes#drop-item) collides with another object. </li><li>**Food** - When an [edible item](./Action-Nodes#food) collides with another object.</li><li>**Ground** - When an object collides with the ground.</li><li>**Liquid** - When VNyan's [water](./Action-Nodes#water) collides with an object. </li><li>**Slime** - When VNyan's [slime](./Action-Nodes#slime) collides with an object.</li><li>**Bubble** - When one of VNyan's [bubbles](./Action-Nodes#bubble) collides with an object. </li><ul> |
-| Item Tag Filter | Input String | Filter to only send trigger signals if the colliding items have the specified Item Tag. Item Tags are assigned to items then their item spawn-node (e.g. [throw item](./Action-Nodes#throw-item) node) has an Item Tag value specified. If left empty, the Collision node will trigger on every item of the selected type. |
+| Name | Method | Type | Description |
+| --- | --- | --- | --- 
+| Collision Type | M | Dropdown | Which type of collision the node listens for. The node can listen for the following types of collisions: <ul><li>**Throwable** - When a [throwable item](./Action-Nodes#throw-item) collides with another object. </li><li> **Dropable** - When a [droppable item](./Action-Nodes#drop-item) collides with another object. </li><li>**Food** - When an [edible item](./Action-Nodes#food) collides with another object.</li><li>**Ground** - When an object collides with the ground.</li><li>**Liquid** - When VNyan's [water](./Action-Nodes#water) collides with an object. </li><li>**Slime** - When VNyan's [slime](./Action-Nodes#slime) collides with an object.</li><li>**Bubble** - When one of VNyan's [bubbles](./Action-Nodes#bubble) collides with an object. </li><ul> |
+| Item Tag Filter | M | String | Filter to only send trigger signals if the colliding items have the specified Item Tag. Item Tags are assigned to items then their item spawn-node (e.g. [throw item](./Action-Nodes#throw-item) node) has an Item Tag value specified. If left empty, the Collision node will trigger on every item of the selected type. |
 
 **Output Values:**
-| Name | Type | Description |
-| --- | --- | --- |
-| Collision Type | String | A string containing the name of the collision type that activated the node. |
-| Item Tag Filter | String | A string containing the name of the Item Tag Filter that was specified for the Collision node. |
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Collision Type | S | String | A string containing the name of the collision type that activated the node. |
+| Item Tag Filter | S | String | A string containing the name of the Item Tag Filter that was specified for the Collision node. |
 <br />
 
 ## CObject Collision
