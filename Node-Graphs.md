@@ -35,13 +35,13 @@ Sockets are used to connect different outputs and inputs from nodes with one ano
 There are two main ways that input values can be specified in VNyan nodes. One is through Value Sockets described above. The other is manually. Value Socket input is particularly useful when the parameters of your node can vary depending on the output of another node, for example when setting up different actions for different stream redeems. Manual input easily lets you specify values that do not ever change, or values that you control yourself though parameters.
 
 The different types of input are: 
-| Name | Description |
-| --- | --- |
-| Input Field | The most flexible and most common of the different input methods. Depending on the context, can either take any numerical or any text input. Many Input Fields also allow you to specify a parameter as input ([see below](./Node-Graphs#Parameters)) |
-| Dropdown | A dropdown menu with predetermined options. |
-| Slider | A slider used for numerical input that must fall within a predefined range. Often accompanied with an Input Field to easily set precise values. |
-| Checkbox | A checkbox to turn a specific option on or off. Values are a boolean True or False. |
-| Socket | A red Input Value Socket described above. These sockets can be used to feed input directly from other nodes. To be able to to connect an input socket, its value type must match that of the output socket. If types do not match, [Value nodes](./Value-Nodes) can be used to convert them first. |
+| Name | Method |Description |
+| --- | --- | --- |
+| Input Field | Manual | The most flexible and most common of the different input methods. Depending on the context, can either take any numerical or any text input. Many Input Fields also allow you to specify a parameter as input ([see below](./Node-Graphs#Parameters)) |
+| Dropdown | Manual | A dropdown menu with predetermined options. |
+| Slider | Manual | A slider used for numerical input that must fall within a predefined range. Often accompanied with an Input Field to easily set precise values. |
+| Checkbox | Manual | A checkbox to turn a specific option on or off. Values are a boolean True or False. |
+| Socket | Socket | A red Input Value Socket described above. Most manual input fields have a linked Input Value socket. These sockets can be used to feed input directly from other nodes. To be able to to connect an input socket, its value type must match that of the output socket. If types do not match, [Value nodes](./Value-Nodes) can be used to convert them first. |
 
 VNyan nodes also have two different types of outputs:
 | Name | Description |
