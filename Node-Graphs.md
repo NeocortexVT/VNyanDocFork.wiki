@@ -33,6 +33,7 @@ Sockets are used to connect different outputs and inputs from nodes with one ano
 
 ### Input and Output types
 There are two main ways that input values can be specified in VNyan nodes. One is through Value Sockets described above. The other is manually. Value Socket input is particularly useful when the parameters of your node can vary depending on the output of another node, for example when setting up different actions for different stream redeems. Manual input easily lets you specify values that do not ever change, or values that you control yourself though parameters.
+
 The different types of input are: 
 | Name | Description |
 | --- | --- |
@@ -40,7 +41,13 @@ The different types of input are:
 | Dropdown | A dropdown menu with predetermined options. |
 | Slider | A slider used for numerical input that must fall within a predefined range. Often accompanied with an Input Field to easily set precise values. |
 | Checkbox | A checkbox to turn a specific option on or off. Values are a boolean True or False. |
-| Socket | A Value Input Socket described above. These sockets can be used to feed input directly from other nodes. To be able to to connect an input socket, its value type must match that of the output socket. If types do not match, [Value nodes](./Value-Nodes) can be used to convert them first. |
+| Socket | A red Input Value Socket described above. These sockets can be used to feed input directly from other nodes. To be able to to connect an input socket, its value type must match that of the output socket. If types do not match, [Value nodes](./Value-Nodes) can be used to convert them first. |
+
+VNyan nodes also have two different types of outputs:
+| Name | Description |
+| --- | --- |
+| Trigger Output | Output from a node that sends a trigger signal to activate another node. This signal is sent through yellow Call Sockets described above. In particular, some [Gateway Nodes](./Gateway-Nodes) can send several different Trigger Outputs depending on certain conditions. Trigger outputs do not forward any values into the next node. |
+| Socket | A red Output Value Socket described above. These sockets can be used to feed values directly to other nodes. To be able to to connect an output socket, its value type must match that of the input socket. If types do not match, [Value nodes](./Value-Nodes) can be used to convert them first. Output Value Sockets do not send a trigger signal, and so cannot be used to trigger other nodes. |
 ***
 
 ## [[Parameters|Parameters]]
