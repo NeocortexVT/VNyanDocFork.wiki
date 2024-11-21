@@ -9,7 +9,7 @@ Types of Callback nodes:
 - [[Other Callbacks|Callback-Nodes#other-callbacks]]
 
 ### Input and Output:
-Action nodes exclusively allow manual input methods described in [[Nodes & Graphs|Node-Graphs#input-and-output-types]].
+Action nodes exclusively allow manual input methods described in [[Nodes & Graphs|Node-Graphs#input-and-output-methods]].
 
 # Local Callbacks
 Local callbacks are callbacks originating from your own system, like hotkeys, your motion tracking system, or VNyan's trigger system.
