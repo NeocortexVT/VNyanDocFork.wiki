@@ -8,6 +8,9 @@ Types of Callback nodes:
 - [[Chaturbate Callbacks|Callback-Nodes#chaturbate-callbacks]]
 - [[Other Callbacks|Callback-Nodes#other-callbacks]]
 
+### Input and Output:
+Action nodes exclusively allow manual input methods described in [[Nodes & Graphs|Nodes-&-Graphs#input-and-output-methods]].
+
 # Local Callbacks
 Local callbacks are callbacks originating from your own system, like hotkeys, your motion tracking system, or VNyan's trigger system.
 
