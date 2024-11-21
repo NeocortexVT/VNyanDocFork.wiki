@@ -22,9 +22,9 @@ Local callbacks are callbacks originating from your own system, like hotkeys, yo
 Sends a trigger when the specified hotkey is pressed.
 
 **Input Values:**
-| Name | Type | Description |
-| --- | --- | --- |
-| Set Hotkey | Hotkey | Click the button and press the key (combination) you want to set as hotkey. The node accepts most keyboard inputs except for TAB, Caps Lock, or punctuations like the semi-colon, period, etc. CTRL, ALT and SHIFT can be used as modifiers with other keys. |
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Set Hotkey | M | Hotkey | Click the button and press the key (combination) you want to set as hotkey. The node accepts most keyboard inputs except for TAB, Caps Lock, or punctuations like the semi-colon, period, etc. CTRL, ALT and SHIFT can be used as modifiers with other keys. |
 
 **Note**
 
