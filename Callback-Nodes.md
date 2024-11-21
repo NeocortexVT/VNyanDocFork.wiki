@@ -7,7 +7,7 @@ Callback nodes have the following (manual) input options:
 | Dropdown | A dropdown menu with predetermined options. |
 | Slider | A slider used for numerical input that must fall within a predefined range. Often accompanied with an Input Field to easily set precise values. |
 | Checkbox | A checkbox to turn a specific option on or off. Values are a boolean True or False. |
-**Callback nodes do not have Input Value Sockets.**
+|||**Callback nodes do not have Input Value Sockets.**
 
 Callback nodes also have two different forms of output:
 | Name | Description |
