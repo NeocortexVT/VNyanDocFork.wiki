@@ -14,7 +14,8 @@ Types of Callback nodes:
 - **S** - Socket input/output\*\*
 <br />\*Callback Nodes exclusively have _one_ Call Socket that signals if the the Callback Node was activated or not. Trigger output will not be described in the overviews below.
 <br />\*\*Callback Nodes do not have Input Socket Values, and so **S** will exclusively refer to Socket Output.
- For more details on node input and output, see [[Input and Output methods|Node-Graphs#input-and-output-methods]]
+
+For more details on node input and output, see [[Input and Output methods|Node-Graphs#input-and-output-methods]]
 
 # Local Callbacks
 Local callbacks are callbacks originating from your own system, like hotkeys, your motion tracking system, or VNyan's trigger system.
