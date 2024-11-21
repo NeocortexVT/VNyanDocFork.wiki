@@ -1,23 +1,5 @@
 Callback nodes listen for specific events (e.g. hotkey pressed, Twitch redeems, application start, etc.). For each occurrence of the event, callback nodes send a trigger signal to all nodes connected via its  (yellow) Call socket. Callback nodes may also have (red) Output Value Sockets. They do not have (teal) Listen sockets to receive a signal from other nodes (but see [[Timers|Callback-Nodes#timer]] and [[Triggers|Callback-Nodes#trigger]]). Different Callback nodes listen for events from VNyan internally, from your system, or even from places like your Twitch or YouTube streams.
 
-Callback nodes have the following (manual) input options: 
-| Name | Description |
-| --- | --- |
-| Input Field | The most flexible and most common of the different input methods. Depending on the context, can either take any numerical or any text input. Many Input Fields also allow you to specify a parameter as input ([see below](./Node-Graphs#Parameters)) |
-| Dropdown | A dropdown menu with predetermined options. |
-| Slider | A slider used for numerical input that must fall within a predefined range. Often accompanied with an Input Field to easily set precise values. |
-| Checkbox | A checkbox to turn a specific option on or off. Values are a boolean True or False. |
-
-**Callback nodes do not have Input Value Sockets.**
-
-Callback nodes also have two different forms of output:
-| Name | Description |
-| --- | --- |
-| Trigger Output* | Output from a node that sends a trigger signal to activate another node. This signal is sent through yellow Call Sockets described above. In particular, some [Gateway Nodes](./Gateway-Nodes) can send several different Trigger Outputs depending on certain conditions. Trigger outputs do not forward any values into the next node. |
-| Socket | A red Output Value Socket described above. These sockets can be used to feed values directly to other nodes. To be able to to connect an output socket, its value type must match that of the input socket. If types do not match, [Value nodes](./Value-Nodes) can be used to convert them first. Output Value Sockets do not send a trigger signal, and so cannot be used to trigger other nodes. |
-
-**\* Callback Nodes are limited to _one_ Trigger Output, i.e. one Call Socket.**
-
 Types of Callback nodes:
 - [[Local Callbacks|Callback-Nodes#local-callbacks]]
 - [[Twitch Callbacks|Callback-Nodes#twitch-callbacks]]
