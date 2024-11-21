@@ -41,13 +41,13 @@ The different types of input are:
 | Dropdown | Manual | A dropdown menu with predetermined options. |
 | Slider | Manual | A slider used for numerical input that must fall within a predefined range. Often accompanied with an Input Field to easily set precise values. |
 | Checkbox | Manual | A checkbox to turn a specific option on or off. Values are a boolean True or False. |
-| Socket | Socket | A red Input Value Socket described above. Most manual input fields have a linked Input Value socket. These sockets can be used to feed input directly from other nodes. To be able to to connect an input socket, its value type must match that of the output socket. If types do not match, [Value nodes](./Value-Nodes) can be used to convert them first. |
+| Value Socket | Socket | A red Input Value Socket described above. Most manual input fields have a linked Input Value socket. These sockets can be used to feed input directly from other nodes. To be able to to connect an input socket, its value type must match that of the output socket. If types do not match, [Value nodes](./Value-Nodes) can be used to convert them first. |
 
 VNyan nodes also have two different types of outputs:
-| Name | Description |
-| --- | --- |
-| Trigger Output | Output from a node that sends a trigger signal to activate another node. This signal is sent through yellow Call Sockets described above. In particular, some [Gateway Nodes](./Gateway-Nodes) can send several different Trigger Outputs depending on certain conditions. Trigger outputs do not forward any values into the next node. |
-| Socket | A red Output Value Socket described above. These sockets can be used to feed values directly to other nodes. To be able to to connect an output socket, its value type must match that of the input socket. If types do not match, [Value nodes](./Value-Nodes) can be used to convert them first. Output Value Sockets do not send a trigger signal, and so cannot be used to trigger other nodes. |
+| Name | Method | Description |
+| --- | --- | --- |
+| Call Socket | Trigger Output | Output from a node that sends a trigger signal to activate another node. This signal is sent through yellow Call Sockets described above. In particular, some [Gateway Nodes](./Gateway-Nodes) can send several different Trigger Outputs depending on certain conditions. Trigger outputs do not forward any values into the next node. |
+| Value Socket | Socket | A red Output Value Socket described above. These sockets can be used to feed values directly to other nodes. To be able to to connect an output socket, its value type must match that of the input socket. If types do not match, [Value nodes](./Value-Nodes) can be used to convert them first. Output Value Sockets do not send a trigger signal, and so cannot be used to trigger other nodes. |
 ***
 
 ## [[Parameters|Parameters]]
