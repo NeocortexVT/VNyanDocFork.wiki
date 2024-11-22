@@ -118,26 +118,38 @@ Sends a trigger signal whenever a specified type collision occurs.
 
 ## CObject Collision
 Triggered on custom objects collision against anything
-- **Collision Type** - Collision event type to listen to
 
 **Builtin  Parameters**
 - *\<message>* - Contains Custom Object's ID
 - *\<message2>* - Contains Collision GameObject's name
 - *\<message3>* - Contains Collision object's Tag or ID
 
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Collision Type | M | - | Collision event type to listen to |
+
 ## Leap Motion Status
 Triggers whenever Leap Motion tracking status of either left or right hands change.
-- **Hand** - Which hand to react to
-- **Tracking Status** - Whether to react to when status is Detected or Lost
 
 **Note**
 
 If the Mirror Hands setting is enabled in your Leap Motion Tracking settings, this will not be reflected by the **Hand** setting and you will find that the node will trigger for the opposite hands. In those cases, flip the Left/Right setting around.
 
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Hand | M | - | Which hand to react to |
+| Tracking Status | M | - | Whether to react to when status is Detected or Lost |
+
 ## VMC Status
 Triggers on VMC Layer status change
-- **VMC Layer** Select which layer to listen and trigger on status change
-- **Tracking Status** Select whether to trigger on 'connected' or 'disconnected' status change.
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| VMC Layer | M | - | Select which layer to listen and trigger on status change |
+| Tracking Status | M | - | Select whether to trigger on 'connected' or 'disconnected' status change. |
 
 # Twitch Callbacks
 
@@ -145,23 +157,30 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 ## Channel Points
 Triggers on Twitch Channel Point redeem. Make sure to first create a redeem in Twitch's channel points page.
 
-- **Redeem Name** - Case-sensitive name of the channel point redeem
-
 **Builtin Parameters**
 - *[message]* - Contains redeem message converted to number
 - *&lt;username&gt;* - Contains user's Twitch display name
 - *&lt;message&gt;* - Contains text passed along with redeem
 - *&lt;message2&gt;* - Contains channel point redeem's name
 
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Redeem Name | M | String | Case-sensitive name of the channel point redeem |
+
 ## Bits
 Triggers on bits received. Built-in parameter *[message]* contains amount of bits.
-- **Min Bits** - Minimum amount of bits to trigger
-- **Max Bits** - Maximum amount of bits to trigger
 
 **Builtin Parameters**
 - *[message]* - Contains amount of bits
 - *&lt;username&gt;* - Contains user's Twitch display name
 - *&lt;message&gt;* - Contains chat message
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Min Bits | M | Int | Minimum amount of bits to trigger |
+| Max Bits | M | Int | Maximum amount of bits to trigger |
 
 ## Subscriptions
 Triggers once per subscription.
@@ -177,36 +196,51 @@ Triggers on new follow.
 
 ## Raids
 Triggers on incoming raids.
-- **Min Raiders** - Minimum amount of raiders to trigger
-- **Max Raiders** - Maximum amount of raiders to trigger
 
 **Builtin Parameters**
 - *&lt;username&gt;* - Contains user's Twitch display name
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Min Raiders | M | Int | Minimum amount of raiders to trigger |
+| Max Raiders | M | Int | Maximum amount of raiders to trigger |
 
 ## Hype Train
 Triggers on Hype Train status change.
-- **Train Status** - Status of hype train to trigger.
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Train Status | M | - | Status of hype train to trigger. |
 
 ## Commands
 Triggers on chat commands starting with !-character.
-- **Command** - Command to trigger
-- **Userlevel** - Userlevel required to trigger
-- **Allowed username** - Only allow specific username to trigger
-- **Excluded username** - Exclude specific username from triggering
 
 **Builtin Parameters**
 - *&lt;username&gt;* - Contains user's Twitch display name
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Command | M | - | Command to trigger |
+| Userlevel | M | - | Userlevel required to trigger |
+| Allowed username | M | String | Only allow specific username to trigger |
+| Excluded username | M | String | Exclude specific username from triggering |
 
 ## Chat message
 Triggers on every chat message
 
-- **Userlevel** - Userlevel required to trigger
-- **Allowed username** - Only allow specific username to trigger
-- **Excluded username** - Exclude specific username from triggering
-
 **Builtin Parameters**
 - *&lt;username&gt;* - Contains user's Twitch display name
 - *&lt;message&gt;* - Contains the chat message
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Userlevel | M | - | Userlevel required to trigger |
+| Allowed username | M | String | Only allow specific username to trigger |
+| Excluded username | M | String | Exclude specific username from triggering |
 
 ## Ad Break
 Triggered when an ad starts playing
@@ -216,14 +250,20 @@ Triggered when an ad starts playing
 
 # Youtube Callbacks
 ## Youtube Command
+
 ## Youtube Chat
+
 ## Youtube Super Chat
+
 ## Youtube Sticker
+
 ## Youtube New Member
 
 # Kick Callbacks
 ## Kick Command
+
 ## Kick Chat
+
 ## Kick Sub
 
 # Chaturbate Callbacks
@@ -232,23 +272,29 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 ## Chaturbate Chat
 Triggers whenever a message is typed to Chaturbate Chat.
 
-- **Allowed username** - Exaxt username required to trigger
-- **Userlevel** - Userlevel required to trigger
-
 **Builtin Parameters**
 - *\<username>* - Author of the message
 - *\<message>* - Chat message
 
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Allowed username | M | String | Exaxt username required to trigger |
+| Userlevel | M | - | Userlevel required to trigger |
+
 ## Chaturbate Tips
 Triggered when Chaturbate tips are received
-
-- **Min Tokens** - Minimum tokens to trigger
-- **Max Tokens** - Maximum tokens to trigger
 
 **Builtin Parameters**
 - *\[message]* - Contains amount of tokens
 - *\<username>* - Contains user's name
 - *\<message>* - Contains message passed along with tips
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Min Tokens | M | - | Minimum tokens to trigger |
+| Max Tokens | M | - | Maximum tokens to trigger |
 
 ## Chaturbate Follow
 Triggers on new Chaturbate follow
@@ -267,7 +313,6 @@ Triggers when user joins Chaturbate fanclub
 [[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_websocket.png|alt=WebsocketNode]]
 
 Triggers on WebSocket Command. To use this node, you will need to activate the WebSockets Receiver under `Settings > Misc > WebSockets`. 
-- **Command Text** - Node will trigger if received command equals the text
 
 **Builtin Parameters**
 - *[message]* - Contains the text after the command text, converted to a number.
@@ -275,3 +320,7 @@ Triggers on WebSocket Command. To use this node, you will need to activate the W
 **Note**
 
 If **Command Text** is empty, then the node will trigger on *all* WebSocket messages received. This makes it possible to read the *[message]* parameter, which can open up other uses of WebSockets besides single text commands.
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Command Text | M | String | Node will trigger if received command equals the text |
