@@ -169,26 +169,32 @@ Sends a trigger signal at the moment that the VMC tracking status of a specified
 Twitch callbacks use the EventSub API and require authentication with Twitch. You must click Login Twitch in the UI and authenticate VNyan before these will work. See the [[Integrations page|Integrations]] for more information on enabling Twitch integration. 
 
 ## Channel Points
-Triggers on Twitch Channel Point redeem. Make sure to first create a redeem in Twitch's channel points page.
-
-**Builtin Parameters**
-- *[message]* - Contains redeem message converted to number
-- *&lt;username&gt;* - Contains user's Twitch display name
-- *&lt;message&gt;* - Contains text passed along with redeem
-- *&lt;message2&gt;* - Contains channel point redeem's name
+Triggers on Twitch Channel Point redeem. Requires a redeem in Twitch's channel points page is created first.
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Redeem Name | M | String | Case-sensitive name of the channel point redeem |
+| Redeem Name | M | String | Case-sensitive name of the channel point redeem that should activate the trigger signal. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Display Name | S | String | The display name of the viewer that redeemed the channel point redeem. |
+| Value | S | Int | ??? |
+| Message | S | String | Any text that was passed along with the redeem. |
+| Redeem Name | S | String | The name of the redeem. |
+
+**Builtin Parameters:**
+| Name | Description |
+| --- | --- |
+| [message] | Contains redeem message converted to number??? |
+| \<username> | See *Display Name* output value. |
+| \<message> | See *Message* output value. |
+| \<message2> | See *Redeem Name* output value. |
+<br />
 
 ## Bits
-Triggers on bits received. Built-in parameter *[message]* contains amount of bits.
-
-**Builtin Parameters**
-- *[message]* - Contains amount of bits
-- *&lt;username&gt;* - Contains user's Twitch display name
-- *&lt;message&gt;* - Contains chat message
+Sends a trigger signal whenever bits are received. 
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -196,71 +202,143 @@ Triggers on bits received. Built-in parameter *[message]* contains amount of bit
 | Min Bits | M | Int | Minimum amount of bits to trigger |
 | Max Bits | M | Int | Maximum amount of bits to trigger |
 
-## Subscriptions
-Triggers once per subscription.
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Bits | S | Int | The exact number of bits that were donated. |
+| Display Name | S | String | The display name of the viewer that redeemed the channel point redeem. |
+| Message | S | String | Any text that was passed along with the cheer. |
 
-**Builtin Parameters**
-- *&lt;username&gt;* - Contains user's Twitch display name
+**Builtin Parameters:**
+| Name | Description |
+| --- | --- |
+| [message] | See *Bits* output value. |
+| \<username> | See *Display Name* output value. |
+| \<message> | See *Message* output value. |
+<br />
+
+## Subscriptions
+Sends a trigger signal once every time a viewer (re)subscribes.  Also sends a trigger signal for *each* gifted subscription.
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Display Name | S | String | The display name of the viewer that redeemed the channel point redeem. |
+
+**Builtin Parameters:**
+| Name | Description |
+| --- | --- |
+| \<username> | See *Display Name* output value. |
+
+<br />
 
 ## Follows
-Triggers on new follow.
+Sends a trigger signal whenever a viewer starts to follow the channel.
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Display Name | S | String | The display name of the viewer that redeemed the channel point redeem. |
+| Username | S | String | The display name of the viewer that redeemed the channel point redeem. |
 
 **Builtin Parameters**
-- *&lt;username&gt;* - Contains user's Twitch display name
+| Name | Description |
+| --- | --- |
+| \<username> | See *Display Name* output value. |
+<br />
 
 ## Raids
-Triggers on incoming raids.
-
-**Builtin Parameters**
-- *&lt;username&gt;* - Contains user's Twitch display name
+Sends a trigger signal on incoming raids.
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Min Raiders | M | Int | Minimum amount of raiders to trigger |
-| Max Raiders | M | Int | Maximum amount of raiders to trigger |
+| Min Raiders | M | Int | Minimum amount of raiders to trigger. |
+| Max Raiders | M | Int | Maximum amount of raiders to trigger. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Raiders | S | Int | The exact number of raiders in the raid. |
+| Display Name | S | String | The display name of the viewer that redeemed the channel point redeem. |
+
+**Builtin Parameters**
+| Name | Description |
+| --- | --- |
+| \<username> | See *Display Name* output value. |
+<br />
 
 ## Hype Train
-Triggers on Hype Train status change.
+Sends a trigger signal whenever a Hype Train starts or ends.
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Train Status | M | - | Status of hype train to trigger. |
+| Train Status | M | - | Select whether to send a trigger signal on hype train start or end.
+<br /> |
 
 ## Commands
-Triggers on chat commands starting with !-character.
-
-**Builtin Parameters**
-- *&lt;username&gt;* - Contains user's Twitch display name
+Sends a trigger signal when a specified chat command starting with !-character is used.
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Command | M | - | Command to trigger |
-| Userlevel | M | - | Userlevel required to trigger |
-| Allowed username | M | String | Only allow specific username to trigger |
-| Excluded username | M | String | Exclude specific username from triggering |
+| Command | M | String | The command that will activate the Commands node. Should be entered without "!". |
+| Userlevel | M | - | Userlevel of the chatter required to activate the Commands node. <ul><li>**Everyone** - Anyone in chat using the command will activate the Commands node.</li><li>**VIP** - Anyone in chat with the VIP role using the commands will activate the Commands node.</li><li>**Moderator** - Only mods of the channel can activate the Commands node when using the specific command.</li><li>**Broadcaster** - Only the streamer can activate the Commands node when using the specific command.</li><li>**Subscriber** - Any subscriber in chat using the command will activate the Commands node.</li></ul> |
+| Allowed username | M | String | Only allow the viewer with the specified username to activate the Commands node. ???Does this supersede the userlevel setting???Can this be a list??? |
+| Excluded username | M | String | Exclude the viewer with the specified username from activating the Commands node. ???Does this supersede the userlevel setting???Can this be a list??? |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Display Name | S | String | The display name of the viewer that activated the Commands node. |
+| Value | S | Int | Any numerical value that immediately follows the command (e.g. 4 in "!play 4"). |
+| Message | S | String | The full message following the command. |
+
+**Builtin Parameters:**
+| Name | Description |
+| --- | --- |
+| \<username> | See *Display Name* output value. |
+| [message] | See *Value* output value. |
+| \<message> | Contains the whole chat message including the command. |
+| \<message2> | See *Message* output value. |
+<br />
 
 ## Chat message
-Triggers on every chat message
-
-**Builtin Parameters**
-- *&lt;username&gt;* - Contains user's Twitch display name
-- *&lt;message&gt;* - Contains the chat message
+Sends a trigger signal for every message in chat from a chatter with the specified permissions.
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Userlevel | M | - | Userlevel required to trigger |
-| Allowed username | M | String | Only allow specific username to trigger |
-| Excluded username | M | String | Exclude specific username from triggering |
+| Userlevel | M | - | Userlevel of the chatter required to activate the Chat Message node. <ul><li>**Everyone** - Chat messages from anyone in chat will activate the Chat Message node.</li><li>**VIP** - Chat messages from anyone in chat with the VIP role will activate the Chat Message node.</li><li>**Moderator** - Only chat messages from mods of the channel will activate the Chat Message node.</li><li>**Broadcaster** - Only chat messages from the streamer will activate the Chat Message node.</li><li>**Subscriber** - Chat messages from any subscriber will activate the Chat Message node.</li></ul> |
+| Allowed username | M | String | Only allow the viewer with the specified username to activate the Chat Message node. ???Does this supersede the userlevel setting???Can this be a list??? |
+| Excluded username | M | String | Exclude the viewer with the specified username from activating the Chat Message node. ???Does this supersede the userlevel setting???Can this be a list??? |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Display Name | S | String | The display name of the viewer that activated the Chat Message node. |
+| Message | S | String | The full message typed in chat. |
+
+**Builtin Parameters:**
+| Name | Description |
+| --- | --- |
+| \<username> | See *Display Name* output value. |
+| \<message> | See *Message* output value. |
+<br />
 
 ## Ad Break
-Triggered when an ad starts playing
+Sends a trigger signal when an ad starts playing.
 
-**Builtin Parameters**
-- *\[message]* - Length of the ad break in seconds
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Seconds | S | Int | The duration of the ad in seconds. |
+
+**Builtin Parameters:**
+| Name | Description |
+| --- | --- |
+| [message] | See *Seconds* output value. |
 
 # Youtube Callbacks
 ## Youtube Command
