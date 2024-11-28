@@ -119,15 +119,16 @@ Sends a trigger signal whenever a specified type collision occurs.
 ## CObject Collision
 Triggered on custom objects collision against anything
 
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Collision Type | M | - | Collision event type to listen to: <ul><li>**Collision Enter*** - ???</li><li>**Triger Enter** - ???</li><ul> |
+
+
 **Builtin  Parameters**
 - *\<message>* - Contains Custom Object's ID
 - *\<message2>* - Contains Collision GameObject's name
 - *\<message3>* - Contains Collision object's Tag or ID
-
-**Input Values:**
-| Name | Method | Type | Description |
-| --- | --- | --- | --- |
-| Collision Type | M | - | Collision event type to listen to |
 
 ## Leap Motion Status
 Triggers whenever Leap Motion tracking status of either left or right hands change.
