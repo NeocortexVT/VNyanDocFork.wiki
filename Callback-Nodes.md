@@ -117,40 +117,49 @@ Sends a trigger signal whenever a specified type collision occurs.
 <br />
 
 ## CObject Collision
-Triggered on custom objects collision against anything
+Sends a trigger signal when custom objects collide against another object.
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Collision Type | M | - | Collision event type to listen to: <ul><li>**Collision Enter** - ???</li><li>**Trigger Enter** - ???</li><ul> |
 
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| CObjectID | S | String | The ID of the custom object |
+| Collision GameObject | S | String | The name of the object that the custom object collided with. |
+| Collision Tag or ID | S | String | The tag or ID of the object that the custom object collided with. |
 
-**Builtin  Parameters**
-- *\<message>* - Contains Custom Object's ID
-- *\<message2>* - Contains Collision GameObject's name
-- *\<message3>* - Contains Collision object's Tag or ID
+
+**Builtin  Parameters:**
+| Name | Description |
+| --- | --- |
+| \<message> | See *CObjectID* Output Value |
+| \<message2> | See *Collision GameObject* Output Value |
+| \<message3> | See *Collision Tag or ID* Output Value |
 
 ## Leap Motion Status
-Triggers whenever Leap Motion tracking status of either left or right hands change.
+Sends a trigger signal at the moment that the Leap Motion tracking status of either the left or right hand changes.
 
 **Note**
 
-If the Mirror Hands setting is enabled in your Leap Motion Tracking settings, this will not be reflected by the **Hand** setting and you will find that the node will trigger for the opposite hands. In those cases, flip the Left/Right setting around.
+If the Mirror Hands setting is enabled in your Leap Motion Tracking settings, this will not be reflected by the **Hand** setting and you will find that the node will trigger for the opposite hands. In those cases, flip the Left/Right setting around. ???Does this mean that the left hand setting sends a trigger signal when the IRL right hand tracking status changes???
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Hand | M | - | Which hand to react to |
-| Tracking Status | M | - | Whether to react to when status is Detected or Lost |
+| Hand | M | - | Set the hand for which the tracking status should be monitored. |
+| Tracking Status | M | - | Set whether to send a trigger signal to when the tracking status is first Detected or Lost. |
 
 ## VMC Status
-Triggers on VMC Layer status change
+Sends a trigger signal at the moment that the VMC tracking status of a specified VMC Layer changes.
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| VMC Layer | M | - | Select which layer to listen and trigger on status change |
-| Tracking Status | M | - | Select whether to trigger on 'connected' or 'disconnected' status change. |
+| VMC Layer | M | - | Select the VMC layer for which the tracking status should be monitored. |
+| Tracking Status | M | - | Select whether to send a trigger signal then the tracking status first switches to 'connected' or 'disconnected'. |
 
 # Twitch Callbacks
 
