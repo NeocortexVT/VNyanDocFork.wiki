@@ -97,7 +97,7 @@ Sends a trigger signal whenever a world is successfully loaded in.
 **Output Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| World | S | String | The file name of the world that was loaded in. This can be used to trigger specific effects based on which world was loaded in, for example using the [[Case|Gateway_nodes#Case]] node. |
+| World | S | String | The file name of the world that was loaded in. This can be used to trigger specific effects based on which world was loaded in, for example using the [Case](./Gateway_nodes#Case) node. |
 <br />
 
 ## Collision
@@ -122,7 +122,7 @@ Triggered on custom objects collision against anything
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Collision Type | M | - | Collision event type to listen to: <ul><li>**Collision Enter*** - ???</li><li>**Triger Enter** - ???</li><ul> |
+| Collision Type | M | - | Collision event type to listen to: <ul><li>**Collision Enter** - ???</li><li>**Trigger Enter** - ???</li><ul> |
 
 
 **Builtin  Parameters**
