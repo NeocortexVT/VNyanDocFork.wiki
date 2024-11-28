@@ -274,8 +274,8 @@ Sends a trigger signal whenever a Hype Train starts or ends.
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Train Status | M | - | Select whether to send a trigger signal on hype train start or end.
-<br /> |
+| Train Status | M | - | Select whether to send a trigger signal on hype train start or end. |
+<br />
 
 ## Commands
 Sends a trigger signal when a specified chat command starting with !-character is used.
