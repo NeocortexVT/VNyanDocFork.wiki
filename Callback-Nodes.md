@@ -138,6 +138,7 @@ Sends a trigger signal when custom objects collide against another object.
 | \<message> | See *CObjectID* Output Value |
 | \<message2> | See *Collision GameObject* Output Value |
 | \<message3> | See *Collision Tag or ID* Output Value |
+<br />
 
 ## Leap Motion Status
 Sends a trigger signal at the moment that the Leap Motion tracking status of either the left or right hand changes.
@@ -151,6 +152,7 @@ If the Mirror Hands setting is enabled in your Leap Motion Tracking settings, th
 | --- | --- | --- | --- |
 | Hand | M | - | Set the hand for which the tracking status should be monitored. |
 | Tracking Status | M | - | Set whether to send a trigger signal to when the tracking status is first Detected or Lost. |
+<br />
 
 ## VMC Status
 Sends a trigger signal at the moment that the VMC tracking status of a specified VMC Layer changes.
@@ -160,10 +162,11 @@ Sends a trigger signal at the moment that the VMC tracking status of a specified
 | --- | --- | --- | --- |
 | VMC Layer | M | - | Select the VMC layer for which the tracking status should be monitored. |
 | Tracking Status | M | - | Select whether to send a trigger signal then the tracking status first switches to 'connected' or 'disconnected'. |
+<br />
 
 # Twitch Callbacks
 
-Twitch callbacks use the EventSub API and require authentication with Twitch. You must click Login Twitch in the UI and authenticate VNyan before these will work.
+Twitch callbacks use the EventSub API and require authentication with Twitch. You must click Login Twitch in the UI and authenticate VNyan before these will work. 
 ## Channel Points
 Triggers on Twitch Channel Point redeem. Make sure to first create a redeem in Twitch's channel points page.
 
