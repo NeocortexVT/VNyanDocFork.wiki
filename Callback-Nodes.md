@@ -162,11 +162,12 @@ Sends a trigger signal at the moment that the VMC tracking status of a specified
 | --- | --- | --- | --- |
 | VMC Layer | M | - | Select the VMC layer for which the tracking status should be monitored. |
 | Tracking Status | M | - | Select whether to send a trigger signal then the tracking status first switches to 'connected' or 'disconnected'. |
-<br />
+***
 
 # Twitch Callbacks
 
-Twitch callbacks use the EventSub API and require authentication with Twitch. You must click Login Twitch in the UI and authenticate VNyan before these will work. 
+Twitch callbacks use the EventSub API and require authentication with Twitch. You must click Login Twitch in the UI and authenticate VNyan before these will work. See the [[Integrations page|Integrations]] for more information on enabling Twitch integration. 
+
 ## Channel Points
 Triggers on Twitch Channel Point redeem. Make sure to first create a redeem in Twitch's channel points page.
 
