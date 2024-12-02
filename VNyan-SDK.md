@@ -191,7 +191,7 @@ This component triggers Unity Events based on the proximity of the parent GameOb
 A component to set the content using local HTML-files for a [[UI Browser object|VNyan-SDK#ui-browser]]. ???
 | Name | Type | Description |
 | --- | --- | --- |
-| HTLM | String | The path to the local HTML file that the UI Browser should be set to. |
+| HTML | String | The path to the local HTML file that the UI Browser should be set to. |
 | Browser | UI Browser | The UI Browser object whose content is to be set to the specified HTML file. |
 | Update Mode | - | Indicate at which events the Browser Content should be updated. This setting has three options: <ul><li>**Every Frame** - The Browser Content is updated every frame (default).</li><li>**On Enable** - Update the Browser Content when the Set Browser Content object is triggered.</li><li>**On Awake** - Update the Browser Content only when the Set Browser Content object is first loaded in.</li></ul> |
 
@@ -199,7 +199,7 @@ A component to set the content using local HTML-files for a [[UI Browser object|
 A component to set the content using URLs for a [[UI Browser object|VNyan-SDK#ui-browser]]. ???
 | Name | Type | Description |
 | --- | --- | --- |
-| HTLM | String | The URL of the webpage that the UI Browser should be set to. |
+| URL | String | The URL of the webpage that the UI Browser should be set to. |
 | Browser | UI Browser | The UI Browser object whose content is to be set to the specified URL file. |
 | Update Mode | - | Indicate at which events the Browser Content should be updated. This setting has three options: <ul><li>**Every Frame** - The Browser Content is updated every frame (default).</li><li>**On Enable** - Update the Browser Content when the Set Browser Content object is triggered.</li><li>**On Awake** - Update the Browser Content only when the Set Browser Content object is first loaded in.</li></ul> |
 
