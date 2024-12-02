@@ -182,8 +182,8 @@ This script is used to create destruction particles linked to Throwable Items (a
 This component triggers Unity Events based on the proximity of the parent GameObject to a specified bone if the loaded Avatar's.
 | Name | Type | Description |
 | --- | --- | --- |
-| Activate Targets | Unity Events | A list of Unity Events that trigger then the GameObject first moves within the specified distance from the specified Avatar bone. |
-| Deactivate Targets | Unity Events | A list of Unity Events that trigger then the GameObject first leaves the specified distance from the specified Avatar bone. |
+| Activate Targets | Unity Events | A list of Unity Events that trigger when the GameObject first moves within the specified distance from the specified Avatar bone. |
+| Deactivate Targets | Unity Events | A list of Unity Events that trigger when the GameObject first leaves the specified distance from the specified Avatar bone. |
 | Trigger Distance | Float | The distance to the specified bone at which the Proximity Trigger is activated and de-activated (in meters). |
 | Sensor Bone | Humanoid Bone | The humanoid bone to which the proximity trigger is linked. |
 
