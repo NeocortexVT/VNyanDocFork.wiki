@@ -100,6 +100,7 @@ You can adjust the placement of the food item on the right or left hand of your 
 | Override Drag | M/S | Float | Specify the drag of the droppable item instead of using the internal drag value of the droppable item. |
 | Item Tag | M/S | String | A user-specified item tag used by the [Collision node](./Callback-Nodes#Collision) to filter events. Empty = not in use. |
 | Scale | M | Float | A value by which to scale dropped items. Values smaller than 1 will shrink the dropped items, values larger than 1 will expand the dropped items. |
+</details>
 
 ## Confetti
 Blasts a confetti effect at your avatar. 
