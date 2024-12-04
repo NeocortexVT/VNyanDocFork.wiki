@@ -92,8 +92,8 @@ You can adjust the placement of the food item on the right or left hand of your 
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Item | M | - | Which droppable item to drop onto the avatar. When multiple items are selected, the node will randomly select one of the toggled items each time an item is spawned. The list only contains droppable items loaded into VNyan, loaded from `items\droppalbes` when starting VNyan. |
-| Destroy after seconds | M/S | Int | Number of seconds to wait after a copy of an item is dropped before despawning. |
-| Amount | M/S | Int | The amount of items to drop. When multiple items are selected from the *Items* list and *Amount* is larger than 1, multiple different items can be dropped per trigger, with the total amount dropped equal to the value set in *Amount*. |
+| Destroy after seconds | M/S | Int | Number of seconds to wait after a copy of an item is dropped before despawning. If the value is not set, droppable items will not despawn. |
+| Amount | M/S | Int | The amount of items to drop. When *Amount* is larger than 1, copies of the droppable item will spawn over a short period of time, rather than all spawning simultaneously. When multiple items are selected from the *Items* list and *Amount* is larger than 1, multiple different items can be dropped per trigger, with the total amount dropped equal to the value set in *Amount*. |
 | Random Spawn | M/S | Bool | Toggle whether to randomize the spawn location and the rotation of the droppable item upon spawn. |
 | Volume | M/S | Float | Volume multiplier applied to all audio sources in dropped items |
 | Override Mass | M/S | Float | Specify the mass of the droppable item instead of using the internal mass value of the droppable item. |
