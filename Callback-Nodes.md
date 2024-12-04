@@ -171,6 +171,7 @@ Sends a trigger signal at the moment that the VMC tracking status of a specified
 | --- | --- | --- | --- |
 | VMC Layer | M | - | Select the VMC layer for which the tracking status should be monitored. |
 | Tracking Status | M | - | Select whether to send a trigger signal then the tracking status first switches to 'connected' or 'disconnected'. |
+<br />
 ***
 
 # Twitch Callbacks
@@ -377,7 +378,7 @@ Sends a trigger signal when a specified chat command starting with !-character i
 | \<message2> | See *Message* output value. |
 | [message] | See *Value* output value. |
 | [message3] | See *Userlevel* output value. |
-
+<br />
 ***
 
 ## Youtube Chat
@@ -453,7 +454,7 @@ Sends a trigger signal whenever a new member signs up for the channel.
 | \<username> | See *Userame* output value. |
 | \<message> | See *Message* output value. |
 | [message3] | The userlevel of the user sending the super chat as a number. (Broadcaster = ???, Mod = ???, Member = ???, Others = ??? |
-
+<br />
 ***
 
 # Kick Callbacks
@@ -507,7 +508,7 @@ Sends a trigger signal for every message in chat from a chatter with the specifi
 Sends a trigger signal whenever someone subscribes to the channel.
 
 This node has no input or output values.
-
+<br />
 ***
 
 # Chaturbate Callbacks
@@ -586,7 +587,7 @@ Sends a trigger signal whenever someone joins the streamer's Chaturbate Fanclub.
 | Name | Description |
 | --- | --- |
 | \<username> | See *Username* output value. |
-
+<br />
 ***
 
 # Fansly Callbacks
@@ -626,7 +627,7 @@ Sends a trigger signal whenever a tip is received.
 | Tips | S | Float | The exact amount that was donated. |
 | Username | S | String | The username of the viewer that tipped. |
 | Message | S | String | Any text that was passed along with the donation. |
-
+<br />
 ***
 
 # Other Callbacks
