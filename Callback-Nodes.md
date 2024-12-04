@@ -34,7 +34,6 @@ Local callbacks are callbacks originating from your own system, like hotkeys, yo
 
 Running any application as Administrator in Windows can prevent hotkeys from being sent to the application.
 </details>
-<br /><br />
 
 ## Gesture
 Sends a trigger when the specified gesture is held.
