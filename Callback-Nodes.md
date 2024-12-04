@@ -666,10 +666,13 @@ This node is the starting node for VNyan's blendshape processing pipeline. The B
 | --- | --- |
 | After Tracking | The input and output blendshape values of the resulting node chain are processed immediately after tracking blendshape values are evaluated, and before nodes graphs, pendulums and expressions are processed. For example, this can be used to map ARKit blendshape values onto non-ARKit blendshapes before other processing procedures evaluate them further. |
 | After Nodes | The input and output blendshape values of the resulting node chain are processed after tracking, node graphs and pendulum blendshape values are evaluated, and before expressions are processed. For example, his can be used to map blendshape values from one blendshape onto another, that need to be reactive to nodes or pendulums. |
-| After Nodes | The input and output blendshape values of the resulting node chain are processed after tracking, node graphs, pendulum and expression blendshape values are evaluated. For example, this can be used to evaluate whether blendshapes need to be mapped based on whether a predefined expression is active. <br /><br />**Note:** A chain can be created at each processing time, taking the output from the previous chain as input, after the other processes of the selected step are finished and applied to the blendshape list. Multiple chains at the same processing time will overwrite each other. |
+| After Nodes | The input and output blendshape values of the resulting node chain are processed after tracking, node graphs, pendulum and expression blendshape values are evaluated. For example, this can be used to evaluate whether blendshapes need to be mapped based on whether a predefined expression is active. |
+
+**Note:** A chain can be created at each processing time, taking the output from the previous chain as input, after the other processes of the selected step are finished and applied to the blendshape list. Multiple chains at the same processing time will overwrite each other.
 
 **Output Values**
 | Name | Method | Type | Description |
+| --- | --- | --- | --- |
 | Values | S | blendshapelist | A list of all blendshapes and their blendshape values after being processed by the node, evaluated each frame. If a given node from the blendshape processing pipeline is the last node in the chain, then the blendshapes and corresponding blendshape values in the output blendshape list are automatically applied to VNyan's blendshapes. If there are multiple chain ends, the blendshape list that was created last will be used to set VNyan's blendshape values. |
 
 See [[Blendshape Processing Nodes|adfasd]] for more information and nodes of the blendshape processing pipeline.
