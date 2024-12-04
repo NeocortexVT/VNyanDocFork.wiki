@@ -688,7 +688,7 @@ See [[Blendshape Processing Nodes|adfasd]] for more information and nodes of the
 | After Nodes | The input and output blendshape values of the resulting node chain are processed after tracking, node graphs and pendulum blendshape values are evaluated, and before expressions are processed. For example, his can be used to map blendshape values from one blendshape onto another, that need to be reactive to nodes or pendulums. |
 | After Nodes | The input and output blendshape values of the resulting node chain are processed after tracking, node graphs, pendulum and expression blendshape values are evaluated. For example, this can be used to evaluate whether blendshapes need to be mapped based on whether a predefined expression is active. |
 
-**Note:** A chain can be created at each processing time, taking the output from the previous chain as input, after the other processes of the selected step are finished and applied to the blendshape list. Multiple chains at the same processing time will overwrite each other.
+**Note:** A chain can be created at each processing time, taking the output from the previous chain as input, after the other processes of the selected step are finished and applied to the blendshape list. Multiple chains at the same processing time will override each other.
 
 **Output Values**
 | Name | Method | Type | Description |
