@@ -24,17 +24,19 @@ Types of Action Nodes:
 Action Trigger Nodes are nodes that will perform a specific action when they are triggered.
 
 ## Throw Item
-Triggering this node will cause copies of an item to be thrown at the avatar.
+<details>
+<summary>Triggering this node will cause copies of an item to be thrown at the avatar.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Items | M | - | Which throwable item to throw when throwing items. When multiple items are selected, the node will randomly select one of the toggled items each time an item is spawned. The list only contains throwable items loaded into VNyan, loaded from `items\throwables`. |
+| Items | M | - | Which throwable item to throw when throwing items. When multiple items are selected, the node will randomly select one of the toggled items each time an item is spawned. The list only contains throwable items loaded into VNyan, loaded from `items\throwables` when starting VNyan. |
 | Amount to throw | M/S | Int | The amount of items to throw. When multiple items are selected from the *Items* list and *Amount to throw* is larger than 1, multiple different items can be thrown per trigger, with the total amount thrown equal to the value set in *Amount to throw*. |
 | Destroy after seconds | M/S | Int | Number of seconds to wait after a copy of an item is thrown before despawning. |
 | Flinch Power | M/S | Float | The amount that the head(/target bone???) flinches when hit by the throwable. 0 = none, 1 = max. |
 | Time between throws | M/S | Int | When *Amount to throw* is larger than 1, the amount of time between each thrown item, in milliseconds. |
-| Sticky Override | M | - | Set whether thrown items stick to the avatar or not. <ul><li>**Default** - Only items that have the sticky property will stick to the avatar.</li><li>**Sticky** - All items thrown by the node will stick to the avatar.</li><li>**Not Sticky** - No items thrown by the node will stick to the avatar. |
+| Sticky Override | M | - | Set whether thrown items stick to the avatar or not. <ul><li>**Default** - Only items that internally have the sticky property will stick to the avatar.</li><li>**Sticky** - All items thrown by the node will stick to the avatar.</li><li>**Not Sticky** - No items thrown by the node will stick to the avatar. |
 | Volume | M/S | Float | Volume multiplier applied to all audio sources in thrown items. |
 | Item Tag | M/S | String | A user-specified item tag used by the [Collision node](./Callback-Nodes#Collision) to filter events. Empty = not in use. |
 | Scale | M/S | Float | A value by which to scale thrown items. Values smaller than 1 will shrink the thrown items, values larger than 1 will expand the thrown items. |
@@ -43,52 +45,61 @@ Triggering this node will cause copies of an item to be thrown at the avatar.
 | Throw Height | M/S | Float | Height added to the throw direction. Can be used to correct the throw when the target is over/undershot. |
 | Force | M/S | Float | The amount of force with which the item is thrown. |
 | Stick for milliseconds | M/S | Int | How long sticky items will stick to the target after hitting, before falling off. |
+</details>
 
 ## Bubble
-Fires 2D images from the camera towards the Avatar. Bubbles will always face the camera. Bubbles can be added by placing .png, .gif (and others???) images inside `vnyan/Items/Bubbles`.
+<details>
+<summary>Fires 2D images from the camera towards the Avatar. Bubbles will always face the camera. Bubbles can be added by placing .png, .gif (and others???) images inside `vnyan/Items/Bubbles`.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Items | M | - | Which images to fire when firing bubbles. When multiple items are selected, the node will randomly select one of the toggled items each time an item is spawned. The list only contains images items loaded into VNyan, loaded from `items\bubbles`. |
+| Items | M | - | Which images to fire when firing bubbles. When multiple items are selected, the node will randomly select one of the toggled items each time an item is spawned. The list only contains images items loaded into VNyan, loaded from `items\bubbles` when starting VNyan. |
 | Amount to throw | M/S | Int | The amount of images to fire. When multiple items are selected from the *Items* list and *Amount to throw* is larger than 1, multiple different images can be fired per trigger, with the total amount fired equal to the value set in *Amount to throw*. |
 | Flinch Power | M/S | Float |  The amount that the head(/target bone???) flinches when hit by the bubbles. 0 = none, 1 = max.  |
-| Item Tag | M/S | String |  user-specified item tag used by the [Collision node](./Callback-Nodes#Collision) to filter events. Empty = not in use. |
+| Item Tag | M/S | String | A user-specified item tag used by the [Collision node](./Callback-Nodes#Collision) to filter events. Empty = not in use. |
 | Scale | M/S | Float | A value by which to scale thrown items. Values smaller than 1 will shrink the thrown items, values larger than 1 will expand the thrown items. |
 | Bubble Speed | M/S | Float | The speed at which bubbles travel to the target. |
 | Pop Particle | M/S | Bool | Toggle whether to play a pop particles effect when the bubble is destroyed. |
 | Is Sticky | M/S | Bool | Toggle whether the bubble sticks on the avatar instead of destroying it right away. |
 | Sticky Destroy Time | M/S | Int | If *Is Sticky* is toggled on, the amount of time to wait after bubbles stick to the target before being destroyed, in milliseconds. |
 | Direction | M | - | The direction from where the bubbles are shot, relative to the camera. |
+</details>
 
 ## Food
-Spawns food item in either avatar's hand or floating around the head. Food items are loaded from the items\edibles folder.
-
-You can adjust the placement of the food item on the right or left hand of your avatar with the sliders provided in the Colliders etc menu.
+<details>
+<summary>Spawns food item in either avatar's hand or floating around the head. Food items are loaded from the items\edibles folder.
+<br /><br />
+You can adjust the placement of the food item on the right or left hand of your avatar with the sliders provided in the Colliders etc menu.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Position | M | - | Position where to spawn food (can be floating, or in left or right hand) |
-| Items | M | - | List of items. Loaded from `items\edibles` |
-| Item Tag | M | - | Item tag for Collision-node's filtering. Empty = not in use |
+| Position | M | - | The position where the food item is spawned. <ul><li>**Floating** - the food item is spawned floating in front of the head.</li><li>**Right Hand** - The food item is spawned attached to the right hand. The food item will follow movement of the hand.</li><li>**Left Hand** - The food item is spawned attached to the left hand. The food item will follow movement of the hand.</li><ul>|
+| Items | M | - | Which food item to spawn when spawning food items. When multiple items are selected, the node will randomly select one of the toggled items when an item is spawned. The list only contains food items loaded into VNyan, loaded from `items\edibles` when starting VNyan. |
+| Item Tag | M | - | Item tag for Collision-node's filtering. Empty = not in use. |
 | Scale | M | - | Sive of food item. |
+</details>
 
 ## Drop Item
-Drop item on avatar
+<details>
+<summary>Triggering this node will drop copies of an item onto the avatar.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Item | M | - | List of items. Loaded from `items\droppables` |
-| Destroy after seconds | M | Int | Seconds after which item will be removed. Number or *[parameter]* |
-| Amount | M | Int | Amount of items to drop. Number or *[parameter]* |
-| Random Spawn | M | - | Randomize spawning instead of directly dropping on avatar |
-| Volume | M | Int | Volume multiplier applied to all audio sources in thrown items |
-| Override Mass | M | Int | Override mass specified in droppable's rigidbody. Number or *[parameter]* |
-| Override Drag | M | Int | Override drag specified in droppable's rigidbody. Number or *[parameter]* |
-| Item Tag | M | - | Item tag for Collision-node's filtering. Empty = not in use |
-| Scale | M | Int | Scale multiplier to apply to the items |
+| Item | M | - | Which droppable item to drop onto the avatar. When multiple items are selected, the node will randomly select one of the toggled items each time an item is spawned. The list only contains droppable items loaded into VNyan, loaded from `items\droppalbes` when starting VNyan. |
+| Destroy after seconds | M/S | Int | Number of seconds to wait after a copy of an item is dropped before despawning. |
+| Amount | M/S | Int | The amount of items to drop. When multiple items are selected from the *Items* list and *Amount* is larger than 1, multiple different items can be dropped per trigger, with the total amount dropped equal to the value set in *Amount*. |
+| Random Spawn | M/S | Bool | Toggle whether to randomize the spawn location and the rotation of the droppable item upon spawn. |
+| Volume | M/S | Float | Volume multiplier applied to all audio sources in dropped items |
+| Override Mass | M/S | Float | Specify the mass of the droppable item instead of using the internal mass value of the droppable item. |
+| Override Drag | M/S | Float | Specify the drag of the droppable item instead of using the internal drag value of the droppable item. |
+| Item Tag | M/S | String | A user-specified item tag used by the [Collision node](./Callback-Nodes#Collision) to filter events. Empty = not in use. |
+| Scale | M | Float | A value by which to scale dropped items. Values smaller than 1 will shrink the dropped items, values larger than 1 will expand the dropped items. |
 
 ## Confetti
 Blasts a confetti effect at your avatar. 
