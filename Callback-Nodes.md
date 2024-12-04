@@ -82,6 +82,8 @@ Sends a trigger signal when the application starts. This node can be used to aut
 This node has no input our output values.
 <br /><br />
 
+## Gesture
+
 ## Avatar Loaded
 Sends a trigger signal whenever an avatar is successfully loaded in.
 
@@ -614,6 +616,10 @@ Sends a trigger signal whenever a tip is received.
 <br />
 
 # Other Callbacks
+## Tiltify Donation
+
+## API Message
+
 ## WebSocket
 [[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_websocket.png|alt=WebsocketNode]]
 
