@@ -392,6 +392,19 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 | [message] | See *Seconds* output value. |
 </details>
 
+## Profile Loaded
+<details>
+<summary>Sends a trigger signal whenever a Twitch user's details are loaded through the [[Load Twitch Profile node|Action-Nodes#load-twitch-profile]].</summary>
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Display Name | S | String | The username of the user whose details were loaded. |
+| Profile Pic URL | S | String | The URL to the user's profile picture. |
+| Description | S | String | ??? |
+
+</details>
+
 ***
 
 # Youtube Callbacks
