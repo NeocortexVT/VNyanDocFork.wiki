@@ -577,7 +577,7 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 
 ## Kick Sub
 <details>
-<summary>ends a trigger signal whenever someone subscribes to the channel.</summary>
+<summary>Sends a trigger signal whenever someone subscribes to the channel.</summary>
 <br />
 
 This node has no input or output values.
