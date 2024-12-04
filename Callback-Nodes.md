@@ -616,30 +616,60 @@ Sends a trigger signal whenever a tip is received.
 **Output Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Tokens | S | Float | The exact amount that was donated. |
-| Username | S | String | The username of the viewer that donated the tokens. |
+| Tips | S | Float | The exact amount that was donated. |
+| Username | S | String | The username of the viewer that tipped. |
 | Message | S | String | Any text that was passed along with the donation. |
 <br />
 
 # Other Callbacks
 ## Tiltify Donation
+Sends a trigger signal whenever a donation is made. 
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Donor Name | S | String | The username of the viewer that donated the tokens. |
+| Comment | S | String | Any text that was passed along with the donation. |
+| Amount | S | Float | The exact amount that was donated. |
+| Currency | S | String | The currency that the donation was made in. |
+<br />
 
 ## WebSocket
-[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_websocket.png|alt=WebsocketNode]]
+Sends a trigger signal whenever a WebSocket Command is received. To use this node, you will need to activate the WebSockets Receiver under `Settings > Misc > WebSockets`. 
 
-Triggers on WebSocket Command. To use this node, you will need to activate the WebSockets Receiver under `Settings > Misc > WebSockets`. 
-
-**Builtin Parameters**
-- *[message]* - Contains the text after the command text, converted to a number.
-
-**Note**
-
-If **Command Text** is empty, then the node will trigger on *all* WebSocket messages received. This makes it possible to read the *[message]* parameter, which can open up other uses of WebSockets besides single text commands.
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Command Text | M | String | Node will trigger if received command equals the text |
+| Command Text | M | String | The node will activate if the received command equals the text. **Note:** If **Command Text** is empty, then the node will trigger on *all* WebSocket messages received. This can be combined with the *Message* output to react to a variety of WebSocket commands. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | Int | The command text converted to a numerical value. |
+| Message | S | String | The full command payload. |
+| Data | S | Dict | ??? |
+
+**Builtin Parameters:**
+| Name | Description |
+| --- | --- |
+| *[message]* | See *Value* output value. |
+| *\<message>* | See *Message* output value. |
 
 ## API Message
+???
 
 ## Blendshape List
+This node is the starting node for VNyan's blendshape processing pipeline. The Blendshape List does not send trigger output, as the resulting blendshape lists are evaluated automatically during the specified Processing Time. The node is activated only when tracking blendshapes are available.
+
+**Processing Time**
+| Name | Description |
+| --- | --- |
+| After Tracking | The input and output blendshape values of the resulting node chain are processed immediately after tracking blendshape values are evaluated, and before nodes graphs, pendulums and expressions are processed. For example, this can be used to map ARKit blendshape values onto non-ARKit blendshapes before other processing procedures evaluate them further. |
+| After Nodes | The input and output blendshape values of the resulting node chain are processed after tracking, node graphs and pendulum blendshape values are evaluated, and before expressions are processed. For example, his can be used to map blendshape values from one blendshape onto another, that need to be reactive to nodes or pendulums. |
+| After Nodes | The input and output blendshape values of the resulting node chain are processed after tracking, node graphs, pendulum and expression blendshape values are evaluated. For example, this can be used to evaluate whether blendshapes need to be mapped based on whether a predefined expression is active. <br /><br />**Note:** A chain can be created at each processing time, taking the output from the previous chain as input, after the other processes of the selected step are finished and applied to the blendshape list. Multiple chains at the same processing time will overwrite each other. |
+
+**Output Values**
+| Name | Method | Type | Description |
+| Values | S | blendshapelist | A list of all blendshapes and their blendshape values after being processed by the node, evaluated each frame. If a given node from the blendshape processing pipeline is the last node in the chain, then the blendshapes and corresponding blendshape values in the output blendshape list are automatically applied to VNyan's blendshapes. If there are multiple chain ends, the blendshape list that was created last will be used to set VNyan's blendshape values. |
+
+See [[Blendshape Processing Nodes|adfasd]] for more information and nodes of the blendshape processing pipeline.
