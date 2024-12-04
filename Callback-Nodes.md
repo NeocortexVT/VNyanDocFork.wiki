@@ -780,9 +780,7 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 ## Blendshape List
 <details>
 <summary>This node is the starting node for VNyan's blendshape processing pipeline. The Blendshape List does not send trigger output, as the resulting blendshape lists are evaluated automatically during the specified Processing Time. The node is activated only when tracking blendshapes are available.
-
-<br />
-
+<br /><br />
 See [[Blendshape Processing Nodes|adfasd]] for more information and nodes of the blendshape processing pipeline.</summary>
 <br />
 
