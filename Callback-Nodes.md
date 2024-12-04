@@ -36,15 +36,17 @@ Running any application as Administrator in Windows can prevent hotkeys from bei
 </details>
 
 ## Gesture
-Sends a trigger when the specified gesture is held.
+<details>
+<summary>Sends a trigger when the specified gesture is held.</summary>
 
 Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Gesture to Trigger | M | - | Select which predefined gesture activates the Gesture node. Gestures must be set up in the [Gestures Menu](./Features#gestures) before they will appear as options in the Gesture node. |
-<br />
+</details>
 
 ## Timer
-Sends a trigger signal when a timer of the specified name runs out. Timers are started with the [[Start Timer|Action-Nodes#start-timer]] node. Timer nodes can be triggered by timers started on other graphs (see noted below).
+<details>
+<summary>Sends a trigger signal when a timer of the specified name runs out. Timers are started with the [[Start Timer|Action-Nodes#start-timer]] node. Timer nodes can be triggered by timers started on other graphs (see noted below).</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -61,10 +63,11 @@ Sends a trigger signal when a timer of the specified name runs out. Timers are s
 If there are multiple Timer callback nodes listening for the same timer, the nodes will trigger in the order that they were created. Whenever VNyan is opened, Timer node creation order is generally dictated by Graph order, so if you are using the same timer for multiple graphs, then these graphs should activate in order left to right.
 
 In cases where two differently named Timer callback nodes are either wired into the same Action or Gateway node, two Timer nodes listen for the same timer, or multiple Timer nodes trigger nodes that would overwrite each other (for example multiple Bone Rotation nodes), the *Timer that is created first in memory takes priority*. Order of execution is based on first the order that timers are wired, then on graph order. What matters is when the Timer is named and put into memory.
-<br /><br />
+</details>
 
 ## Trigger
-Sends a trigger signal when a [[Call Trigger|Action-Nodes#call-trigger]] node is activated.
+<details>
+<summary>Sends a trigger signal when a [[Call Trigger|Action-Nodes#call-trigger]] node is activated.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -84,34 +87,38 @@ Sends a trigger signal when a [[Call Trigger|Action-Nodes#call-trigger]] node is
 **Note**
 
 [[Plugins|Plugins]] can use trigger signals to interact with VNyan's node graph system. Plugins can also use the Trigger node output values to send values to the node graph, which can then be forwarded by the Trigger node's Output Value Sockets.
-<br /><br />
+</details>
 
 ## Application Start
-Sends a trigger signal when the application starts. This node can be used to automatically load in your avatar, set certain Blendshapes and parameters, spawn in props and custom objects, etc, on application start.
+<details>
+<summary>Sends a trigger signal when the application starts. This node can be used to automatically load in your avatar, set certain Blendshapes and parameters, spawn in props and custom objects, etc, on application start.</summary>
 
 This node has no input our output values.
-<br /><br />
+</details>
 
 ## Avatar Loaded
-Sends a trigger signal whenever an avatar is successfully loaded in.
+<details>
+<summary>Sends a trigger signal whenever an avatar is successfully loaded in.</summary>
 
 **Output Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Avatar | S | String | The file name of the avatar that was loaded in. This can be used to trigger specific effects based on which avatar was loaded in, for example using the [Case](./Gateway_nodes#Case) node. |
-<br />
+</details>
 
 ## World Loaded
-Sends a trigger signal whenever a world is successfully loaded in.
+<details>
+<summary>Sends a trigger signal whenever a world is successfully loaded in.</summary>
 
 **Output Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | World | S | String | The file name of the world that was loaded in. This can be used to trigger specific effects based on which world was loaded in, for example using the [Case](./Gateway_nodes#Case) node. |
-<br />
+</details>
 
 ## Collision
-Sends a trigger signal whenever a specified type collision occurs.
+<details>
+<summary>Sends a trigger signal whenever a specified type collision occurs.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -124,10 +131,11 @@ Sends a trigger signal whenever a specified type collision occurs.
 | --- | --- | --- | --- |
 | Collision Type | S | String | A string containing the name of the collision type that activated the node. |
 | Item Tag Filter | S | String | A string containing the name of the Item Tag Filter that was specified for the Collision node. |
-<br />
+</details>
 
 ## CObject Collision
-Sends a trigger signal when custom objects collide against another object.
+<details>
+<summary>Sends a trigger signal when custom objects collide against another object.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -148,10 +156,11 @@ Sends a trigger signal when custom objects collide against another object.
 | \<message> | See *CObjectID* Output Value |
 | \<message2> | See *Collision GameObject* Output Value |
 | \<message3> | See *Collision Tag or ID* Output Value |
-<br />
+</details>
 
 ## Leap Motion Status
-Sends a trigger signal at the moment that the Leap Motion tracking status of either the left or right hand changes.
+<details>
+<summary>Sends a trigger signal at the moment that the Leap Motion tracking status of either the left or right hand changes.</summary>
 
 **Note**
 
@@ -162,17 +171,18 @@ If the Mirror Hands setting is enabled in your Leap Motion Tracking settings, th
 | --- | --- | --- | --- |
 | Hand | M | - | Set the hand for which the tracking status should be monitored. |
 | Tracking Status | M | - | Set whether to send a trigger signal to when the tracking status is first Detected or Lost. |
-<br />
+</details>
 
 ## VMC Status
-Sends a trigger signal at the moment that the VMC tracking status of a specified VMC Layer changes.
+<details>
+<summary>Sends a trigger signal at the moment that the VMC tracking status of a specified VMC Layer changes.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | VMC Layer | M | - | Select the VMC layer for which the tracking status should be monitored. |
 | Tracking Status | M | - | Select whether to send a trigger signal then the tracking status first switches to 'connected' or 'disconnected'. |
-<br />
+</details>
 
 ***
 
@@ -181,7 +191,8 @@ Sends a trigger signal at the moment that the VMC tracking status of a specified
 Twitch callbacks use the EventSub API and require authentication with Twitch. You must click Login Twitch in the UI and authenticate VNyan before these will work. See the [[Integrations page|Integrations]] for more information on enabling Twitch integration. 
 
 ## Channel Points
-Triggers on Twitch Channel Point redeem. Requires a redeem in Twitch's channel points page is created first.
+<details>
+<summary>Triggers on Twitch Channel Point redeem. Requires a redeem in Twitch's channel points page is created first.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -203,10 +214,11 @@ Triggers on Twitch Channel Point redeem. Requires a redeem in Twitch's channel p
 | \<username> | See *Display Name* output value. |
 | \<message> | See *Message* output value. |
 | \<message2> | See *Redeem Name* output value. |
-<br />
+</details>
 
 ## Bits
-Sends a trigger signal whenever bits are received. 
+<details>
+<summary>Sends a trigger signal whenever bits are received. </summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -227,10 +239,11 @@ Sends a trigger signal whenever bits are received.
 | [message] | See *Bits* output value. |
 | \<username> | See *Display Name* output value. |
 | \<message> | See *Message* output value. |
-<br />
+</details>
 
 ## Subscriptions
-Sends a trigger signal once every time a viewer (re)subscribes.  Also sends a trigger signal for *each* gifted subscription.
+<details>
+<summary>Sends a trigger signal once every time a viewer (re)subscribes.  Also sends a trigger signal for *each* gifted subscription.</summary>
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -242,10 +255,11 @@ Sends a trigger signal once every time a viewer (re)subscribes.  Also sends a tr
 | --- | --- |
 | \<username> | See *Display Name* output value. |
 
-<br />
+</details>
 
 ## Follows
-Sends a trigger signal whenever a viewer starts to follow the channel.
+<details>
+<summary>Sends a trigger signal whenever a viewer starts to follow the channel.</summary>
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -257,10 +271,11 @@ Sends a trigger signal whenever a viewer starts to follow the channel.
 | Name | Description |
 | --- | --- |
 | \<username> | See *Display Name* output value. |
-<br />
+</details>
 
 ## Raids
-Sends a trigger signal on incoming raids.
+<details>
+<summary>Sends a trigger signal on incoming raids.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -278,19 +293,21 @@ Sends a trigger signal on incoming raids.
 | Name | Description |
 | --- | --- |
 | \<username> | See *Display Name* output value. |
-<br />
+</details>
 
 ## Hype Train
-Sends a trigger signal whenever a Hype Train starts or ends.
+<details>
+<summary>Sends a trigger signal whenever a Hype Train starts or ends.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Train Status | M | - | Select whether to send a trigger signal on hype train start or end. |
-<br />
+</details>
 
 ## Commands
-Sends a trigger signal when a specified chat command starting with !-character is used.
+<details>
+<summary>Sends a trigger signal when a specified chat command starting with !-character is used.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -314,10 +331,11 @@ Sends a trigger signal when a specified chat command starting with !-character i
 | [message] | See *Value* output value. |
 | \<message> | Contains the whole chat message including the command. |
 | \<message2> | See *Message* output value. |
-<br />
+</details>
 
 ## Chat message
-Sends a trigger signal for every message in chat from a chatter with the specified permissions.
+<details>
+<summary>Sends a trigger signal for every message in chat from a chatter with the specified permissions.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -337,7 +355,7 @@ Sends a trigger signal for every message in chat from a chatter with the specifi
 | --- | --- |
 | \<username> | See *Display Name* output value. |
 | \<message> | See *Message* output value. |
-<br />
+</details>
 
 ## Ad Break
 Sends a trigger signal when an ad starts playing.
@@ -351,11 +369,14 @@ Sends a trigger signal when an ad starts playing.
 | Name | Description |
 | --- | --- |
 | [message] | See *Seconds* output value. |
-<br />
+</details>
+
+***
 
 # Youtube Callbacks
 ## Youtube Command
-Sends a trigger signal when a specified chat command starting with !-character is used.
+<details>
+<summary>Sends a trigger signal when a specified chat command starting with !-character is used.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -380,12 +401,11 @@ Sends a trigger signal when a specified chat command starting with !-character i
 | \<message2> | See *Message* output value. |
 | [message] | See *Value* output value. |
 | [message3] | See *Userlevel* output value. |
-<br />
-
-***
+</details>
 
 ## Youtube Chat
-Sends a trigger signal for every message in chat from a chatter with the specified permissions.
+<details>
+<summary>Sends a trigger signal for every message in chat from a chatter with the specified permissions.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -406,10 +426,11 @@ Sends a trigger signal for every message in chat from a chatter with the specifi
 | \<username> | See *Display Name* output value. |
 | \<message> | See *Message* output value. |
 | [message3] | See *Userlevel* output value. |
-<br />
+</details>
 
 ## Youtube Super Chat
-Sends a trigger signal when a super chat is received.
+<details>
+<summary>Sends a trigger signal when a super chat is received.</summary>
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -424,10 +445,12 @@ Sends a trigger signal when a super chat is received.
 | \<message> | The full chat message sent with the super chat. |
 | \<message2> | See *Amount* output value. |
 | [message3] | The userlevel of the user sending the super chat as a number. (Broadcaster = ???, Mod = ???, Member = ???, Others = ??? |
-<br />
+</details>
 
 ## Youtube Sticker
-Sends a trigger signal receiving a YouTube Sticker.
+<details>
+<summary>Sends a trigger signal receiving a YouTube Sticker.</summary>
+
 **Output Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
@@ -440,10 +463,11 @@ Sends a trigger signal receiving a YouTube Sticker.
 | \<username> | See *Userame* output value. |
 | \<message2> | See *Amount* output value. |
 | [message3] | The userlevel of the user sending the super chat as a number. (Broadcaster = ???, Mod = ???, Member = ???, Others = ??? |
-<br />
+</details>
 
 ## Youtube New Member
-Sends a trigger signal whenever a new member signs up for the channel.
+<details>
+<summary>Sends a trigger signal whenever a new member signs up for the channel.</summary>
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -457,13 +481,14 @@ Sends a trigger signal whenever a new member signs up for the channel.
 | \<username> | See *Userame* output value. |
 | \<message> | See *Message* output value. |
 | [message3] | The userlevel of the user sending the super chat as a number. (Broadcaster = ???, Mod = ???, Member = ???, Others = ??? |
-<br />
+</details>
 
 ***
 
 # Kick Callbacks
 ## Kick Command
-Sends a trigger signal when a specified chat command starting with !-character is used.
+<details>
+<summary>Sends a trigger signal when a specified chat command starting with !-character is used.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -485,10 +510,11 @@ Sends a trigger signal when a specified chat command starting with !-character i
 | \<message> | Contains the whole chat message including the command. |
 | \<message2> | See *Message* output value. |
 | [message] | See *Value* output value. |
-<br />
+</details>
 
 ## Kick Chat
-Sends a trigger signal for every message in chat from a chatter with the specified username.
+<details>
+<summary>Sends a trigger signal for every message in chat from a chatter with the specified username.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -506,13 +532,14 @@ Sends a trigger signal for every message in chat from a chatter with the specifi
 | --- | --- |
 | \<username> | See *Display Name* output value. |
 | \<message> | See *Message* output value. |
-<br />
+</details>
 
 ## Kick Sub
-Sends a trigger signal whenever someone subscribes to the channel.
+<details>
+<summary>>ends a trigger signal whenever someone subscribes to the channel.</summary>
 
 This node has no input or output values.
-<br />
+</details>
 
 ***
 
@@ -520,7 +547,8 @@ This node has no input or output values.
 Chaturbate requires authentication via a Token URL. To login to Chaturbate, go to VNyan's `Settings > Chaturbate` and click "Generate Auth Token". Copy and paste the whole Token URL into the field.
 
 ## Chaturbate Chat
-Sends a trigger signal for every message in chat from a chatter with the specified permissions.
+<details>
+<summary>Sends a trigger signal for every message in chat from a chatter with the specified permissions.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -540,10 +568,11 @@ Sends a trigger signal for every message in chat from a chatter with the specifi
 | \<username> | See *Display Name* output value. |
 | \<message> | See *Message* output value. |
 | [message3] | The userlevel of the user sending the super chat as a number. (Broadcaster = ???, Mod = ???, Member = ???, Others = ??? |
-<br />
+</details>
 
 ## Chaturbate Tips
-Sends a trigger signal whenever tokens are received. 
+<details>
+<summary>Sends a trigger signal whenever tokens are received.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -564,10 +593,11 @@ Sends a trigger signal whenever tokens are received.
 | [message] | See *Tokens* output value. |
 | \<username> | See *Username* output value. |
 | \<message> | See *Message* output value. |
-<br />
+</details>
 
 ## Chaturbate Follow
-Sends a trigger signal whenever a viewer starts to follow the channel.
+<details>
+<summary>Sends a trigger signal whenever a viewer starts to follow the channel.</summary>
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -578,10 +608,11 @@ Sends a trigger signal whenever a viewer starts to follow the channel.
 | Name | Description |
 | --- | --- |
 | \<username> | See *Username* output value. |
-<br />
+</details>
 
 ## Chaturbate Fanclub
-Sends a trigger signal whenever someone joins the streamer's Chaturbate Fanclub.
+<details>
+<summary>Sends a trigger signal whenever someone joins the streamer's Chaturbate Fanclub.</summary>
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -592,13 +623,14 @@ Sends a trigger signal whenever someone joins the streamer's Chaturbate Fanclub.
 | Name | Description |
 | --- | --- |
 | \<username> | See *Username* output value. |
-<br />
+</details>
 
 ***
 
 # Fansly Callbacks
 ## Fansly Chat
-Sends a trigger signal for every message in chat from a chatter with the specified username.
+<details>
+<summary>Sends a trigger signal for every message in chat from a chatter with the specified username.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -616,10 +648,11 @@ Sends a trigger signal for every message in chat from a chatter with the specifi
 | --- | --- |
 | \<username> | See *Display Name* output value. |
 | \<message> | See *Message* output value. |
-<br />
+</details>
 
 ## Fansly Tips
-Sends a trigger signal whenever a tip is received. 
+<details>
+<summary>Sends a trigger signal whenever a tip is received.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -633,14 +666,14 @@ Sends a trigger signal whenever a tip is received.
 | Tips | S | Float | The exact amount that was donated. |
 | Username | S | String | The username of the viewer that tipped. |
 | Message | S | String | Any text that was passed along with the donation. |
-<br />
+</details>
 
 ***
 
 # Other Callbacks
 ## Tiltify Donation
-Sends a trigger signal whenever a donation is made. 
-<br />
+<details>
+<summary>Sends a trigger signal whenever a donation is made. </summary>
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -649,10 +682,11 @@ Sends a trigger signal whenever a donation is made.
 | Comment | S | String | Any text that was passed along with the donation. |
 | Amount | S | Float | The exact amount that was donated. |
 | Currency | S | String | The currency that the donation was made in. |
-<br />
+</details>
 
 ## WebSocket
-Sends a trigger signal whenever a WebSocket Command is received. To use this node, you will need to activate the WebSockets Receiver under `Settings > Misc > WebSockets`. 
+<details>
+<summary>Sends a trigger signal whenever a WebSocket Command is received. To use this node, you will need to activate the WebSockets Receiver under `Settings > Misc > WebSockets`. </summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -671,14 +705,30 @@ Sends a trigger signal whenever a WebSocket Command is received. To use this nod
 | --- | --- |
 | *[message]* | See *Value* output value. |
 | *\<message>* | See *Message* output value. |
-<br />
+</details>
 
 ## API Message
-???
-<br />
+<details>
+<summary>???</summary>
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Action | M | String | ??? |
+| Copy Payload to Dictionary | M | String | ??? |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Action | S | String | ??? |
+| json | S | String | ??? |
+| Payload | S | Dict | ??? |
+
+<details>
 
 ## Blendshape List
-This node is the starting node for VNyan's blendshape processing pipeline. The Blendshape List does not send trigger output, as the resulting blendshape lists are evaluated automatically during the specified Processing Time. The node is activated only when tracking blendshapes are available.
+<details>
+<summary>This node is the starting node for VNyan's blendshape processing pipeline. The Blendshape List does not send trigger output, as the resulting blendshape lists are evaluated automatically during the specified Processing Time. The node is activated only when tracking blendshapes are available.</summary>
 
 See [[Blendshape Processing Nodes|adfasd]] for more information and nodes of the blendshape processing pipeline.
 
@@ -695,3 +745,4 @@ See [[Blendshape Processing Nodes|adfasd]] for more information and nodes of the
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Values | S | blendshapelist | A list of all blendshapes and their blendshape values after being processed by the node, evaluated each frame. If a given node from the blendshape processing pipeline is the last node in the chain, then the blendshapes and corresponding blendshape values in the output blendshape list are automatically applied to VNyan's blendshapes. If there are multiple chain ends, the blendshape list that was created last will be used to set VNyan's blendshape values. |
+</details>
