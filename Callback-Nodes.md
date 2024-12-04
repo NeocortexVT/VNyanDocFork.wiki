@@ -358,7 +358,8 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 </details>
 
 ## Ad Break
-Sends a trigger signal when an ad starts playing.
+<details>
+<summary>Sends a trigger signal when an ad starts playing.</summary>
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -724,7 +725,7 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 | json | S | String | ??? |
 | Payload | S | Dict | ??? |
 
-<details>
+</details>
 
 ## Blendshape List
 <details>
