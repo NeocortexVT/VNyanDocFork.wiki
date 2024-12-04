@@ -6,6 +6,7 @@ Types of Callback nodes:
 - [[Youtube Callbacks|Callback-Nodes#youtube-callbacks]]
 - [[Kick Callbacks|Callback-Nodes#kick-callbacks]]
 - [[Chaturbate Callbacks|Callback-Nodes#chaturbate-callbacks]]
+- [[Fansly Callbacks|Callback-Nodes#fansly-callbacks]]
 - [[Other Callbacks|Callback-Nodes#other-callbacks]]
 
 ### Input and Output:
@@ -347,6 +348,7 @@ Sends a trigger signal when an ad starts playing.
 | Name | Description |
 | --- | --- |
 | [message] | See *Seconds* output value. |
+<br />
 
 # Youtube Callbacks
 ## Youtube Command
@@ -375,7 +377,8 @@ Sends a trigger signal when a specified chat command starting with !-character i
 | \<message2> | See *Message* output value. |
 | [message] | See *Value* output value. |
 | [message3] | See *Userlevel* output value. |
-<br />
+
+***
 
 ## Youtube Chat
 Sends a trigger signal for every message in chat from a chatter with the specified permissions.
@@ -450,7 +453,8 @@ Sends a trigger signal whenever a new member signs up for the channel.
 | \<username> | See *Userame* output value. |
 | \<message> | See *Message* output value. |
 | [message3] | The userlevel of the user sending the super chat as a number. (Broadcaster = ???, Mod = ???, Member = ???, Others = ??? |
-<br />
+
+***
 
 # Kick Callbacks
 ## Kick Command
@@ -503,6 +507,8 @@ Sends a trigger signal for every message in chat from a chatter with the specifi
 Sends a trigger signal whenever someone subscribes to the channel.
 
 This node has no input or output values.
+
+***
 
 # Chaturbate Callbacks
 Chaturbate requires authentication via a Token URL. To login to Chaturbate, go to VNyan's `Settings > Chaturbate` and click "Generate Auth Token". Copy and paste the whole Token URL into the field.
@@ -580,7 +586,8 @@ Sends a trigger signal whenever someone joins the streamer's Chaturbate Fanclub.
 | Name | Description |
 | --- | --- |
 | \<username> | See *Username* output value. |
-<br />
+
+***
 
 # Fansly Callbacks
 ## Fansly Chat
@@ -619,11 +626,13 @@ Sends a trigger signal whenever a tip is received.
 | Tips | S | Float | The exact amount that was donated. |
 | Username | S | String | The username of the viewer that tipped. |
 | Message | S | String | Any text that was passed along with the donation. |
-<br />
+
+***
 
 # Other Callbacks
 ## Tiltify Donation
 Sends a trigger signal whenever a donation is made. 
+<br />
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -654,9 +663,11 @@ Sends a trigger signal whenever a WebSocket Command is received. To use this nod
 | --- | --- |
 | *[message]* | See *Value* output value. |
 | *\<message>* | See *Message* output value. |
+<br />
 
 ## API Message
 ???
+<br />
 
 ## Blendshape List
 This node is the starting node for VNyan's blendshape processing pipeline. The Blendshape List does not send trigger output, as the resulting blendshape lists are evaluated automatically during the specified Processing Time. The node is activated only when tracking blendshapes are available.
