@@ -679,6 +679,8 @@ Sends a trigger signal whenever a WebSocket Command is received. To use this nod
 ## Blendshape List
 This node is the starting node for VNyan's blendshape processing pipeline. The Blendshape List does not send trigger output, as the resulting blendshape lists are evaluated automatically during the specified Processing Time. The node is activated only when tracking blendshapes are available.
 
+See [[Blendshape Processing Nodes|adfasd]] for more information and nodes of the blendshape processing pipeline.
+
 **Processing Time**
 | Name | Description |
 | --- | --- |
@@ -692,5 +694,3 @@ This node is the starting node for VNyan's blendshape processing pipeline. The B
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Values | S | blendshapelist | A list of all blendshapes and their blendshape values after being processed by the node, evaluated each frame. If a given node from the blendshape processing pipeline is the last node in the chain, then the blendshapes and corresponding blendshape values in the output blendshape list are automatically applied to VNyan's blendshapes. If there are multiple chain ends, the blendshape list that was created last will be used to set VNyan's blendshape values. |
-
-See [[Blendshape Processing Nodes|adfasd]] for more information and nodes of the blendshape processing pipeline.
