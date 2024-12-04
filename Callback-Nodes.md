@@ -22,7 +22,8 @@ For more details on node input and output, see [[Input and Output methods|Node-G
 Local callbacks are callbacks originating from your own system, like hotkeys, your motion tracking system, or VNyan's trigger system.
 
 ## Hotkey
-Sends a trigger when the specified hotkey is pressed.
+<details>
+<summary>Sends a trigger when the specified hotkey is pressed.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -32,6 +33,7 @@ Sends a trigger when the specified hotkey is pressed.
 **Note**
 
 Running any application as Administrator in Windows can prevent hotkeys from being sent to the application.
+</details>
 <br /><br />
 
 ## Gesture
