@@ -33,6 +33,8 @@ Sends a trigger when the specified hotkey is pressed.
 Running any application as Administrator in Windows can prevent hotkeys from being sent to the application.
 <br /><br />
 
+## Gesture
+
 ## Timer
 Sends a trigger signal when a timer of the specified name runs out. Timers are started with the [[Start Timer|Action-Nodes#start-timer]] node. Timer nodes can be triggered by timers started on other graphs (see noted below).
 
@@ -81,8 +83,6 @@ Sends a trigger signal when the application starts. This node can be used to aut
 
 This node has no input our output values.
 <br /><br />
-
-## Gesture
 
 ## Avatar Loaded
 Sends a trigger signal whenever an avatar is successfully loaded in.
@@ -618,8 +618,6 @@ Sends a trigger signal whenever a tip is received.
 # Other Callbacks
 ## Tiltify Donation
 
-## API Message
-
 ## WebSocket
 [[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_websocket.png|alt=WebsocketNode]]
 
@@ -635,3 +633,7 @@ If **Command Text** is empty, then the node will trigger on *all* WebSocket mess
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Command Text | M | String | Node will trigger if received command equals the text |
+
+## API Message
+
+## Blendshape List
