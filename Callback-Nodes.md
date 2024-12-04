@@ -199,14 +199,14 @@ Sends a trigger signal whenever bits are received.
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Min Bits | M | Int | Minimum amount of bits to trigger |
-| Max Bits | M | Int | Maximum amount of bits to trigger |
+| Min Bits | M | Int | Minimum amount of bits to activate the node. |
+| Max Bits | M | Int | Maximum amount of bits to activate the node. |
 
 **Output Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Bits | S | Int | The exact number of bits that were donated. |
-| Display Name | S | String | The display name of the viewer that redeemed the channel point redeem. |
+| Display Name | S | String | The display name of the viewer that donated the bits. |
 | Message | S | String | Any text that was passed along with the cheer. |
 
 **Builtin Parameters:**
@@ -342,63 +342,276 @@ Sends a trigger signal when an ad starts playing.
 
 # Youtube Callbacks
 ## Youtube Command
+Sends a trigger signal when a specified chat command starting with !-character is used.
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Command | M | String | The command that will activate the Commands node. Should be entered without "!". |
+| Userlevel | M | - | Userlevel of the chatter required to activate the Commands node. <ul><li>**Everyone** - Anyone in chat using the command will activate the Commands node.</li><li>**Member** - Any channel member in chat using the command will activate the Commands node.</li><li>**Moderator** - Only mods of the channel can activate the Commands node when using the specific command.</li><li>**Broadcaster** - Only the streamer can activate the Commands node when using the specific command.</li></ul> |
+| Allowed username | M | String | Only allow the viewer with the specified username to activate the Command node. ???Does this supersede the userlevel setting???Can this be a list??? |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Username | S | String | The display name of the viewer that activated the Command node. |
+| Userlevel | S | Int | A number corresponding to the user level of the chatter using the command (Broadcaster = ???, Mod = ???, Member = ???, Others = ??? |
+| Message | S | String | The full message following the command. |
+| Value | S | Int | Any numerical value that immediately follows the command (e.g. 4 in "!play 4"). |
+
+**Builtin Parameters:**
+| Name | Description |
+| --- | --- |
+| \<username> | See *Username* output value. |
+| \<message> | Contains the whole chat message including the command. |
+| \<message2> | See *Message* output value. |
+| [message] | See *Value* output value. |
+| [message3] | See *Userlevel* output value. |
+<br />
 
 ## Youtube Chat
+Sends a trigger signal for every message in chat from a chatter with the specified permissions.
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Userlevel | M | - | Userlevel of the chatter required to activate the Chat node. <ul><li>**Everyone** - Anyone chat message will activate the Chat node.</li><li>**Member** - Any chat message from channel members will activate the Chat node.</li><li>**Moderator** - Only chat messages from mods of the channel can activate the Chat node.</li><li>**Broadcaster** - Only chat messages from the streamer can activate the Chat node.</li></ul> |
+| Allowed username | M | String | Only allow the viewer with the specified username to activate the YouTube Chat node. ???Does this supersede the userlevel setting???Can this be a list??? |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Username | S | String | The username of the viewer that activated the YouTube Chat node. |
+| Userlevel | S | Int | A number corresponding to the user level of the chatter chatting (Broadcaster = ???, Mod = ???, Member = ???, Others = ??? |
+| Message | S | String | The full message typed in chat. |
+
+**Builtin Parameters:**
+| Name | Description |
+| --- | --- |
+| \<username> | See *Display Name* output value. |
+| \<message> | See *Message* output value. |
+| [message3] | See *Userlevel* output value. |
+<br />
 
 ## Youtube Super Chat
+Sends a trigger signal when a super chat is received.
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Username | S | String | The username of the viewer sending the super chat. |
+| Amount | S | String | The amount and currency donated with the super chat. |
+
+**Builtin Parameters:**
+| Name | Description |
+| --- | --- |
+| \<username> | See *Userame* output value. |
+| \<message> | The full chat message sent with the super chat. |
+| \<message2> | See *Amount* output value. |
+| [message3] | The userlevel of the user sending the super chat as a number. (Broadcaster = ???, Mod = ???, Member = ???, Others = ??? |
+<br />
 
 ## Youtube Sticker
+Sends a trigger signal receiving a YouTube Sticker.
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Username | S | String | The username of the viewer sending the sticker. |
+| Amount | S | String | The amount and currency donated paid for the sticker. |
+
+**Builtin Parameters:**
+| Name | Description |
+| --- | --- |
+| \<username> | See *Userame* output value. |
+| \<message2> | See *Amount* output value. |
+| [message3] | The userlevel of the user sending the super chat as a number. (Broadcaster = ???, Mod = ???, Member = ???, Others = ??? |
+<br />
 
 ## Youtube New Member
+Sends a trigger signal whenever a new member signs up for the channel.
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Username | S | String | The username of the viewer sending the sticker. |
+| Message | S | String | The message sent along with the new membership. |
+
+**Builtin Parameters:**
+| Name | Description |
+| --- | --- |
+| \<username> | See *Userame* output value. |
+| \<message> | See *Message* output value. |
+| [message3] | The userlevel of the user sending the super chat as a number. (Broadcaster = ???, Mod = ???, Member = ???, Others = ??? |
+<br />
 
 # Kick Callbacks
 ## Kick Command
+Sends a trigger signal when a specified chat command starting with !-character is used.
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Command | M | String | The command that will activate the Commands node. Should be entered without "!". |
+| Allowed username | M | String | Only allow the viewer with the specified username to activate the Command node. ???Does this supersede the userlevel setting???Can this be a list??? |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Username | S | String | The display name of the viewer that activated the Command node. |
+| Value | S | Int | Any numerical value that immediately follows the command (e.g. 4 in "!play 4"). |
+| Message | S | String | The full message following the command. |
+
+**Builtin Parameters:**
+| Name | Description |
+| --- | --- |
+| \<username> | See *Username* output value. |
+| \<message> | Contains the whole chat message including the command. |
+| \<message2> | See *Message* output value. |
+| [message] | See *Value* output value. |
+<br />
 
 ## Kick Chat
+Sends a trigger signal for every message in chat from a chatter with the specified username.
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Allowed username | M | String | Only allow the viewer with the specified username to activate the Kick Chat node. ???Does this supersede the userlevel setting???Can this be a list??? |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Username | S | String | The username of the viewer that activated the Kick Chat node. |
+| Message | S | String | The full message typed in chat. |
+
+**Builtin Parameters:**
+| Name | Description |
+| --- | --- |
+| \<username> | See *Display Name* output value. |
+| \<message> | See *Message* output value. |
+<br />
 
 ## Kick Sub
+Sends a trigger signal whenever someone subscribes to the channel.
+
+This node has no input or output values.
 
 # Chaturbate Callbacks
 Chaturbate requires authentication via a Token URL. To login to Chaturbate, go to VNyan's `Settings > Chaturbate` and click "Generate Auth Token". Copy and paste the whole Token URL into the field.
 
 ## Chaturbate Chat
-Triggers whenever a message is typed to Chaturbate Chat.
-
-**Builtin Parameters**
-- *\<username>* - Author of the message
-- *\<message>* - Chat message
+Sends a trigger signal for every message in chat from a chatter with the specified permissions.
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Allowed username | M | String | Exaxt username required to trigger |
-| Userlevel | M | - | Userlevel required to trigger |
+| Allowed username | M | String | Only allow the viewer with the specified username to activate the YouTube Chat node. ???Does this supersede the userlevel setting???Can this be a list??? |
+| Userlevel | M | - | Userlevel of the chatter required to activate the Chat node. <ul><li>**Everyone** - Anyone chat message will activate the Chat node.</li><li>**Fanclub** - Any chat message from Fanclub members will activate the Chat node.</li><li>**Moderator** - Only chat messages from mods of the channel can activate the Chat node.</li></ul> |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Username | S | String | The username of the viewer that activated the YouTube Chat node. |
+| Message | S | String | The full message typed in chat. |
+
+**Builtin Parameters:**
+| Name | Description |
+| --- | --- |
+| \<username> | See *Display Name* output value. |
+| \<message> | See *Message* output value. |
+| [message3] | The userlevel of the user sending the super chat as a number. (Broadcaster = ???, Mod = ???, Member = ???, Others = ??? |
+<br />
 
 ## Chaturbate Tips
-Triggered when Chaturbate tips are received
-
-**Builtin Parameters**
-- *\[message]* - Contains amount of tokens
-- *\<username>* - Contains user's name
-- *\<message>* - Contains message passed along with tips
+Sends a trigger signal whenever tokens are received. 
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Min Tokens | M | - | Minimum tokens to trigger |
-| Max Tokens | M | - | Maximum tokens to trigger |
+| Min Bits | M | Int | Minimum amount of tokens to activate the node. |
+| Max Bits | M | Int | Maximum amount of tokens to activate the node. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Tokens | S | Int | The exact number of tokens that were donated. |
+| Username | S | String | The username of the viewer that donated the tokens. |
+| Message | S | String | Any text that was passed along with the donation. |
+
+**Builtin Parameters:**
+| Name | Description |
+| --- | --- |
+| [message] | See *Tokens* output value. |
+| \<username> | See *Username* output value. |
+| \<message> | See *Message* output value. |
+<br />
 
 ## Chaturbate Follow
-Triggers on new Chaturbate follow
+Sends a trigger signal whenever a viewer starts to follow the channel.
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Username | S | String | The display name of the viewer that redeemed the channel point redeem. |
 
 **Builtin Parameters**
-- *\<username>* - Contains follower's username
+| Name | Description |
+| --- | --- |
+| \<username> | See *Username* output value. |
+<br />
 
 ## Chaturbate Fanclub
-Triggers when user joins Chaturbate fanclub
+Sends a trigger signal whenever someone joins the streamer's Chaturbate Fanclub.
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Username | S | String | The display name of the viewer that redeemed the channel point redeem. |
 
 **Builtin Parameters**
-- *\<username>* - Contains fanclup member's username
+| Name | Description |
+| --- | --- |
+| \<username> | See *Username* output value. |
+<br />
+
+# Fansly Callbacks
+## Fansly Chat
+Sends a trigger signal for every message in chat from a chatter with the specified username.
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Allowed username | M | String | Only allow the viewer with the specified username to activate the Fansly Chat node. ???Does this supersede the userlevel setting???Can this be a list??? |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Username | S | String | The username of the viewer that activated the Fansly Chat node. |
+| Message | S | String | The full message typed in chat. |
+
+**Builtin Parameters:**
+| Name | Description |
+| --- | --- |
+| \<username> | See *Display Name* output value. |
+| \<message> | See *Message* output value. |
+<br />
+
+## Fansly Tips
+Sends a trigger signal whenever a tip is received. 
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Min Bits | M | Int??? | Minimum tip amount to activate the node. |
+| Max Bits | M | Int??? | Maximum tip amount to activate the node. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Tokens | S | Float | The exact amount that was donated. |
+| Username | S | String | The username of the viewer that donated the tokens. |
+| Message | S | String | Any text that was passed along with the donation. |
+<br />
 
 # Other Callbacks
 ## WebSocket
