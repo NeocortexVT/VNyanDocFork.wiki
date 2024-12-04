@@ -24,6 +24,7 @@ Local callbacks are callbacks originating from your own system, like hotkeys, yo
 ## Hotkey
 <details>
 <summary>Sends a trigger when the specified hotkey is pressed.</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -38,6 +39,7 @@ Running any application as Administrator in Windows can prevent hotkeys from bei
 ## Gesture
 <details>
 <summary>Sends a trigger when the specified gesture is held.</summary>
+<br />
 
 Name | Method | Type | Description |
 | --- | --- | --- | --- |
@@ -47,6 +49,7 @@ Name | Method | Type | Description |
 ## Timer
 <details>
 <summary>Sends a trigger signal when a timer of the specified name runs out. Timers are started with the [[Start Timer|Action-Nodes#start-timer]] node. Timer nodes can be triggered by timers started on other graphs (see noted below).</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -68,6 +71,7 @@ In cases where two differently named Timer callback nodes are either wired into 
 ## Trigger
 <details>
 <summary>Sends a trigger signal when a [[Call Trigger|Action-Nodes#call-trigger]] node is activated.</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -92,6 +96,7 @@ In cases where two differently named Timer callback nodes are either wired into 
 ## Application Start
 <details>
 <summary>Sends a trigger signal when the application starts. This node can be used to automatically load in your avatar, set certain Blendshapes and parameters, spawn in props and custom objects, etc, on application start.</summary>
+<br />
 
 This node has no input our output values.
 </details>
@@ -99,6 +104,7 @@ This node has no input our output values.
 ## Avatar Loaded
 <details>
 <summary>Sends a trigger signal whenever an avatar is successfully loaded in.</summary>
+<br />
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -109,6 +115,7 @@ This node has no input our output values.
 ## World Loaded
 <details>
 <summary>Sends a trigger signal whenever a world is successfully loaded in.</summary>
+<br />
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -119,6 +126,7 @@ This node has no input our output values.
 ## Collision
 <details>
 <summary>Sends a trigger signal whenever a specified type collision occurs.</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -136,6 +144,7 @@ This node has no input our output values.
 ## CObject Collision
 <details>
 <summary>Sends a trigger signal when custom objects collide against another object.</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -161,6 +170,7 @@ This node has no input our output values.
 ## Leap Motion Status
 <details>
 <summary>Sends a trigger signal at the moment that the Leap Motion tracking status of either the left or right hand changes.</summary>
+<br />
 
 **Note**
 
@@ -176,6 +186,7 @@ If the Mirror Hands setting is enabled in your Leap Motion Tracking settings, th
 ## VMC Status
 <details>
 <summary>Sends a trigger signal at the moment that the VMC tracking status of a specified VMC Layer changes.</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -193,6 +204,7 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 ## Channel Points
 <details>
 <summary>Triggers on Twitch Channel Point redeem. Requires a redeem in Twitch's channel points page is created first.</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -219,6 +231,7 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 ## Bits
 <details>
 <summary>Sends a trigger signal whenever bits are received. </summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -244,6 +257,7 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 ## Subscriptions
 <details>
 <summary>Sends a trigger signal once every time a viewer (re)subscribes.  Also sends a trigger signal for *each* gifted subscription.</summary>
+<br />
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -260,6 +274,7 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 ## Follows
 <details>
 <summary>Sends a trigger signal whenever a viewer starts to follow the channel.</summary>
+<br />
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -276,6 +291,7 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 ## Raids
 <details>
 <summary>Sends a trigger signal on incoming raids.</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -298,6 +314,7 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 ## Hype Train
 <details>
 <summary>Sends a trigger signal whenever a Hype Train starts or ends.</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -308,6 +325,7 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 ## Commands
 <details>
 <summary>Sends a trigger signal when a specified chat command starting with !-character is used.</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -336,6 +354,7 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 ## Chat message
 <details>
 <summary>Sends a trigger signal for every message in chat from a chatter with the specified permissions.</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -360,6 +379,7 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 ## Ad Break
 <details>
 <summary>Sends a trigger signal when an ad starts playing.</summary>
+<br />
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -378,6 +398,7 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 ## Youtube Command
 <details>
 <summary>Sends a trigger signal when a specified chat command starting with !-character is used.</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -407,6 +428,7 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 ## Youtube Chat
 <details>
 <summary>Sends a trigger signal for every message in chat from a chatter with the specified permissions.</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -432,6 +454,7 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 ## Youtube Super Chat
 <details>
 <summary>Sends a trigger signal when a super chat is received.</summary>
+<br />
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -451,6 +474,7 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 ## Youtube Sticker
 <details>
 <summary>Sends a trigger signal receiving a YouTube Sticker.</summary>
+<br />
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -469,6 +493,7 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 ## Youtube New Member
 <details>
 <summary>Sends a trigger signal whenever a new member signs up for the channel.</summary>
+<br />
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -490,6 +515,7 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 ## Kick Command
 <details>
 <summary>Sends a trigger signal when a specified chat command starting with !-character is used.</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -516,6 +542,7 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 ## Kick Chat
 <details>
 <summary>Sends a trigger signal for every message in chat from a chatter with the specified username.</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -537,7 +564,8 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 
 ## Kick Sub
 <details>
-<summary>>ends a trigger signal whenever someone subscribes to the channel.</summary>
+<summary>ends a trigger signal whenever someone subscribes to the channel.</summary>
+<br />
 
 This node has no input or output values.
 </details>
@@ -550,6 +578,7 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 ## Chaturbate Chat
 <details>
 <summary>Sends a trigger signal for every message in chat from a chatter with the specified permissions.</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -574,6 +603,7 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 ## Chaturbate Tips
 <details>
 <summary>Sends a trigger signal whenever tokens are received.</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -599,6 +629,7 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 ## Chaturbate Follow
 <details>
 <summary>Sends a trigger signal whenever a viewer starts to follow the channel.</summary>
+<br />
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -614,6 +645,7 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 ## Chaturbate Fanclub
 <details>
 <summary>Sends a trigger signal whenever someone joins the streamer's Chaturbate Fanclub.</summary>
+<br />
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -632,6 +664,7 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 ## Fansly Chat
 <details>
 <summary>Sends a trigger signal for every message in chat from a chatter with the specified username.</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -654,6 +687,7 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 ## Fansly Tips
 <details>
 <summary>Sends a trigger signal whenever a tip is received.</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -675,6 +709,7 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 ## Tiltify Donation
 <details>
 <summary>Sends a trigger signal whenever a donation is made. </summary>
+<br />
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -688,6 +723,7 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 ## WebSocket
 <details>
 <summary>Sends a trigger signal whenever a WebSocket Command is received. To use this node, you will need to activate the WebSockets Receiver under `Settings > Misc > WebSockets`. </summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -711,6 +747,7 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 ## API Message
 <details>
 <summary>???</summary>
+<br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -729,9 +766,10 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 
 ## Blendshape List
 <details>
-<summary>This node is the starting node for VNyan's blendshape processing pipeline. The Blendshape List does not send trigger output, as the resulting blendshape lists are evaluated automatically during the specified Processing Time. The node is activated only when tracking blendshapes are available.</summary>
+<summary>This node is the starting node for VNyan's blendshape processing pipeline. The Blendshape List does not send trigger output, as the resulting blendshape lists are evaluated automatically during the specified Processing Time. The node is activated only when tracking blendshapes are available.
 
-See [[Blendshape Processing Nodes|adfasd]] for more information and nodes of the blendshape processing pipeline.
+See [[Blendshape Processing Nodes|adfasd]] for more information and nodes of the blendshape processing pipeline.</summary>
+<br />
 
 **Processing Time**
 | Name | Description |
