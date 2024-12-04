@@ -156,6 +156,7 @@ The node supports Rich Text editing so it's possible to enter markup inside angl
 Note that the markup will disappear once it's active, but it is still present. To remove the tag, put the cursor near the beginning of the text and press backspace, and put the cursor near the end of the text and press delete.
 
  - The color tag accepts the name of a common color or color hex.
+
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
