@@ -39,6 +39,7 @@ Sends a trigger when the specified gesture is held.
 Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Gesture to Trigger | M | - | Select which predefined gesture activates the Gesture node. Gestures must be set up in the [Gestures Menu](./Features#gestures) before they will appear as options in the Gesture node. |
+<br />
 
 ## Timer
 Sends a trigger signal when a timer of the specified name runs out. Timers are started with the [[Start Timer|Action-Nodes#start-timer]] node. Timer nodes can be triggered by timers started on other graphs (see noted below).
