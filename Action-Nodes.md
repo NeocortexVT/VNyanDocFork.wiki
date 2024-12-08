@@ -167,7 +167,7 @@ For a custom headpat effect, you could use the [[Props|Features#props]] system i
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Sound File | M/S | String | The path to the sound file to play (.mp3, .ogg or .wav). |
-| Volume | M/S | Float | A modifier for the playback volume of the sound effect, ranging from 0 to 1.??? |
+| Volume | M/S | Float | A multiplier for the playback volume of the sound effect, ranging from 0 to 1.??? |
 | Duration in milliseconds | M/S | Int | The amount of milliseconds to play the audio. |
 | Fade Out in milliseconds | M/S | Int | The duration of a fade-out effect at the end of the sound effect in milliseconds. |
 </details>
@@ -181,7 +181,7 @@ For a custom headpat effect, you could use the [[Props|Features#props]] system i
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Sound File | M/S | String | The path to the sound file to play (.mp3, .ogg or .wav). |
-| Volume | M/S | Float | A modifier for the playback volume of the music, ranging from 0 to 1.??? |
+| Volume | M/S | Float | A multiplier for the playback volume of the music, ranging from 0 to 1.??? |
 | Loop | M/S | Bool | Toggle whether the audio loops when it finished playing. |
 </details>
 
@@ -270,42 +270,54 @@ Known issues:
 </details>
 
 ## Set Animation Speed
-[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_animationspeed.png|alt=AnimationSpeedNode]]
-
-Sets animation injector playback speed
+<details>
+<summary>Set the animation injector playback speed.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Speed | M | Int | Speed to set for animation playback. Can be negative as well. Number or *[parameter]* |
+| Speed | M/S | Float | The speed multiplier for the animation playback. Can be negative as well. |
+</details>
 
 ## Stop Animation
-Stops currently playing VNyan motions
+Stop the currently playing VNyan animations. This node does not have input or output values.
 
 ## Record Animation
-Records a specified amount of time (in ms) and saves that as a unity humanoid anim-file. Writing the file takes a lot of resources so it's not recommended to use this while streaming.
-
-## Play MMD motion
-[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_playMMD.png|alt=PlayMMDNode]]
-
-Plays VMD motion on avatar and camera. Note that not all motions play well on Unity humanoid rigs without more precise retargeting. If your motion doesnt work then it might be better to use tools like MMD4Mecanim and then add the motion to vsfavatar.
-
-This node can also add Camera VMD motion. However, Camera motion doesn't work alone.
+<details>
+<summary>Record your movements for a specified amount of time and save that as a unity humanoid anim-file. Writing the file is resource intensive, so it is not recommended to use this node while streaming.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| VMD File | M | - | Character motion file |
-| Camera VMD File | M | - | Camera motion file. Requires Character motion to work |
-| Music File | M | - | Music to play during motion |
-| Volume | M | Int | Volume multiplier for music |
-| Lipsync from motion | M | - | Apply lipsync blendshapes from motion |
-| Head Stiffness | M | - | How much the head moves according to motion. Some motions may move the unity humanoid rig head too much, so you can use this to decrease head movement. |
-| Camera Y-adjust | M | Int | Multiplier to move camera along Y-axis |
-| Distance multiplier | M | Int | Multiplier for camera distance |
+| Anim file | M/S | String | The path where the animation file will be saved to. |
+| Milliseconds to record | M/S | Int | The duration of the recording. |
+</details>
+
+## Play MMD motion
+<details>
+<summary>Play a VMD motion on the avatar and camera. Note that not all motions play well on Unity humanoid rigs without more precise retargeting. If your motion does not work as intended, then we recommend using tools like MMD4Mecanim and adding the motion to the vsfavatar file???.<br /><br />
+
+This node can also add Camera VMD motion. However, Camera motion will not work without a VMD motion.</summary>
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| VMD File | M | String | Path to the character motion file. |
+| Camera VMD File | M | String | Path to the camera motion file. Requires Character motion data in order to work. |
+| Music File | M | String | Path to the music file to play during motion. |
+| Volume | M/S | Float |  A multiplier for the playback volume of the music, ranging from 0 to 1.??? |
+| Lipsync from motion | M/S | Bool | Toggle whether to apply lipsync blendshapes from motion data. |
+| Head Stiffness | M/S | Float | A modifier to adjust how much the motion data influences the head movement. Some motions may move the unity humanoid rig head too much, which can be corrected with this value. |
+| Camera Y-adjust | M/S | Float | A multiplier to move the camera along the Y-axis. |
+| Distance multiplier | M/S | Float | A multiplier for camera distance. |
+
+Known Issues:
+- VMD-files are loaded at startup, and accessed when the node is triggered. Consequently, despite the fact that the node has input sockets for the VMD Character and Camera files, the node will not work as intended when setting these file names through the sockets.
+</details>
 
 ## Stop MMD motion
-Stops currently playing MMD motion
+Stop the currently playing MMD motion. This node has no input or output values.
 
 # Camera Nodes
 ## Camera
