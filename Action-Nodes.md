@@ -190,7 +190,7 @@ Stop the currently playing audio when triggered. This node has no input or outpu
 
 ## Load Avatar
 <details>
-<summary>Load in an avatar and unload the current one. VSFAvatars can be cached under [[Miscellaneous Settings|General-Settings#Miscellaneous]] to swap between avatars faster, at the cost of memory.</summary>
+<summary>Load in an avatar and unload the current one. VSFAvatars can be cached under [[Miscellaneous Settings|Miscellaneous#additional-settings]] to swap between avatars faster, at the cost of memory.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
