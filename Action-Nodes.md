@@ -217,17 +217,20 @@ Stop the currently playing audio when triggered. This node has no input or outpu
 <summary>Load and set a static VNyan Pose on the avatar.</summary>
 <br /><br />
 
-VNyan Poses are JSON files that can be created with the [[VNyan SDK|Vnyan-SDK#vnyan-components]]. A tutorial on how to create VNyan Poses can be found here: https://www.youtube.com/watch?v=XWGh7iv9O6Q
+VNyan Poses are JSON files that can be created with the [[VNyan SDK|VNyan-SDK#converting-custom-assets-for-vnyan]]. A tutorial on how to create VNyan Poses can be found here: https://www.youtube.com/watch?v=XWGh7iv9O6Q
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Pose | M/S | String | The path to the pose JSON file to load. |
-| Blend Values | M | - | A list of floats that describe the degree to which each bone's pose values are applied and override tracking values. These settings can be used to mix a pose with tracking. While there is an input socket for these values, no node exists that outputs this value. |
+| Blend Values | M | - | A list of floats that describe the degree to which each bone's pose values are applied and override tracking values. These settings can be used to mix a pose with tracking. |
 | Smooth milliseconds | M/S | Int | The amount of milliseconds over which the transition from tracking to the pose is smoothed. |
 | Leap Motion after motion | M/S | Bool | Toggle whether to apply leap motion tracking after posing if hands are tracked. |
 
 A tutorial for how to create VNyan Poses can be found here: https://www.youtube.com/watch?v=XWGh7iv9O6Q
+
+Known issues: 
+- While there is an input socket for the Blend Values, no node exists that outputs this value.
 </details>
 
 ## Clear Pose
@@ -249,16 +252,21 @@ Clear the loaded VNyan Pose. This node does not have input or output values.
 <summary>Play a VNyan Animation on the avatar.</summary>
 <br /><br />
 
-VNyan Animations are vnanim files that can be created with the [[VNyan SDK|Vnyan-SDK#vnyan-components]]. These files must be placed in the `Items/Animations` directory and a restart of VNyan.
+VNyan Animations are vnanim files that can be created with the [[VNyan SDK|VNyan-SDK#converting-custom-assets-for-vnyan]]. These files must be placed in the `Items/Animations` directory and a restart of VNyan.
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Animation to Play | M/S | String | The name of the animation to play. |
-| Leap Motion after motion | M | - | Toggling this will apply leapmotion tracking after animation playback if hands are being tracked |
-| Animate Eye Bones | M | - | Whether animation should override eye bone rotations. |
-| Blend Values | M | - | How much of the animation is blended to each bone of the avatar |
-| Smooth milliseconds | M | Int | Number or *[parameter]* |
+| Animation to Play | M | - | The name of the animation to play. |
+| Blend Values | M | - | A list of floats that describe the degree to which each bone's animation values are applied and override tracking values. These settings can be used to mix an animation with tracking. |
+| Smooth milliseconds | M/S | Int | The amount of milliseconds over which the transition from tracking to the animation is smoothed. |
+| Animate Eye Bones | M/S | Bool | Toggle whether the animation should override eye bone rotations. |
+| Leap Motion after motion | M/S | Bool | Toggle whether to apply leap motion tracking after posing if hands are tracked. |
+| Pause Tracking Effect | M/S | Bool | Toggle whether tracking animations should be disabled while the animation plays. |
+
+Known issues: 
+- While there is an input socket for the Blend Values, no node exists that outputs this value.
+- Toggling the *Pause Tracking Effect* setting may cause strange deformations during the animation.
 </details>
 
 ## Set Animation Speed
