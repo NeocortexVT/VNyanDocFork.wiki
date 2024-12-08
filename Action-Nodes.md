@@ -106,92 +106,110 @@ You can adjust the placement of the food item on the right or left hand of your 
 Blasts a 3D onfetti effect at your avatar and plays a party popper sound effect. This node has no input or output values.
 
 For custom confetti, it's recommended to use custom Throwable Items instead.
+<br />
 
 ## Bonk
 Bonks the avatar four times with a baseball bat, and plays a hitting sound effect on each hit. This node has no input or output values.
 
 For a custom bonk effect, you could use the [[Props|Features#props]] system instead.
+<br />
 
 ## Headpat
-Does a simple headpat animation
+Plays a simple headpat animation. This node has no input or output values.
 
-For a custom headpat effect, you could use the [[Props|Expressions-Colliders-Pendulums-Props#props]] system instead.
+For a custom headpat effect, you could use the [[Props|Features#props]] system instead.
+<br />
 
 ## Yeet
-Yeets the avatar in ragdoll mode.
+<details>
+<summary>Yeets the avatar in ragdoll mode.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Yeet Power | M | Int | Amount of power to apply to the yeet. Setting to 0 will just turn your avatar into ragdoll mode. Number or *[parameter]* |
-| Seconds to respawn | M | Int | Seconds to wait until respawning. Number or *[parameter]* |
-| Yeet Direction | M | - | Direction to yeet your avatar (Backwards, Forwards, Left, or Right) |
+| Yeet Power | M/S | Int | The amount of power to apply to the yeet. Setting this value to 0 will simply turn on ragdoll mode. |
+| Seconds to respawn | M/S | Int | The number of seconds to wait until the model respawns back in the tracking position. |
+| Yeet Direction | M | - | The direction in which your model is yeeted (Backwards, Forwards, Left, or Right) |
+</details>
 
 ## Flinch
-Adds brief flinch effect to your avatar. 
+<details>
+<summary>Adds a brief flinch effect to your avatar when triggered. This can be used to recreate a flinching effect for objects that do not normally have a flinching effect.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Flinch Power | M | Int | Power is scaled from 0 to 1. Number or *[parameter]* |
+| Flinch Power | M/S | Float | The power of the flinch, scaled from 0 to 1. |
+</details>
 
 ## Add Force
-Ragdolls avatar based on exact force values. All fields take a number or *[parameter]*
+<details>
+<summary>Applies a specified amount of force onto the avatar and activates ragdoll mode on the avatar based on exact values.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Force XYZ | M | Int | Amount of force applied to the axis in world space |
-| Torque Force XYZ | M | Int | Amount of torque applied along the axis in world space |
-| Seconds to respawn | M | Int | After how many seconds should the avatar resume default position |
+| Force X/Y/Z | M/S | Float | The amount of force applied in each direction based on world space. |
+| Torque Force X/Y/Z | M/S | Float | The amount of torque applied along each axis based on world space. |
+| Seconds to respawn | M/S | Int | The number of seconds to wait until the model respawns back in the tracking position. |
+</details>
 
 # File Loading
 ## Play Sound
-Play sound effect
+<details>
+<summary>Plays the loaded sound file when triggered.</summary>
+<br /><br />
+
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Sound File | M | - | Sound file to play (mp3, ogg o*r wav) |
-| Volume | M | Int | Volume multiplier |
-| Duration in milliseconds | M | Int | Milliseconds to play of the audio |
-| Fade Out in milliseconds | M | Int | Fade volume out during milliseconds |
+| Sound File | M/S | String | The path to the sound file to play (.mp3, .ogg or .wav). |
+| Volume | M/S | Float | A modifier for the playback volume of the sound effect, ranging from 0 to 1.??? |
+| Duration in milliseconds | M/S | Int | The amount of milliseconds to play the audio. |
+| Fade Out in milliseconds | M/S | Int | The duration of a fade-out effect at the end of the sound effect in milliseconds. |
+</details>
 
 ## Play Music
-[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_playmusic.png|alt=PlayMusicNode]]
-
-Starts playing an audio file. Only one audio file can play at a time
+<details>
+<summary>Plays an audio file when triggered. Only one audio file can play at a time.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Sound File | M | - | Sound file to play |
-| Volume | M | Int | Volume to use for the sound |
-| Loop | M | - | Should the audio loop |
+| Sound File | M/S | String | The path to the sound file to play (.mp3, .ogg or .wav). |
+| Volume | M/S | Float | A modifier for the playback volume of the music, ranging from 0 to 1.??? |
+| Loop | M/S | Bool | Toggle whether the audio loops when it finished playing. |
+</details>
 
 ## Stop Music
-Stops the currently playing audio
+Stop the currently playing audio when triggered. This node has no input or output values.
+<br />
 
 ## Load Avatar
-Load avatar file
+<details>
+<summary>Load in an avatar and unload the current one. VSFAvatars can be cached under [[Miscellaneous Settings|General-Settings#Miscellaneous]] to swap between avatars faster, at the cost of memory.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Avatar File | M | - | Avatar file to load |
+| Avatar File | M/S | String | The path to the avatar file to load. |
+</details>
 
 ## Load World
-Load world
+<details>
+<summary>Load world a new world and unload the current one.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| World File | M | - | World file to load |
+| World File | M/S | String | The path to the world file to load. |
 
 # Animations
 ## Set Pose
-[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_pose.png|alt=PoseNode]]
-
-Loads and sets VNyan Pose on Avatar. VNyan Poses are JSON files that can be created with the VNyan SDK.
+Load and set a VNyan Pose on the avatar. VNyan Poses are JSON files that can be created with the [[VNyan SDK|Vnyan-SDK]].
 
 A tutorial for how to create VNyan Poses can be found here: https://www.youtube.com/watch?v=XWGh7iv9O6Q
 
