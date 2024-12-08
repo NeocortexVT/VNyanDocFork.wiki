@@ -175,6 +175,7 @@ For a custom headpat effect, you could use the [[Props|Features#props]] system i
 ## Play Music
 <details>
 <summary>Plays an audio file when triggered. Only one audio file can play at a time.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -191,6 +192,7 @@ Stop the currently playing audio when triggered. This node has no input or outpu
 ## Load Avatar
 <details>
 <summary>Load in an avatar and unload the current one. VSFAvatars can be cached under [[Miscellaneous Settings|Miscellaneous#additional-settings]] to swap between avatars faster, at the cost of memory.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -201,44 +203,63 @@ Stop the currently playing audio when triggered. This node has no input or outpu
 ## Load World
 <details>
 <summary>Load world a new world and unload the current one.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | World File | M/S | String | The path to the world file to load. |
+</details>
 
 # Animations
 ## Set Pose
-Load and set a VNyan Pose on the avatar. VNyan Poses are JSON files that can be created with the [[VNyan SDK|Vnyan-SDK]].
+<details>
+<summary>Load and set a static VNyan Pose on the avatar.</summary>
+<br /><br />
+
+VNyan Poses are JSON files that can be created with the [[VNyan SDK|Vnyan-SDK#vnyan-components]]. A tutorial on how to create VNyan Poses can be found here: https://www.youtube.com/watch?v=XWGh7iv9O6Q
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Pose | M/S | String | The path to the pose JSON file to load. |
+| Blend Values | M | - | A list of floats that describe the degree to which each bone's pose values are applied and override tracking values. These settings can be used to mix a pose with tracking. While there is an input socket for these values, no node exists that outputs this value. |
+| Smooth milliseconds | M/S | Int | The amount of milliseconds over which the transition from tracking to the pose is smoothed. |
+| Leap Motion after motion | M/S | Bool | Toggle whether to apply leap motion tracking after posing if hands are tracked. |
 
 A tutorial for how to create VNyan Poses can be found here: https://www.youtube.com/watch?v=XWGh7iv9O6Q
-
-**Input Values:**
-| Name | Method | Type | Description |
-| --- | --- | --- | --- |
-| Pose | M | - | Pose JSON file.  |
-| Leap Motion after motion | M | - | Toggling this will apply leap motion tracking after position if hands are being tracked |
-| Blend Values | M | - | How much of pose is blended to avatar |
+</details>
 
 ## Clear Pose
-Clears the loaded VNyan Pose
+Clear the loaded VNyan Pose. This node does not have input or output values.
 
 ## Save Pose
-Saves current avatar bone rotations as VNYan Pose that can be loaded later.
-
-## Play Animation
-[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_playanimation.png|alt=PlayAnimationNode]]
-
-Plays VNyan Animation on avatar
+<details>
+<summary>Save the current avatar bone rotations as a VNyan Pose that can be loaded later.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Animation to Play | M | - | Animation file from Items/Animations directory |
+| Pose file | M/S | String | The path where the pose JSON file will be saved to. |
+</details>
+
+## Play Animation
+<details>
+<summary>Play a VNyan Animation on the avatar.</summary>
+<br /><br />
+
+VNyan Animations are vnanim files that can be created with the [[VNyan SDK|Vnyan-SDK#vnyan-components]]. These files must be placed in the `Items/Animations` directory and a restart of VNyan.
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Animation to Play | M/S | String | The name of the animation to play. |
 | Leap Motion after motion | M | - | Toggling this will apply leapmotion tracking after animation playback if hands are being tracked |
 | Animate Eye Bones | M | - | Whether animation should override eye bone rotations. |
 | Blend Values | M | - | How much of the animation is blended to each bone of the avatar |
 | Smooth milliseconds | M | Int | Number or *[parameter]* |
+</details>
 
 ## Set Animation Speed
 [[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_animationspeed.png|alt=AnimationSpeedNode]]
