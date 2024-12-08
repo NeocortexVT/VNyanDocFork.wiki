@@ -103,7 +103,7 @@ You can adjust the placement of the food item on the right or left hand of your 
 </details>
 
 ## Confetti
-Blasts a confetti effect at your avatar. 
+Blasts a 3D onfetti effect at your avatar and plays a party popper sound effect. 
 
 For custom confetti, it's recommended to use custom Throwable Items instead.
 
