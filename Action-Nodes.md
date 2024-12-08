@@ -103,14 +103,14 @@ You can adjust the placement of the food item on the right or left hand of your 
 </details>
 
 ## Confetti
-Blasts a 3D onfetti effect at your avatar and plays a party popper sound effect. 
+Blasts a 3D onfetti effect at your avatar and plays a party popper sound effect. This node has no input or output values.
 
 For custom confetti, it's recommended to use custom Throwable Items instead.
 
 ## Bonk
-Bonks avatar with baseball bat.
+Bonks the avatar four times with a baseball bat, and plays a hitting sound effect on each hit. This node has no input or output values.
 
-For a custom bonk effect, you could use the [[Props|Expressions-Colliders-Pendulums-Props#props]] system instead.
+For a custom bonk effect, you could use the [[Props|Features#props]] system instead.
 
 ## Headpat
 Does a simple headpat animation
