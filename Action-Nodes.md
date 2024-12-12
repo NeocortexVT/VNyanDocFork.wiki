@@ -408,72 +408,94 @@ Stop the currently playing MMD motion. This node has no input or output values.
 
 # Custom Objects
 ## Spawn CObject
-Spawns Custom Object to specific coordinates
+<details>
+<summary>Spawn a copy of a Custom Object with specified properties.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Item | M | - | List of items that can spawn. Item will be picked randomly from the selected in the list. |
-| Destroy after seconds | M | Int | Amount of seconds until object despawns. Can be value or *[parameter]*. -1=object is not destroyed automatically. |
-| Position | M | Int | Position value or *[parameter]* along specific axis |
-| Rotation | M | Int | Rotation value or *[parameter]* along specific axis |
-| Scale | M | Int | Scale multiplier to make objects bigger/smaller |
-| Unique ID | M | Int | Value that can be used to identify this instance of the Custom Object. |
+| Item | M | - | Which Custom Object item to spawn. When multiple items are selected, the node will randomly select one of the toggled items each time an item is spawned. The list only contains custom objects loaded into VNyan, loaded from `items\Objects` when starting VNyan. |
+| Position X/Y/Z | M/S | Float | The position value along a given axis. |
+| Rotation X/Y/Z | M/S | Float | The rotation value along a given axis. |
+| Unique ID | M/S | String | A string given to the specific instance of the Custom Object. This can be used to identify the specific instance of the Custom Object during interactions. Giving multiple instances the same ID will have all instances respond identically to nodes that call for the ID. If no Object ID is set and despawn time is set to -1, the custom object is only removed upon restarting VNyan. |
+| Destroy after seconds | M/S | Int | The amount of seconds until the object automatically despawns. Default = 30 seconds; -1/ = object is not destroyed automatically. |
+| Scale | M/S | Float | A scale multiplier to spawn the custom object in bigger/smaller. |
+</details>
 
 ## CObject Transform
-Moves a custom object to specific position, rotation and scale. You can specify the object using its Object ID set when spawned.
+<details>
+<summary>Move a custom object to a specific position, rotation and scale. Specific instances of objects can be selected by their Object ID that was set when spawned.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Object ID | M | Int | Value used to identify the instance of the Custom Object. |
-| Position XYZ | M | Int |  |
-| Rotation XYZ | M | Int |  |
-| Scale XYZ | M | Int |  |
+| Object ID | M/S | String | Value used to identify the instance(s) of the Custom Object. |
+| Position X/Y/Z | M/S | Float | The target position value along a given axis. |
+| Rotation X/Y/Z | M/S | Float | The target rotation value along a given axis. |
+| Scale X/Y/Z | M/S | Float | The target scale value along a given axis. |
+</details>
 
 ## CObject Force
-Applies force and torque to Custom Objects. Applied force can be either relative or in world space. You can specify the object using its Object ID set when spawned.
+<details>
+<summary>Apply force and torque to a Custom Object, causing it to move. Applied force can be either relative or in world space. Specific instances of objects can be selected by their Object ID that was set when spawned.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Object ID | M | Int | Value used to identify the instance of the Custom Object. |
-| Force XYZ | M | Int |  |
-| Torque XYZ | M | Int |  |
+| Object ID | M/S | String | Value used to identify the instance(s) of the Custom Object. |
+| Force X/Y/Z | M/S | Float | The amount of force applied along a given axis. |
+| Torque X/Y/Z | M/S | Float | The amount of torque applied along a given axis. |
+| Relative | M/S | Bool | Toggle whether applied force should be relative to the object (i.e. additive; on) or to world space (i.e. overwrite current force; off). |
+</details>
 
 ## Destroy CObject
-Destroys Custom Object by ID. You can specify the object using its Object ID set when spawned.
+<details>
+<summary>Destroys Custom Object by ID. Specific instances of objects can be selected by their Object ID that was set when spawned.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| ID to destroy | M | Int | Value used to identify the instance of the Custom Object. |
+| Object ID | M/S | String | Value used to identify the instance(s) of the Custom Object. |
 
 # Trigger Nodes
 
 ## Start Timer
-Starts a timer with the given name for specified duration of time. Once the timer ends  it'll trigger a [[Timer|Callback-Nodes#Timer]] callback node.
+<details>
+<summary>Start a timer with the given name for specified duration of time. Once the timer ends it sends a trigger signal to all [[Timer|Callback-Nodes#Timer]] callback nodes listening for the specified name. Timers are shared between all graphs</summary>
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Timer Name | M/S | String | Name of the timer to set. |
+| Milliseconds to Trigger | M/S | Int | The number of milliseconds before [timer nodes](./Callback-Nodes#Timer) of the same name are activated. |
 
 **Notes**
 
-Generally works by checking every frame if **Milliseconds to Trigger** has elapsed. This means that there is a lower limit for how short you can make timers based on framerate. For example, 60fps means that each frame runs every 16.667ms, making this the fastest the timer can run. However, setting the timer to be smaller than this limit reduced variance.
+The node generally works by checking every frame if **Milliseconds to Trigger** has elapsed. This means that there is a lower limit for how short you can make timers based on framerate. For example, 60fps means that each frame runs every 16.667ms, making this the fastest the timer can run. However, setting the timer to be smaller than this will reduce any error in the timing.
 
-Setting the timer to 0ms will ensure that the timer will trigger every frame. For graphs that you want to have running constantly and don't want skipping to occur, for instance if you are animating bone rotations on your avatar, best practice is to set the timer for 0ms.
-
-**Input Values:**
-| Name | Method | Type | Description |
-| --- | --- | --- | --- |
-| Timer Name | M | - | Timer to set. |
-| Milliseconds to Trigger | M | Int | Milliseconds to wait to trigger named timer nodes. Can also take *[parameters]*. |
+Setting the timer to 0ms will ensure that the timer will trigger every frame. For graphs that need to be running constantly and shouldn't have any skipping to occur, for instance if you are animating bone rotations on your avatar, best practice is to set the timer for 0ms.
+</details>
 
 ## Call Trigger
-Signals the Trigger callback node with specific name either instantly, or on the next frame. This allows the creation of 'functions'. Triggers are shared between all graphs.
+<details>
+<summary>Signals all [[Trigger callback|Callback-Nodes#trigger]] nodes with the specified name either instantly, or on the next frame. This allows the creation of 'functions'. Triggers are shared between all graphs.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Trigger Name | M | String | Name of the trigger to call |
-| When to trigger | M | - | Should the trigger be called now/in place, or next frame. When multiple Call Trigger nodes are set to execute now, the triggers are called synchronously according to the order of execution. |
+| Trigger Name | M/S | String | Name of the trigger to call. |
+| When to trigger | M | - | Whether the trigger should be called immediately, or on the next frame. When multiple Call Trigger nodes are set to execute now, the triggers are called synchronously according to the order of execution. |
+| Value 1/2/3 | S | Int | An integer value that is forwarded to the listening trigger nodes. |
+| Text 1/2/3 | S | String | A teext value that is forwarded to the listening trigger nodes. |
+
+**Notes**
+
+VNyan's API can be used to listen to Call Trigger nodes, allowing plugins to interact with node graphs. The name, and integer and text value inputs of the Call Trigger node are also forwarded to Trigger Listeners in the API. See [VNyan Interface](./VNyan-Interface) for more details.
+</details>
 
 ## Websocket Message
 
