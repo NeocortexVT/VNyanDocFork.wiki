@@ -372,7 +372,7 @@ Stop the currently playing MMD motion. This node has no input or output values.
 </details>
 
 ## Camera Orbit
-<detail>
+<details>
 <summary>Rotate the camera around the avatar, with offset.</summary>
 <br /><br />
 
