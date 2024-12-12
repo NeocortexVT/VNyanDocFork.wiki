@@ -272,6 +272,7 @@ Known issues:
 ## Set Animation Speed
 <details>
 <summary>Set the animation injector playback speed.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -299,6 +300,7 @@ Stop the currently playing VNyan animations. This node does not have input or ou
 <summary>Play a VMD motion on the avatar and camera. Note that not all motions play well on Unity humanoid rigs without more precise retargeting. If your motion does not work as intended, then we recommend using tools like MMD4Mecanim and adding the motion to the vsfavatar file???.<br /><br />
 
 This node can also add Camera VMD motion. However, Camera motion will not work without a VMD motion.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -321,64 +323,91 @@ Stop the currently playing MMD motion. This node has no input or output values.
 
 # Camera Nodes
 ## Camera
-[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_camera.png|alt=CameraNode]]
-
-Swaps camera to saved camera position. Camera positons can be set in Settings.
+<details>
+<summary>Move the camera to a saved camera position. Camera positions can be created in [[Miscellaneous Settings|Miscellaneous#camera-settings]].</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Camera | M | Int | Camera to activate. Number or *[parameter]* |
-| Transition milliseconds | M | Int | Milliseconds it takes to move to the camera position. Number or *[parameter]* |
+| Camera | M/S | Int | Slot number of the saved camera position that needs to be activated, as listed in the camera settings. |
+| Transition milliseconds | M/S | Int | The number of milliseconds over which to move from the current camera position to the target camera position. |
+</details>
 
 ## Camera Look At
-Sets Camera to look at Avatar with specific smoothing
+<details>
+<summary>Set the camera to follow the active Avatar with specified behavior.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Smoothing | M | Int | How quickly the camera smooths to target. 0=instant, 1=max smoothing. Number or *[parameter]* |
-| Distance | M | Int | Camera's distance/zoom. Takes in value between 0.2 and 15. -1=not in use. Number or *[parameter]* |
+| Active | M/S | Bool | Activate or deactivate camera following when the node is triggered. |
+| Smoothing | M/S | Float | How much the camera lags behind avatar movement, creating smoother camera movement. 0 = camera is perfectly follows the avatar, 1 = camera movement is maximally smoothed. |
+| Distance | M/S | Float | The distance/zoom of the camera. Valid input values range between 0.2 and 15. -1 = not in use. |
+</details>
 
 ## Camera Smooth
-Sets camera's smoothing
+<details>
+<summary>Set smoothness of camera movements.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Smoothing | M | Int | How quickly the camera reacts to movement. 0=instant, 1=max smoothing. Number or *[parameter]* |
+| Smoothing | M/S | Float | How quickly camera movements are completed. 0=instant, 1=max smoothing. |
+</details>
 
 ## Camera Tilt
-Sideways tilt motion for camera
+<details>
+<summary>Oscillates camera tilt around a specified angle from the original position, with a specified repetition time. Deactivating restores the camera tilt to the original position.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Active | M | - | Whether to start or stop the effect when triggered |
-| Duration | M | Int | Milliseconds it takes to tilt the camera. Number or *[parameter]* |
-| Tilt Angle | M | Int | Amount to tilt the camera. Number or *[parameter]* |
+| Active | M/S | Bool | Activate or deactivate oscillating camera tilt when the node is triggered. |
+| Duration | M/S | Int | The number of milliseconds between the far points of the oscillation (i.e. a full loop takes two times the specified amount of time). |
+| Tilt Angle | M/S | Float | The maximum angle that the camera should tilt away from the original angle. |
+</details>
 
 ## Camera Orbit
-Camera motion to rotate camera around avatar
+<detail>
+<summary>Rotate the camera around the avatar, with offset.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Active | M | - | Whether to start or stop the effect when triggered |
-| Speed Multiplier | M | - | Speed of the camera rotation around avatar |
+| Active | M/S | Bool | Activate or deactivate camera orbit when the node is triggered. |
+| Orbit Milliseconds | M/S | Int | The amount of milliseconds to make a full rotation. |
+| Mirror Direction | M/S | Bool | Toggle whether the camera should move clockwise (on) or anti-clockwise (off). |
+</details>
+
+## Save Camera
+<details>
+<summary>Save the current camera configuration to a preset slot.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Camera | M/S | Int | The preset slot to which to save the current camera configuration. |
+</details>
 
 ## Set Focal Length
-Sets camera's focal length to given value
+<details>
+<summary>Set the camera's focal length to a given value.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Focal Length | M | Int | Value to set as the new focal length. -1=set the camera to the default value. Number or *[parameter]* |
+| Focal Length | M/S | Int | The value to set as the new focal length. -1=set the focal length to the default value. |
+</details>
 
 # Custom Objects
 ## Spawn CObject
-[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_spawncustomobject.node.png|alt=SpawnCObjectNode]]
-
 Spawns Custom Object to specific coordinates
 
 **Input Values:**
