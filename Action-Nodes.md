@@ -460,6 +460,7 @@ Stop the currently playing MMD motion. This node has no input or output values.
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Object ID | M/S | String | Value used to identify the instance(s) of the Custom Object. |
+</deatils>
 
 # Trigger Nodes
 
@@ -494,7 +495,7 @@ Setting the timer to 0ms will ensure that the timer will trigger every frame. Fo
 
 **Notes**
 
-VNyan's API can be used to listen to Call Trigger nodes, allowing plugins to interact with node graphs. The name, and integer and text value inputs of the Call Trigger node are also forwarded to Trigger Listeners in the API. See [VNyan Interface](./VNyan-Interface) for more details.
+VNyan's API can be used to listen to Call Trigger nodes, allowing plugins to interact with node graphs. The name, and integer and text value inputs of the Call Trigger node are also forwarded to Trigger Listeners in the API. See [VNyan Plugin Interface](./VNyan-Plugin-Interface) for more details.
 </details>
 
 ## Websocket Message
