@@ -460,7 +460,7 @@ Stop the currently playing MMD motion. This node has no input or output values.
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Object ID | M/S | String | Value used to identify the instance(s) of the Custom Object. |
-</deatils>
+</details>
 
 # Trigger Nodes
 
