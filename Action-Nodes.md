@@ -20,6 +20,8 @@ Types of Action Nodes:
 - [[Text Arrays|Action-Nodes#text-arrays]]
 - [[Dictionaries|Action-Nodes#dictionaries]]
 
+***
+
 # Action Triggers
 Action Trigger Nodes are nodes that will perform a specific action when they are triggered.
 
@@ -157,6 +159,8 @@ For a custom headpat effect, you could use the [[Props|Features#props]] system i
 | Seconds to respawn | M/S | Int | The number of seconds to wait until the model respawns back in the tracking position. |
 </details>
 
+***
+
 # File Loading
 ## Play Sound
 <details>
@@ -210,6 +214,8 @@ Stop the currently playing audio when triggered. This node has no input or outpu
 | --- | --- | --- | --- |
 | World File | M/S | String | The path to the world file to load. |
 </details>
+
+***
 
 # Animations
 ## Set Pose
@@ -321,6 +327,8 @@ Known Issues:
 ## Stop MMD motion
 Stop the currently playing MMD motion. This node has no input or output values.
 
+***
+
 # Camera Nodes
 ## Camera
 <details>
@@ -406,6 +414,8 @@ Stop the currently playing MMD motion. This node has no input or output values.
 | Focal Length | M/S | Int | The value to set as the new focal length. -1=set the focal length to the default value. |
 </details>
 
+***
+
 # Custom Objects
 ## Spawn CObject
 <details>
@@ -462,8 +472,9 @@ Stop the currently playing MMD motion. This node has no input or output values.
 | Object ID | M/S | String | Value used to identify the instance(s) of the Custom Object. |
 </details>
 
-# Trigger Nodes
+***
 
+# Trigger Nodes
 ## Start Timer
 <details>
 <summary>Start a timer with the given name for specified duration of time. Once the timer ends it sends a trigger signal to all [[Timer|Callback-Nodes#Timer]] callback nodes listening for the specified name. Timers are shared between all graphs</summary>
@@ -510,17 +521,21 @@ VNyan's API can be used to listen to Call Trigger nodes, allowing plugins to int
 | Message | M/S | String | The message to send. |
 </details>
 
+***
+
 # Toggles
 Effects that can be turned on/off by triggering the same node multiple times.
 
 ## Toggle Prop
-Sets or toggles the visibility of a prop
+<details>
+<summary>Set or toggle the visibility of a prop.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Prop | M | - | Prop to adjust, loaded from the Props menu |
+| Prop | M | - | Which prop to adjust the visibility of. Props must be set up through the [Props menu](./) before they can be selected in the Toggle Prop. |
 | Status | M | - | Behaviour of node to toggle, or set visibility on or off. |
+</details>
 
 ## Spinner
 Toggles avatar spinning on or off.
