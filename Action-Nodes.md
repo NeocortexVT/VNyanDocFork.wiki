@@ -529,67 +529,89 @@ Effects that can be turned on/off by triggering the same node multiple times.
 ## Toggle Prop
 <details>
 <summary>Set or toggle the visibility of a prop.</summary>
+<br / ><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Prop | M | - | Which prop to adjust the visibility of. Props must be set up through the [Props menu](./) before they can be selected in the Toggle Prop. |
-| Status | M | - | Behaviour of node to toggle, or set visibility on or off. |
+| Prop | M | - | Which prop to adjust the visibility of. Props must be set up through the [Props menu](./Features#props) before they can be selected in the Toggle Prop. |
+| Status | M | - | Select whether the visibility of the selected prop is toggled, set on, or set off when the node is activated. |
 </details>
 
 ## Spinner
-Toggles avatar spinning on or off.
+<details>
+<summary>This node toggles the avatar spinning in place. Activating the node a second time will turn off the effect.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Spin Speed | M | Int | Speed of the spin. Number or *[parameter]*. This value can also be negative to spin the opposite way. |
+| Spin Speed | M/S | Float | The speed of the spin. Setting a negative value will spin the avatar opposite way. |
+</details>
 
 ## Water
-Toggles the water effect on or off.
+<details>
+<summary>Toggle a water effect.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Direction | M | - | Direction of water to toggle (front, top, left, or right) |
-| Water color | M | - | Color of the water |
-| Opacity | M | - | Transparency of the water |
+| Active | M/S | Bool | If *Is Toggle* is off, set whether activating the node will turn the water effect on or off. |
+| Direction | M | - | The direction from which the water effect is launched (front, top, left, or right). |
+| Water color | M/S | Color | The color of the water. |
+| Opacity | M/S | Float | Adjust the transparency of the water. |
+| Is Toggle | M/S | Bool | Indicate whether activating the node multiple times will deactivate and reactivate the water effect. |
+</details>
 
 ## Slime
-Toggles the slime liquid effect on or off.
+<details>
+<summary>Toggle a liquid slime effect. Collides with the torso collider.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Slime color | M | - | Color of the slime |
-| Absorption | M | Int | The amount of light absorbed in the liquid volume. Visually darkens all colors except tho the selected liquid color |
-| Scattering | M | Int | The amount of light being scattered byt the liquid volume. Visually adds a fog to the fluid volume. Max value makes the liquid opaque. |
+| Active | M/S | Bool | If *Is Toggle* is off, set whether activating the node will turn the slime effect on or off. |
+| Slime color | M/S | Color | The color of the slime. |
+| Absorption | M/S | Float | The amount of light absorbed by the slime. This value filters all colors except the selected Slime Color. A lower value makes the slime more transparent. |
+| Scattering | M/S | Float | The amount of light being scattered by the slime. Visually makes the slime cloudier. Max value makes the liquid opaque. |
+| Is Toggle | M/S | Bool | Indicate whether activating the node multiple times will deactivate and reactivate the slime effect. |
+</details>
 
 ## Wind
-Turn on VRM springbone wind
+<details>
+<summary>Toggle a wind effect on VRM springbones.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Wind Direction | M | - | Left, right, front, back, or up |
-| Wind Power | M | - | Power of wind effect |
+| Wind Direction | M/S | Vector3 | Select whether the wind comes from the left, right, front, back, or top(up). More detailed wind directions can be specified using the [Decimal to Vector3](./Value-nodes#decimal-to-vector3) node. |
+| Wind Power | M/S | Float | The power of the wind in the effect. |
+| Is Toggle | M/S | Bool | Indicate whether activating the node multiple times will deactivate and reactivate the wind effect, or adjust an on-going wind effect. |
+</details>
 
 ## Rain
-Toggles 2D rain effect on or off. Supports 5 concurrent rain effects active at once. Toggling rain off will stop the emitter, but will not clear the already created particles
+<details>
+<summary>Toggle 2D rain effects on or off. Up to five concurrent rain effects are supported. Toggling rain off will stop the emitter, but will not clear the already created particles.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Rain Slot | M | - | Rain slot to toggle |
-| Rain Type | M | - | Whether emitter behaviour should like rain, snow, or leaves falling |
-| Rain Texture | M | - | PNG file to use as particle graphic |
-| Density | M | - | Density of rain particles |
-| Speed | M | - | Simulation speed |
-| Size | M | - | Size of the particles |
+| Rain Slot | M | - | Which rain slot is toggled by the node. |
+| Rain Type | M | - | Select whether the toggled emitter behaves like rain, snow, or falling leaves. |
+| Rain Texture | M/S | String | Path to a PNG file to use as particle graphic. |
+| Density | M/S | Float | The density of rain particles. |
+| Speed | M/S | Float | A speed multiplier for the simulation behavior. |
+| Size | M/S | Float | A size multiplier for the particles. |
+</details>
+
+***
 
 # Integrations
-
-## VTSPot TTS
+## VTSPog TTS
 Sends a messatge to the VTSPog application. The application needs to be running and correctly configured.
 
 **Input Values:**
