@@ -499,10 +499,10 @@ VNyan's API can be used to listen to Call Trigger nodes, allowing plugins to int
 </details>
 
 ## Websocket Message
+<details>
+<summary>Send websocket-message to a specified server. To use this node, you will need to activate the WebSockets Receiver under [[Miscellaneous Settings|Miscellaneous]].</summary>
 
-[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_websocketmessage.png|alt=WebsocketMessageNode]]
-
-Send websocket-message to specified server. To use this node, you will need to activate the WebSockets Receiver under `Settings > Misc > WebSockets`. 
+</details>
 
 # Toggles
 Effects that can be turned on/off by triggering the same node multiple times
