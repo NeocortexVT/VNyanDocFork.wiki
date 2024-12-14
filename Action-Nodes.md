@@ -10,7 +10,7 @@ Types of Action Nodes:
 - [[Custom Objects|Action-Nodes#custom-objects]]
 - [[Trigger Nodes|Action-Nodes#trigger-nodes]]
 - [[Toggles|Action-Nodes#toggles]]
-- [[Lovense Integration|Action-Nodes#lovense-integration]]
+- [[Integrations|Action-Nodes#integrations]]
 - [[Avatar Settings|Action-Nodes#avatar-settings]]
 - [[Various|Action-Nodes#various]]
 - [[Post-Processing Effects|Action-Nodes#effects]]
@@ -623,114 +623,156 @@ Effects that can be turned on/off by triggering the same node multiple times.
 
 # Integrations
 ## VTSPog TTS
-Sends a messatge to the VTSPog application. The application needs to be running and correctly configured.
+<details>
+<summary>Send a message to the VTSPog application. VTSPog needs to be running and correctly configured for this node to work.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Target | M | - | Whether to use TTS or AI voice |
-| Message | M | String | Message to send. Text or *\<parameter\>* |
-| User's name | M | String | Username for VTSPog to use (only applies to AI). Text or *\<parameter\>* |
+| Target | M | - | Specify whether to use TTS or AI voice. |
+| Message | M/S | String | The message to send to VTSPog. |
+| User's name for AI | M/S | String | What username VTSPog should use (only applies to AI). |
 
 ## Lovense Action
-[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_lovenseaction.png|alt=LovenseActionNode]]
-
-Sends an action to Lovense toy
-
-**Note**
-Although **Seconds** doesn't support millisecond input, you can trigger the node at intervals smaller than a second.
+<details>
+<summary>Send an action to a connected Lovense toy.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Action | M | - | Action to send |
-| Strength | M | Int | Integer value for strength of action. For most actions this is between 0-20. For pump and depth, this is between 0-3. Does not take decimal values and will round down (for example, 2.4 will become 2.) |
-| Seconds | M | Int | Seconds to perform action. Does not support milliseconds. 0 = indefinite |
-| Stop Previous | M | - | Stops currently running actions |
+| Action | M | - | Which action the toy should perform. |
+| Strength | M/S | Int | The strength at which the action will be performed. Most values accept values between 0 and 20. `Pump` and `depth` actions accept values between 0 and 3. Decimal values are rounded down by default (for example, 2.4 will become 2). |
+| Seconds | M/S | Int | The duration of the action, in seconds. Does not support milliseconds. 0 = active until disabled. |
+| Stop Previous | M/S | Bool | Indicate whether to stop any already active actions when the node is activated. |
+
+**Note**
+Although *Seconds* does not support millisecond input, the node can be activated at intervals smaller than a second.
+</details>
 
 ## Lovense Preset
-[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_lovensepreset.png|alt=LovensePresetNode]]
+<details>
+<summary>Start a preset on Lovense toy. The presets must be defined in Lovense Remote-app.</summary>
+<br /><br />
 
-Starts a preset on Lovense toy. The presets must be defined in Lovense Remote-app.
-
-**Note**
-Although **Seconds** doesn't support millisecond input, you can trigger the node at intervals smaller than a second.
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Preset name | M | String | Name of the preset. Currently only the 4 builtin presets (pulse, wave, firewoorks, earthquake) are supported by Lovense Remote |
-| Seconds | M | Int | Seconds to perform action. Does not support milliseconds. 0 = indefinite |
+| Preset name | M/S | String | The name of the preset to start. Currently only the 4 builtin presets (pulse, wave, fireworks, earthquake) are supported by Lovense Remote.??? Still true??? |
+| Seconds | M/S | Int | The duration of the action, in seconds. Does not support milliseconds. 0 = active until disabled. |
+
+**Note**
+Although *Seconds* does not support millisecond input, the node can be activated at intervals smaller than a second.
+</details>
+
+***
 
 # Avatar Settings
 
 ## Blendshape Tracking
-Enables or disables VMC, ARKit, and lipsync-based blendshape tracking.
+<details>
+<summary>Enable or disable VMC, ARKit, and lipsync-based blendshape tracking.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Disable Tracking | M/S | Bool | Specify whether activating this node will disable or enable blendshape tracking. |
+</details>
 
 ## Blendshape
-Sets existing or non-existing Blendshape Clip value. This will override blendshape tracking.
+<details>
+<summary>Set an existing or create a non-existing Blendshape Clip value. This will override blendshape tracking.
 
-Only works with Blendshape Clipsâ€”Mesh blendshapes are not supported by this node.
+This node only works with VRM Blendshape Clips; Mesh blendshapes are not supported by this node.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Blendshape name | M | String | Name of the blendshape to set. Can take a *<parameter>*. |
-| Blendshape value | M | Int | Value for the blendshape between 0 and 100. 0 will remove the Blendshape-override (you should use the Expression Mapper if you need to set blendshapes to 0). Number or *[parameter]* |
-| Smooth Multiplier | M | - | How smoothly will the blendshape turn on. 0 is instant, while 1 will be very smooth |
-| Use as toggle | M | - | Tuggles turn themselves off when triggered a second time |
+| Blendshape name | M/S | String | The name of the blendshape to set. |
+| Blendshape value | M/S | Int | The target value for the blendshape between 0 and 100. Setting the blendshape to 0 through the Blendshape node will remove the Blendshape-override. If the blendshape needs to be set to 0, the [Expression Mapper](./asc) should be used. |
+| Constrained blendshapes | M/S | String | A semi-colon delimited list of constrained blendshapes. The *Blendshape value* set in this node will be subtracted from any active blendshapes in the list each time this node is triggered. Will not reduce constrained blendshapes' values below 0. |
+| Smooth Multiplier | M/S | Float | A value to indicate how smoothly the blendshape turns on. 0 = instant, 1 = very smooth. |
+| Use as toggle | M/S | Bool | Specify whether the node is treated as a toggle. Toggles turn themselves off when triggered a second time with the same *Blendshape value*. Otherwise triggering the node multiple times with the same values will not do anything. |
+</details>
 
 ## Reset ARKit
-Resets ARKit tracking
+Reset all ARKit tracking blendshapes that were overwritten with the [[Blendshape node|Action-Nodes#Blendshape]]. This node does not have any input or output values.
 
 ## Reset All Blendshapes
-Resets all blendshapes that have been set with the Blendshape node.
+Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes#Blendshape]]. This node does not have any input or output values.
 
 ## Bone Reset
-Reset a specified humanoid bone
+<details>
+<summary>Reset values set by Bone transformation nodes of a specified avatar bone.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Bone to Reset | M | - | Avatar bone to reset |
-| Reset Position | M | - | Resets bone's rotation |
-| Reset Scale | M | - | Resets the scale of the bone |
+| Bone to Reset | M | - | The avatar bone to reset. |
+| Reset Rotation | M | Bool | Whether the node resets the target bone's rotation. |
+| Reset Scale | M | Bool | Whether the node resets the target bone's scale. |
+</details>
 
 ## Object Reset
-Reset avatar's child object by name
+<details>
+<summary>Reset values set by Object transformation nodes of a specified avatar child object.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| GameObject Name | M/S | String | The name of the GameObject to reset. |
+| Reset Position | M/S | Bool | Whether the node resets the target object's position. |
+| Reset Rotaion | M/S | Bool | Whether the node resets the target object's rotation. |
+| Reset Scale | M/S | Bool | Whether the node resets the target object's scale. |
+</details>
 
 ## Bone Rotation
-[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_bonerotation.png||alt=BoneRotationNode]]
-
-Set bone's rotation, overriding tracking and animations.
+<details>
+<summary>Set the rotation, overriding tracking and animations.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Bone to Rotate | M | - | Avatar bone to rotate |
-| Space | M | - | Space in which bone should be rotated (World or Local) |
-| Rotation X/Y/Z | M | - | Rotation's X/Y/Z-component in Euler-angles |
-| Smooth Time | M | Int | Time to smooth the rotation in milliseconds. Can also take a *[parameter]* |
-| Is Toggle | M | - | Should this node be treated as a toggle? |
+| Bone to Rotate | M | - | The avatar bone to rotate. |
+| Rotation X/Y/Z | M/S | Float | The target rotation for the bone along the specific axis, in Euler-angles, ???in local space???. |
+| Smooth Time | M/S | Int | The amount of time to move from the current rotation to the target rotation, in milliseconds. |
+| Is Toggle | M/S | Bool | Specify whether the node is treated as a toggle. Toggles turn themselves off when triggered a second time with the same *Rotation X/Y/Z*. Otherwise triggering the node multiple times with the same values will not do anything. |
+</details>
 
 ## Additive Bone Rotation
-[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_addbonerotation.png|alt=AdditiveBoneRotationNode]]
-
-Adds rotation to bone after tracking and animations.
-
-**Note**
-These nodes do not stack or add with each other. If you have multiple Additive Bone Rotation nodes targeting the same bone, only one will apply for the final result, overwriting the others.
+<details>
+<summary>Add a specified rotation to the tracking of an avatar bone. These values do not stack, and triggering multiple Additive Bone Rotation nodes will override each other. This value is also applied to animations.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Bone to Rotate | M | - | Avatar bone to rotate |
-| Space | M | - | Space in which bone should be rotated (World or Local) |
-| Rotation X/Y/Z | M | - | Rotation's X/Y/Z-component in Euler-angles |
-| Smooth Time | M | Int | Time to smooth the rotation in milliseconds. Can also take a *[parameter]* |
+| Bone to Rotate | M | - | The avatar bone to rotate. |
+| Space | M | - | The space in which bone should be rotated (World or Local). |
+| Rotation X/Y/Z | M/S | Float | The target rotation for the bone along the specific axis, in Euler-angles. |
+| Smooth Time | M/S | Int | The amount of time to move from the current rotation to the target rotation, in milliseconds. |
+</details>
 
 ## Bone Scale
-Set humanoid bone scale
+<details>
+<summary>Scale a selected bone by sepcified values along each local axis.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Bone to Scale | M | - | The avatar bone to scale. |
+| Scale X/Y/Z | M/S | Float | The values by which each dimension of the bone will be multiplied. |
+| Smooth Time | M/S | Int | The amount of time to change from the original size to the target size, in milliseconds. |
+| Is Toggle | M/S | Bool | Specify whether the node is treated as a toggle. Toggles turn themselves off when triggered a second time with the same *Scale X/Y/Z*. Otherwise triggering the node multiple times with the same values will not do anything. |
+</details>
 
 ## Object Position
 Set Avatar's child object's position
