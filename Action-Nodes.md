@@ -633,6 +633,7 @@ Effects that can be turned on/off by triggering the same node multiple times.
 | Target | M | - | Specify whether to use TTS or AI voice. |
 | Message | M/S | String | The message to send to VTSPog. |
 | User's name for AI | M/S | String | What username VTSPog should use (only applies to AI). |
+</details>
 
 ## Lovense Action
 <details>
