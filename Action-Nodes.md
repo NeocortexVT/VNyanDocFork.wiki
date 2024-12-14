@@ -332,7 +332,7 @@ Stop the currently playing MMD motion. This node has no input or output values.
 # Camera Nodes
 ## Camera
 <details>
-<summary>Move the camera to a saved camera position. Camera positions can be created in [[Miscellaneous Settings|Miscellaneous#camera-settings]].</summary>
+<summary>Move the camera to a saved camera position. Camera position presets can be created in [[Miscellaneous Settings|Miscellaneous#camera-settings]].</summary>
 <br /><br />
 
 **Input Values:**
@@ -735,7 +735,7 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 
 ## Bone Rotation
 <details>
-<summary>Set the rotation, overriding tracking and animations.</summary>
+<summary>Set the rotation of an avatar bone, overriding tracking and animations.</summary>
 <br /><br />
 
 **Input Values:**
@@ -743,7 +743,7 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 | --- | --- | --- | --- |
 | Bone to Rotate | M | - | The avatar bone to rotate. |
 | Rotation X/Y/Z | M/S | Float | The target rotation for the bone along the specific axis, in Euler-angles, ???in local space???. |
-| Smooth Time | M/S | Int | The amount of time to move from the current rotation to the target rotation, in milliseconds. |
+| Smooth Time | M/S | Int | The amount of time to move from the initial rotation to the target rotation, in milliseconds. |
 | Is Toggle | M/S | Bool | Specify whether the node is treated as a toggle. Toggles turn themselves off when triggered a second time with the same *Rotation X/Y/Z*. Otherwise triggering the node multiple times with the same values will not do anything. |
 </details>
 
@@ -758,12 +758,12 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 | Bone to Rotate | M | - | The avatar bone to rotate. |
 | Space | M | - | The space in which bone should be rotated (World or Local). |
 | Rotation X/Y/Z | M/S | Float | The target rotation for the bone along the specific axis, in Euler-angles. |
-| Smooth Time | M/S | Int | The amount of time to move from the current rotation to the target rotation, in milliseconds. |
+| Smooth Time | M/S | Int | The amount of time to move from the initial rotation to the target rotation, in milliseconds. |
 </details>
 
 ## Bone Scale
 <details>
-<summary>Scale a selected bone by sepcified values along each local axis.</summary>
+<summary>Scale a selected bone by specified values along each local axis.</summary>
 <br /><br />
 
 **Input Values:**
@@ -771,26 +771,95 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 | --- | --- | --- | --- |
 | Bone to Scale | M | - | The avatar bone to scale. |
 | Scale X/Y/Z | M/S | Float | The values by which each dimension of the bone will be multiplied. |
-| Smooth Time | M/S | Int | The amount of time to change from the original size to the target size, in milliseconds. |
+| Smooth Time | M/S | Int | The amount of time to change from the initial size to the target size, in milliseconds. |
 | Is Toggle | M/S | Bool | Specify whether the node is treated as a toggle. Toggles turn themselves off when triggered a second time with the same *Scale X/Y/Z*. Otherwise triggering the node multiple times with the same values will not do anything. |
 </details>
 
 ## Object Position
-Set Avatar's child object's position
+<details>
+<summary>Set the position of a child object of the avatar, overriding tracking and animations.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| GameObject Name | M/S | String | The name of the GameObject to move. |
+| Position X/Y/Z | M/S | Float | The target position for the object along the specific axis. |
+| Smooth Time | M/S | Int | The amount of time to move from the initial position to the target position, in milliseconds. |
+| Is Toggle | M/S | Bool | Specify whether the node is treated as a toggle. Toggles turn themselves off when triggered a second time with the same *Position X/Y/Z*. Otherwise triggering the node multiple times with the same values will not do anything. |
+</details>
 
 ## Object Rotation
-Set Avatar's child object's rotation
+<details>
+<summary>Set the rotation of a child object of the avatar, overriding tracking and animations.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| GameObject Name | M/S | String | The name of the GameObject to rotate. |
+| Rotation X/Y/Z | M/S | Float | The target rotation for the object along the specific axis, in Euler-angles, ???in local space???. |
+| Smooth Time | M/S | Int | The amount of time to move from the initial rotation to the target rotation, in milliseconds. |
+| Is Toggle | M/S | Bool | Specify whether the node is treated as a toggle. Toggles turn themselves off when triggered a second time with the same *Rotation X/Y/Z*. Otherwise triggering the node multiple times with the same values will not do anything. |
+</details>
 
 ## Object Scale
-Set Avatar's child object's scale
+<details>
+<summary>Set the scale of a child object of the avatar.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| GameObject Name | M/S | String | The name of the GameObject to scale. |
+| Rotation X/Y/Z | M/S | Float |  The values by which each dimension of the object will be multiplied. |
+| Smooth Time | M/S | Int | The amount of time to change from the initial size to the target size, in milliseconds. |
+| Is Toggle | M/S | Bool | Specify whether the node is treated as a toggle. Toggles turn themselves off when triggered a second time with the same *Scale X/Y/Z*. Otherwise triggering the node multiple times with the same values will not do anything. |
+</details>
 
 ## Object Visibility
-Set Avatar's child object's visibility
+<details>
+<summary>Set teh visibility of a child object of the avatar. Turning off visibility on an object through this node stops it from being rendered, saving your computer's resources.</summary>
+<br /><br />
+
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| GameObject Name | M/S | String | The name of the GameObject to set the visibility of. |
+| Object Visible | M/S | Bool | Whether triggering this node turns the object's visibility on or off. |
+</details>
 
 ## Avatar Position
+<details>
+<summary>Move the avatar to a preset position. Avatar position presets can be created in [[Miscellaneous Settings|Miscellaneous#Position-settings]].</summary>
+<br /><br />
+
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Position Slot | M/S | Int | Slot number of the saved avatar position that needs to be activated, as listed in the position settings. |
+</details>
 
 ## Tracking Effect Status
-Allows disabling Tracking Effects and turning them back on. Doesn't allow activating Tracking Effects that have been disabled in the Tracking Effect Settings.
+<details>
+<summary>Enable or disable Tracking Effects. Tracking Effects that have been disabled in the [[Tracking Effect Settings|General-Settings#Tracking#effects]] cannot be enabled through this node.</summary>
+
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Expressive Body Tilt | M/S | Bool | Specify whether triggering this node enables or disables Expressive Body Tilt. |
+| Breathing Motion | M/S | Bool | Specify whether triggering this node enables or disables Breathing Motion. |
+| Arm Sway | M/S | Bool | Specify whether triggering this node enables or disables Arm Sway. |
+</details>
+
+## Tracking Layer Status
+<details>
+<summary>Enable or disable Tracking Layers. Tracking Layers that were not activated at application start cannot be enabled through this node.</summary>
+
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| ARKit Tracking | M/S | Bool | Specify whether triggering this node enables or disables ARKit Tracking. |
+| Web Camera Tracking | M/S | Bool | Specify whether triggering this node enables or disables Web Camera Tracking. |
+| LeapMotion | M/S | Bool | Specify whether triggering this node enables or disables LeapMotion tracking. |
+| VMC Layer 1/2/3/4 | M/S | Bool | Specify whether triggering this node enables or disables the specified VMC Tracking Layer. |
+</details>
 
 # Various 
 ## Time Scale
