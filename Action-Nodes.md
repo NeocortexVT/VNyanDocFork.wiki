@@ -377,6 +377,10 @@ Stop the currently playing MMD motion. This node has no input or output values.
 | Active | M/S | Bool | Activate or deactivate oscillating camera tilt when the node is triggered. |
 | Duration | M/S | Int | The number of milliseconds between the far points of the oscillation (i.e. a full loop takes two times the specified amount of time). |
 | Tilt Angle | M/S | Float | The maximum angle that the camera should tilt away from the original angle. |
+
+**Note**
+
+The tilt effect is not automatically disabled upon switching cameras. 
 </details>
 
 ## Camera Orbit
@@ -390,6 +394,13 @@ Stop the currently playing MMD motion. This node has no input or output values.
 | Active | M/S | Bool | Activate or deactivate camera orbit when the node is triggered. |
 | Orbit Milliseconds | M/S | Int | The amount of milliseconds to make a full rotation. |
 | Mirror Direction | M/S | Bool | Toggle whether the camera should move clockwise (on) or anti-clockwise (off). |
+
+**Note**
+
+The orbit effect is not automatically disabled upon switching cameras. 
+
+**Known Issues**:
+- Disabling the orbit effect in the same frame or later as a Camera node is activated will result in the wrong final camera position. This can be avoided by waiting one frame between disabling the camera orbit effect and activating a Camera node.
 </details>
 
 ## Save Camera
