@@ -841,6 +841,7 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 ## Tracking Effect Status
 <details>
 <summary>Enable or disable Tracking Effects. Tracking Effects that have been disabled in the [[Tracking Effect Settings|General-Settings#Tracking#effects]] cannot be enabled through this node.</summary>
+<br /><br />
 
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
@@ -852,6 +853,7 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 ## Tracking Layer Status
 <details>
 <summary>Enable or disable Tracking Layers. Tracking Layers that were not activated at application start cannot be enabled through this node.</summary>
+<br /><br />
 
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
@@ -861,18 +863,69 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 | VMC Layer 1/2/3/4 | M/S | Bool | Specify whether triggering this node enables or disables the specified VMC Tracking Layer. |
 </details>
 
+***
+
 # Various 
 ## Time Scale
-Adjust physics time scale
+<details>
+<summary>Adjust the time scale with which Unity physics are calculated.</summary>
+<br /><br />
+
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Scale | M/S | Float | The time scale with which Unity physics are calculated, ranging from 0 to 1. |
+</details>
 
 ## Emote Dropper
-Adjust Twitch emote dropper settings
+<details>
+<summary>Adjust the Twitch emote dropper settings.</summary>
+<br /><br />
+
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Emotes per emote | M/S | Int | The number of emotes dropped for each emote used in chat. |
+| Spawn Radius | M/S | Float | The radius ???around the avatar??? in which emotes are spawned. |
+| Size Multiplier | M/S | Float | A value with which the size of the emote is multiplied. |
+| Gravity Multiplier | M/S | Float | A value with which the effect of gravity on the dropped emote is multiplied, causing it to fall faster or slower. |
+| Lifetime milliseconds | M/S | Int | The amount of time after spawning the dropped emote before it despawns, in milliseconds. |
+| Emotes Face Camera | M/S | Bool | Specify whether emotes falls across the screen as 2d objects facing the camera, or 3d objects that can turn away from the camera. |
+</details>
 
 ## Edit Twitch Redeem
+<details>
+<summary>Edit the settings of a Twitch Redeem. Twitch integration must be enabled in the VNyan settings.</summary>
+<br /><br />
+
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Redeem to edit | M | - | The redeem whose settings should be modified by the node. |
+| Is Enabled | M/S | Bool | Specify whether to enable or disable the redeem. |
+| Title | M/S | String | Set the name of the redeem. Required. |
+| Channel Points Cost | M/S | Int | What to set the cost of the redeem to. |
+| Require User Input | M/S | Bool | Specify whether the redeem requires user input when redeemed. |
+| Prompt | M/S | String | The prompt asking for user input.??? |
+| Use Global Cooldown | M/S | Bool | Specify whether the cooldown is shared across chat or specific to each user. |
+| Cooldown Seconds | M/S | Int | The length of the redeem cooldown, in seconds. |
+</details>
 
 ## Take Screenshot
+Take a screenshot of VNyan when the node is activated. Ignores UI elements. Screenshots are stored by default in the `Pictures` directory, in a folder called `VNyan`. This node does not have input or output values.
 
 ## Set Resolution
+<details>
+<summary>Adjust the resolution of the VNyan window.</summary>
+<br /><br />
+
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Width | M/S | Int | The number of pixels that resolution of the width of the window is set to. |
+| Height | M/S | Int | The number of pixels that resolution of the height of the window is set to. |
+
+**Known Issues**:
+- VNyan's window size is currently linked to the window resolution. Adjusting the resolution values currently also adjust the window size. This will be fixed in a future update.
+</details>
+
+***
 
 # Effects
 Post-processing etc effects
