@@ -822,6 +822,7 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 <summary>Set teh visibility of a child object of the avatar. Turning off visibility on an object through this node stops it from being rendered, saving your computer's resources.</summary>
 <br /><br />
 
+**Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | GameObject Name | M/S | String | The name of the GameObject to set the visibility of. |
@@ -833,6 +834,7 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 <summary>Move the avatar to a preset position. Avatar position presets can be created in [[Miscellaneous Settings|Miscellaneous#Position-settings]].</summary>
 <br /><br />
 
+**Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Position Slot | M/S | Int | Slot number of the saved avatar position that needs to be activated, as listed in the position settings. |
@@ -843,6 +845,7 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 <summary>Enable or disable Tracking Effects. Tracking Effects that have been disabled in the [[Tracking Effect Settings|General-Settings#Tracking#effects]] cannot be enabled through this node.</summary>
 <br /><br />
 
+**Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Expressive Body Tilt | M/S | Bool | Specify whether triggering this node enables or disables Expressive Body Tilt. |
@@ -855,6 +858,7 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 <summary>Enable or disable Tracking Layers. Tracking Layers that were not activated at application start cannot be enabled through this node.</summary>
 <br /><br />
 
+**Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | ARKit Tracking | M/S | Bool | Specify whether triggering this node enables or disables ARKit Tracking. |
@@ -871,6 +875,7 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 <summary>Adjust the time scale with which Unity physics are calculated.</summary>
 <br /><br />
 
+**Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Scale | M/S | Float | The time scale with which Unity physics are calculated, ranging from 0 to 1. |
@@ -881,6 +886,7 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 <summary>Adjust the Twitch emote dropper settings.</summary>
 <br /><br />
 
+**Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Emotes per emote | M/S | Int | The number of emotes dropped for each emote used in chat. |
@@ -896,6 +902,7 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 <summary>Edit the settings of a Twitch Redeem. Twitch integration must be enabled in the VNyan settings.</summary>
 <br /><br />
 
+**Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Redeem to edit | M | - | The redeem whose settings should be modified by the node. |
@@ -916,6 +923,7 @@ Take a screenshot of VNyan when the node is activated. Ignores UI elements. Scre
 <summary>Adjust the resolution of the VNyan window.</summary>
 <br /><br />
 
+**Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Width | M/S | Int | The number of pixels that resolution of the width of the window is set to. |
@@ -930,32 +938,224 @@ Take a screenshot of VNyan when the node is activated. Ignores UI elements. Scre
 # Effects
 Post-processing etc effects
 ## Digital Glitch
+<details>
+<summary>Add a post processing effect that mimics a digital visual glitch.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
+| Intensity | M/S | Float | Specify the intensity of the effect. |
+| Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+| Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+</details>
 
 ## Ambient Occlusion
+<details>
+<summary>Add an ambient occlusion post processing effect.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
+| Intensity | M/S | Float | Specify the intensity of the effect. |
+| Thickness | M/S | Float | Specify the thickness of the occlusion. |
+| Color | M/S | Color | The color of the ambient occlusion effect. |
+| Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+| Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+</details>
 
 ## Analog Glitch
+<details>
+<summary>Add a post processing effect that mimics an analogue visual glitch.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
+| Scanline Jitter | M/S | Float | Specify how much the image jitters horizontally. |
+| Vertical Jump | M/S | Float | Specify how quickly the image stutters in the vertical direction. |
+| Horizontal Shake | M/S | Float | Specify how much the image shakes horizontally. |
+| Color Drift | M/S | Float | Specify how much the RGB values of the image jitter horizontally. |
+| Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+| Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+</details>
 
 ## Binary
+<details>
+<summary>Overlay a dithered version of the output image.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
+| Dither Type | M | - | Specify over what grid the dithering effect is applied. |
+| Dither Scale | M/S | Int | The value by which the image sampling is scaled. Higher values lead to a courser dithering effect. |
+| Color | M/S | Color | Specify the main color of the dithered image. |
+| Opacity | M/S | Float | The opacity of the dithered imaged overlayed on top of the original. |
+| Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+| Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+</details>
 
 ## Grain
+<details>
+<summary>Add visual noise to the output image.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
+| Colored | M/S | Bool | Specify whether the noise adds color values to the output image. |
+| Intensity | M/S | Float | The saliency of the noise. |
+| Grain Size | M/S | Float | The size of the noise grains. |
+| Luminance | M/S | Float | How close noise values are to the original color values.??? |
+| Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+| Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+</details>
 
 ## Bloom
+<details>
+<summary>Add bloom to the output image.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
+| Intensity | M/S | Bool | The intensity of the bloom effect. |
+| Threshold | M/S | Float | The light intensity required for the bloom effect to be applied. |
+| Diffusion | M/S | Float | How much the bloom effect diffuses from its source. |
+| Color | M/S | Color | The color of the bloom effect. |
+| Color Intensity | M/S | Float | The intensity of the color of the bloom. |
+| Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+| Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+</details>
 
 ## Chromatic Aberration
+<details>
+<summary>Add a chromatic aberration effect to the output image. The effect causes colors towards the edge of the screen to be pulled apart.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
+| Intensity | M/S | Bool | The intensity of the effect. |
+| Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+| Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+</details>
 
 ## Depth of Field
+<details>
+<summary>Add a simulated camera depth of field effect to the output image.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
+| Aperture | M/S | Float | The aperture of the simulated camera. A higher aperture increases the focus depth. |
+| Focal Length | M/S | Float | The focal length of the simulated camera. A larger focal length increases the specificity of the focus. |
+| Focus Bone | M/S | - | The humanoid bone on which the simulated camera is focused on. |
+| Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+| Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+</details>
 
 ## Motion Blur
+<details>
+<summary>Add a motion blur effect to the output image.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
+| Shutter Angle | M/S | Int | ??? |
+| Sample Count | M/S | Int | ??? |
+| Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+| Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+</details>
 
 ## Vignette
+<details>
+<summary>Add a vignette effect to the output image, darkening the edges of the image.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
+| Intensity | M/S | Float | The size of the vignette effect. |
+| Smoothness | M/S | Float | How sharp the edge of the vignette is. |
+| Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+| Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+</details>
 
 ## Rainbow
+<details>
+<summary>Cyclical color grading of the output image, cycling through the colors of the rainbow.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
+| Speed | M/S | Float | The speed at which the effect cycles through colors. |
+| Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+| Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+</details>
 
 ## Pixelation
+<details>
+<summary>Pixelate the output image.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
+| Pixel Density | M/S | Int | The pixel density in the final image. Lower values lead to higher pixelation. |
+| Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+| Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+</details>
 
 ## Lens Dirt
+<details>
+<summary>Add an effect to the output image, simulating dirt on the camera.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
+| Threshold | M/S | Float | The threshold of light required to show the effect. |
+| Saturation | M/S | Float | How much saturation is added to light. |
+| Intensity | M/S | Float | The intensity of the effect. |
+| Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+| Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+</details>
 
 ## Lens Distorion
+<details>
+<summary>Add a lens distortion effect to the output image.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
+| Intensity | M/S | Float | The intensity of the effect. |
+| X/Y Multiplier | M/S | Float | The strength of the distortion along the specific axis. |
+| Center X/Y | M/S | Float | The center of the distortion along a specific axis. |
+| Distortion Scale | M/S | Float | The scale of the distortion. Negative values reverse the distortion effect. |
+| Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+| Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+</details>
 
 ## Color Grading
 
