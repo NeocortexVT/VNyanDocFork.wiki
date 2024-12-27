@@ -1158,16 +1158,98 @@ Post-processing etc effects
 </details>
 
 ## Color Grading
+<details>
+<summary>Add color grading to the output image.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
+| Temperature | M/S | Float | Temperature of the color grading. |
+| Tint | M/S | Float | Tint of the color grading. |
+| Hue | M/S | Float | Shift in hue of the output image. |
+| Saturation | M/S | Float | Saturated of the color graded image. |
+| Brightness | M/S | Float | Brightness of the color graded image. |
+| Contrast | M/S | Float | Contrast of the color graded image. |
+| Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+| Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+</details>
 
 ## Negative Image
+<details>
+<summary>Invert the colors of the output image.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
+| Intensity | M/S | Float | The degree of the color inversion. 0 = no inversion, 1 = perfectly inverted. |
+| Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+| Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+</details>
+
+## Old VHS
+<details>
+<summary>Add a VHS artifact effect to the output image.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
+| Film Grain | M/S | Float |  |
+| Line Noise | M/S | Float |  |
+| Tape Noise | M/S | Float |  |
+| Interlacing | M/S | Float |  |
+| Twitch Horizontal | M/S | Float |  |
+| Twitch Vertical | M/S | Float |  |
+| Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+| Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+</details>
 
 ## Direct Light
-Adjust directional light settings
+<details>
+<summary>Adjust directional light settings.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
+| Intensity | M/S | Float |  |
+| Color | M/S | Color |  |
+| Smooth Milliseconds | M/S | Int |  |
+| Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+</details>
 
 ## Ambient Light
-Adjust ambient light settings
+<details>
+<summary>Adjust ambient light settings.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Intensity | M/S | Float |  |
+| Color | M/S | Color |  |
+| Smooth Milliseconds | M/S | Int |  |
+</details>
 
 ## Skysphere
+<details>
+<summary>Set a skysphere, with depth support. Images must be equirectangular</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Sky Image | M/S | String | ??? |
+| Depth Image | M/S | String | ??? |
+| Depth Multiplier | M/S | Float | ??? |
+| Depth Max Cap | M/S | Float | ??? |
+</details>
 
 # Number Parameters
 Nodes for controlling parameters
