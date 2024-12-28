@@ -5,7 +5,7 @@ Action nodes are nodes that perform a specific action. They characteristically c
 Types of Action Nodes:
 - [[Action Triggers|Action-Nodes#action-triggers]]
 - [[File Loading|Action-Nodes#file-loading]]
-- [[Animations|Action-Nodes#aanimations]]
+- [[Animations|Action-Nodes#animations]]
 - [[Camera Nodes|Action-Nodes#camera-nodes]]
 - [[Custom Objects|Action-Nodes#custom-objects]]
 - [[Trigger Nodes|Action-Nodes#trigger-nodes]]
@@ -1192,19 +1192,19 @@ Post-processing etc effects
 
 ## Old VHS
 <details>
-<summary>Add a VHS artifact effect to the output image.</summary>
+<summary>Add a VHS artifact effect to the output image. As a baseline, the effect deforms the image to mimic a CRT monitor and adds line distortions.</summary>
 <br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
-| Film Grain | M/S | Float |  |
-| Line Noise | M/S | Float |  |
-| Tape Noise | M/S | Float |  |
-| Interlacing | M/S | Float |  |
-| Twitch Horizontal | M/S | Float |  |
-| Twitch Vertical | M/S | Float |  |
+| Film Grain | M/S | Float | The amount of white noise added to the final image. |
+| Line Noise | M/S | Float | The amount of static noisy lines in the output image. |
+| Tape Noise | M/S | Float | The amount of dynamic noisy lines in the output image. |
+| Interlacing | M/S | Float | The strength of interlacing artifacts. Interlaces stationary and non-stationary lines, causing the image to become fuzzy. |
+| Twitch Horizontal | M/S | Float | The strength of horizontal twitch artifacts, which causes random sections of the image to twitch horizontally |
+| Twitch Vertical | M/S | Float | The strength of vertical twitch artifacts, which cause the entire image to randomly shift vertically. |
 | Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
 | Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
 </details>
@@ -1218,10 +1218,13 @@ Post-processing etc effects
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
-| Intensity | M/S | Float |  |
-| Color | M/S | Color |  |
-| Smooth Milliseconds | M/S | Int |  |
+| Intensity | M/S | Float | Intensity of the directional light. |
+| Color | M/S | Color | Color of the directional light. |
+| Smooth Milliseconds | M/S | Int | Transition time between the original and target light settings. |
 | Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
+
+**Note**
+Light sources in loaded worlds may mask the effects of the directional light.
 </details>
 
 ## Ambient Light
@@ -1232,9 +1235,12 @@ Post-processing etc effects
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Intensity | M/S | Float |  |
-| Color | M/S | Color |  |
-| Smooth Milliseconds | M/S | Int |  |
+| Intensity | M/S | Float | Intensity of the ambient light. |
+| Color | M/S | Color | Color of the ambient light. |
+| Smooth Milliseconds | M/S | Int | Transition time between the original and target light settings. |
+
+**Note**
+The Ambient Light node is a toggle, and activating it a second time will disable the effect. Light sources in loaded worlds may mask the effects of the ambient light.
 </details>
 
 ## Skysphere
@@ -1256,69 +1262,208 @@ Post-processing etc effects
 # Number Parameters
 Nodes for controlling parameters
 ## Set Param
-Set parameter value
+<details>
+<summary>Set a parameter value.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Parameter Name | M/S | String | The name of the parameter to be set to the specified value. |
+| Parameter Value | M/S | Float | The value to set the parameter to. |
+
+**Note**
+Specifying a non-existing parameter in the Parameter Name field will generate a new parameter. Otherwise it will overwrite the existing value.
+</details>
 
 ## Param Operation
-Simple parameter math operations
+<details>
+<summary>Perform simple math operations and output the result to a parameter.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Result Parameter | M/S | String | The name of the parameter to write the output to. |
+| Value 1 | M/S | Float | The value to the left of the operation. |
+| Operation | M | - | Which mathematical operation to perform. Offers addition, subtraction, multiplication, division and modulo. |
+| Value 2 | M/S | Float | The value to the right of the operation. |
+
+**Note**
+Division performs float division.
+</details>
 
 ## Param Math
+<details>
+<summary>Perform trigonometric math operations and output the result to a parameter.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Result Parameter | M/S | String | The name of the parameter to write the output to. |
+| Value | M/S | Float | The value in which to perform the operation. |
+| Operation | M | - | Which mathematical operation to perform. Offers sine, cosine and tangent. |
+</details>
 
 ## Volume to Param
-Read volume level to parameter
+<details>
+<summary>Read the microphone volume level at the time of node activation to a parameter.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Audio Input | M | - | The audio device from which the volume level is read. |
+| Frequencies | M | - | The frequency band across which the volume is taken. <ul><li>**All** - Read the volume across the entire frequency spectrum.</li><li>**Low** - Read the volume across the bass frequency specrtum (??? - ??? Hz).</li><li>**Mid** - Read the volume across the middle frequency specrtum (??? - ??? Hz).</li><li>**High** - Read the volume across the treble frequency specrtum (??? - ??? Hz).</li></ul> |
+| Parameter Name | M/S | String | The name of the parameter to write the output to. |
+</details>
 
 ## Blendshape to Param
-Read blendshape value to parameter
+<details>
+<summary>Copy a specified blendshape value to a parameter.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Blendshape Name | M/S | String | The name of the blendshape whose value should be copied. |
+| Parameter Name | M/S | String | The name of the parameter to write the output to. |
+</details>
 
 ## Randomize Param
-Randomize parameter value
+<details>
+<summary>Set the specified parameter to a random integer of a defined range.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Parameter Name | M/S | String | The name of the parameter to write the output to. |
+| Inclusive Min Value | M/S | Int | The lowest possible value the parameter should be randomized to. |
+| Inclusive Max Value | M/S | Int | The highest possible value the parameter should be randomized to. |
+</details>
 
 ## Transform to Param
-Read object's transform to parameters
+<details>
+<summary>Read the transform of a humanoid bone to parameters.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Bone to Read | M | - | The humanoid bone to take the transformation of. |
+| Value to read | M | - | Which transformation values to copy to a parameter. Can be set to the local or global values of the position, rotation or scale transformations. |
+| Parameter for X/Y/Z value | M/S | String | The names of the parameters to write the specific transfomration values to. |
+</details>
 
 ## Tracker to Param
-[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_trackerparam.png|alt=TrackertoParamNode]]
-
-Copies tracker's transform to parameters
+<details>
+<summary>Read the transform of a VMC??? tracker to parameters.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Tracker to Read | M | - | The target tracker to read |
-| Value to Read | M | - | Whether to read the World Rotation or World Position of the tracker. |
-| Parameter for value | M | Int | Parameter name where to read the x,y, and z component value into |
+| Tracker to Read | M | - | The tracker to take the transformation of. |
+| Value to read | M | - | Which transformation values to copy to a parameter. Can be set to the local or global values of the position, rotation or scale transformations. |
+| Parameter for X/Y/Z value | M/S | String | The names of the parameters to write the specific transfomration values to. |
+</details>
 
 ## Lerp Vector
-Lerp (Linear Interpolation) is a function that allows blending between two vectors on a linear scale with given percentage. This allows creating smooth transitions from one set of values to another.
+<details>
+<summary>Lerp (Linear Interpolation) is a function that returns location values of a point that is a specified percentage along a line between two known vectors. This can be used to create smooth transitions from one set of values to another.
 
-For instance, say the position of vector 1 was [5,2,0], and the position of vector 2 was [10,2,0]. With a Lerp value of 0.5, your new vector would be [7.5,2,0] halfway between the two points. 
+For instance, if the position of vector **a** is [5 2 0], and the position of vector **b** is [10 2 0], a Lerp value of 0.5 returns a vector at position [7.5 2 0], halfway between the two points.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Lerp Type | M | - | Whether to return the new position or the resulting angle (in degrees) |
-| Param X/Y/Z Name | M | Int | Numeric parameter names to store the new x/y/z values |
-| Lerp Value | M | Int | Lerp percentage value between 0 and 1 |
-| Value X/Y/Z 1 | M | Int | First vector's positional values. |
-| Value X/Y/Z 2 | M | Int | Second vector's positional values. |
+| Lerp Type | M | - | Whether to return the new position or the resulting angle (in degrees). ???What is angle here, 0=perpendicular, 0.5=halfway between perpendicular and parallel??? |
+| Param X/Y/Z Name | M/S | String | The names of the parameters to write the specific transfomration values to. |
+| Value X/Y/Z 1 | M/S | Float | Positional values of the first vector. |
+| Value X/Y/Z 2 | M/S | Float | Second vector's positional values. |
+| Lerp Amount | M/S | Float | Lerp percentage value between 0 and 1. |
+</details>
 
 ## DateTime to Param
-Read date or time component to parameter
+<details>
+<summary>Read a component of the current date or time to a parameter.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Date Component | M | - | Which component of the current date to output to the specified parameter. Only one date/time component can be output at a time. |
+| Parameter Name | M/S | String | The name of the parameter to write the output to. |
+
+**Note**
+Delta time refers to the time between frames at the moment the node is triggered, in seconds.
+</details>
+
+***
 
 # Number Arrays
-Nodes for managing arrays
+Nodes to manage numerical arrays. Arrays are indexed collections of numbers, so that each value can be retreived by its position in the array.
 ## Enqueue Array
-Enqueue decimal value to array
+<details>
+<summary>Enqueue a decimal value to a specified array, appending it to the end of the array.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Array Name | M/S | String | The name of the array that will be appended. |
+| Value to Enqueue | M/S | Float | The value that will be appended to the array. |
+</details>
 
 ## Dequeue Array
-Dequeue array value to parameter
+<details>
+<summary>Dequeue a specified array, removing the first value in the array and writing it to a parameter.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Array Name | M/S | String | The name of the array that will be dequeued. |
+| Target Parameter | M/S | String | The name of the parameter that the dequeued values will be written to. |
+</details>
 
 ## Reset Array
-Clear array
+<details>
+<summary>Clears a specified array of all its values</summary>
+<br /><br />
+
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Array Name | M/S | String | The name of the array that will be cleared. |
+</details>
 
 ## Count Array
-Return amount of items in array to parameter
+<details>
+<summary>Set a specified parameter to the number of items in a given numerical array.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Array Name | M/S | String | The name of the array whose length should be counted. |
+| Target Parameter | M/S | String | The name of the parameter that the count will be written to. |
+</details>
 
 ## Array to File
+<details>
+<summary>Save a specified array to a newline delimitered .txt file.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| File to Save | M/S | String | The full path and name the file will be saved to. |
+| Array Name to Save | M/S | String | The name of the array to save. |
+</details>
+
+***
 
 # Text Parameters
 [[Text Parameters|Parameters#text-parameters]] allow you to store strings in a parameter to use elsewhere. There are some text-specific nodes you can use with these parameters, like [[Compare Text|Conditional-Nodes#compare-text]] and the nodes below.
