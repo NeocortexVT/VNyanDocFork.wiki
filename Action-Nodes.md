@@ -1269,7 +1269,7 @@ Nodes for controlling parameters
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Parameter Name | M/S | String | The name of the parameter to be set to the specified value. |
+| Parameter Name | M/S | String | The name of the parameter that will be set to the specified value. |
 | Parameter Value | M/S | Float | The value to set the parameter to. |
 
 **Note**
@@ -1404,7 +1404,7 @@ Delta time refers to the time between frames at the moment the node is triggered
 ***
 
 # Number Arrays
-Nodes to manage numerical arrays. Arrays are indexed collections of numbers, so that each value can be retreived by its position in the array.
+Nodes to manage numerical arrays. Arrays are indexed collections of numbers, so that each value can be retreived by its position in the array. **Note**: The index of the first items in 0, not 1. **Note**: Number array nodes will not work for text arrays or vice versa.
 ## Enqueue Array
 <details>
 <summary>Enqueue a decimal value to a specified array, appending it to the end of the array.</summary>
@@ -1419,19 +1419,19 @@ Nodes to manage numerical arrays. Arrays are indexed collections of numbers, so 
 
 ## Dequeue Array
 <details>
-<summary>Dequeue a specified array, removing the first value in the array and writing it to a parameter.</summary>
+<summary>Dequeue a specified array, removing the first value in the array and writing it to a parameter. Empty arrays return 0. If you are iterating over an array, it is better to check the size of the array using [[Count Array|Action-Nodes#count-array]].</summary>
 <br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Array Name | M/S | String | The name of the array that will be dequeued. |
-| Target Parameter | M/S | String | The name of the parameter that the dequeued values will be written to. |
+| Target Parameter | M/S | String | The name of the parameter that the dequeued value will be written to. |
 </details>
 
 ## Reset Array
 <details>
-<summary>Clears a specified array of all its values</summary>
+<summary>Clears a specified array of all its entries.</summary>
 <br /><br />
 
 | Name | Method | Type | Description |
@@ -1459,7 +1459,7 @@ Nodes to manage numerical arrays. Arrays are indexed collections of numbers, so 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| File to Save | M/S | String | The full path and name the file will be saved to. |
+| File to Save | M/S | String | The full path and name that the file will be saved to. |
 | Array Name to Save | M/S | String | The name of the array to save. |
 </details>
 
@@ -1469,130 +1469,187 @@ Nodes to manage numerical arrays. Arrays are indexed collections of numbers, so 
 [[Text Parameters|Parameters#text-parameters]] allow you to store strings in a parameter to use elsewhere. There are some text-specific nodes you can use with these parameters, like [[Compare Text|Conditional-Nodes#compare-text]] and the nodes below.
 
 ## Set Text Param
-Sets text parameter value.
+<details>
+<summary>Set a text parameter value.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Parameter Name | M | String | Name of the text parameter to set. |
-| Param Value | M | String | Text to enter for parameter. Can also take *\<parameter>*. |
+| Parameter Name | M/S | String | The name of the parameter that will be set to the specified value. |
+| Param Value | M/S | String | The value to set the parameter to. |
+</details>
 
 ## File to Text Param
-Loads contesnts of a text file to a text parameter.
+<details>
+<summary>Load the contents of a text file to a text parameter.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Text File | M | Int | Text file to read. If it doesn't exist, then no value is assigned to the parameter |
-| Result Text Parameter | M | String | Name of parameter to receive the loaded data |
+| Text File | M/S | String | The full path and name of the text file to read. If the file does not exist, then nothing happens when the node is activated. |
+| Result Text Parameter | M/S | String | Name of parameter that the loaded data is stored to. |
+</details>
 
 ## Save Text to File
-Saves text and/or parameter to a file. The file will be overwritten if it exists.
+<details>
+<summary>Save text or a parameter value to a file. The file will be overwritten if it exists.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| File to Save | M | - | Path to file |
-| Text to Save | M | String | Text or *\<parameter>* to save |
+| File to Save | M/S | String | The full path and name that the file will be saved to. |
+| Text to Save | M/S | String | The text to save to the specified file. To save a parameter value, type the parameter name between angle brackets. |
+</details>
 
 ## Split Text Param
-Splits text or text parameter into Text Array. Result will be a Text Array with each index containing the text between each split point.
+<details>
+<Summary>Split a character delimitered text or text parameter value into an indexed Text Array.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Text to split | M | String | Text or param to split |
-| Delimiter | M | String | Specified character to split the text with |
-| TArray Name for Output | M | String | Text Array name for split result |
+| Text to split | M/S | String | The text to split along a delimiter. To split a parameter value, type the parameter name between angle brackets. |
+| Delimiter | M/S | String | The character that entries in the text are separated with. |
+| TArray Name for Output | M/S | String | The name of the Text Array for the separated result. |
+</details>
+
+***
 
 # Text Arrays
-Text Arrays are arrays or lists with every entry being a text value.
+Nodes to manage text arrays. Text arrays are indexed collections of text values, so that each value can be retreived by its position in the array. **Note**: The index of the first items in 0, not 1. **Note**: Text array nodes will not work for number arrays or vice versa.
 
 ## Enqueue TArray
-Enqueues or loads a new text value to the end of a Text Array.
+<details>
+<summary>Enqueue a text value to a specified text array, appending it to the end of the array.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Array Name | M | String | Name of the Text Array |
-| Value to Enqueue | M | Int | Value or parameter in brackets to add to the array |
+| Array Name | M/S | String | The name of the array that will be appended. |
+| Text to Enqueue | M/S | String | The value that will be appended to the array. |
+</details>
 
 ## Dequeue TArray
-Dequeues or unloads the topmost value from the Text Array into a text parameter. Empty array returns empty text, so if you are iterating through the array it's better to check the size of the array using [[Count TArray|Action-Nodes#count-tarray]]
+<details>
+<summary>Dequeue a specified text array, removing the first value in the text array and writing it to a text parameter. Empty arrays return empty text. If you are iterating over an array it is better to check the size of the array using [[Count TArray|Action-Nodes#count-tarray]].</summary>
+<br/ ><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Array Name | M | String | Name of the text array to dequeue |
-| Target Parameter | M | String | Name of the text parameter to set |
+| Array Name | M/S | String | The name of the text array that will be dequeued. |
+| Target Parameter | M/S | String | The name of the text parameter that the dequeued text will be written to. |
+</details>
 
 ## Reset TArray
-Clears the contents of the text array
+<details>
+<summary>Clears a specified text array of all its entries.</summary>
+<br /><br />
 
-**Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Text Array Name | M | String | Name of the text array to clear |
+| Array Name | M/S | String | The name of the text array that will be cleared. |
+</details>
 
 ## Count TArray
-Gets the size of a Text Array to a number parameter. Returns 0 if array doesn't exist.
+<details>
+<summary>Set a specified parameter to the number of items in a given text array.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Array Name | M | String | Text array to get the size from |
-| Target Parameter | M | Int | Name for the numeric parameter where to the store the value |
+| Array Name | M/S | String | The name of the text array whose length should be counted. |
+| Target Parameter | M/S | String | The name of the parameter that the count will be written to. |
+</details>
 
 ## Find TArray
-Find-operation for Text Arrays. Tries to find the specific text value in the array and returns the index if found.
+<details>
+<summary>Find-operation for Text Arrays. When hte node it activated, ot tries to find the specific text value in the array and returns the index if found. If multiple entries of the same value exist, it returns the index of the first matching entry.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Array Name | M | String | Text Array's name to search |
-| Value to Find | M | Int | Text value to search for. |
-| Find Result Parameter | M | Int | Name of a numeric parameter where to store the index. Value will return -1 if not found. |
+| Array Name | M/S | String | The name of the Text Array that will be searched. |
+| Value to Find | M/S | String | The text value to search for. |
+| Find Result Parameter | M/S | String | The name of a numeric parameter where the index will be stored. The node will return -1 if the Value to Find is not found. |
+</details>
 
 ## Get TArray
-Get-operation for Text Arrays. Gets value from specified index of array and returns it as a text parameter.
+<details>
+<summary>Get the value of a text array at a specified index and return it as a text parameter.</summary>
+<br/ ><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Array Name | M | String | Text Array to use |
-| Array Index | M | String | Index to get. If out of bounds, then returns empty text. |
-| Result Parameter | M | String | Text parameter name where to store the result |
+| Array Name | M/S | String | The name of the Text Array to get a value from. |
+| Array Index | M/S | Int | The index of the value to retreive. If the specified index is out of bounds, then the node returns empty text. |
+| Result Parameter | M/S | String | The name of the text parameter where the result will be stored to. |
+
+**Note**
+Unlike the Dequeue TArray node, the Get TArray node does not automatically remove the retreived entry from the array. To do this, see the [[RemoveAt TArray node|Action-Nodes#removeat-tarray]].
+</details>
 
 ## Set TArray
-Set-operation for Text Arrays. Sets the value of an array index to specified value. Array index has to exist for this to work.
+<details>
+<summary>Set the value at the specified index of a text array.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Array Name | M | String | Text Array to use |
-| Array Index | M | - | Index to set |
-| Value to Set | M | Int | Text and/or parameter value to set to the Text Array index |
+| Array Name | M/S | String | The name of the Text Array in which to set a value. |
+| Array Index | M/S | Int | The index of the entry to set. |
+| Value | M/S | String | The value to set the entry to. |
+
+**Note**
+If the the array index does not exist in the specific array, the array will not be altered. In this case, the [[Enqueue TArray node|Action-Nodes#enqueue-tarray]] should be used.
+</details>
 
 ## RemoveAt TArray
-RemoveAt-operation for Text Arrays. Removes value at specific index of a Text Array.
+<details>
+<summary>Remove a specified index of a Text Array. Any indices above the specified index will be moved one forward.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Array Name | M | String | Text Array to use |
-| Array Index | M | Int | Index to remove value. If index doesn't exist then nothing will happen. |
+| Array Name | M/S | String | The name of the Text Array from which an index will be removed. |
+| Array Index | M/S | Int | The index to remove. If the index does not exist ibn the array, it will not be altered. |
+</details>
 
 ## File to TArray
-Load text file to Text Array. Each line of text will be enqueued into the array.
+<details>
+<summary>Load a newline-delimitered text file to a Text Array.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Text File | M | String | Text file to load |
-| Result Text Array | M | String | Name of the array where to load the data. Array will be cleared first. |
+| Text File | M/S | String | The full path and name that the file will be loaded. |
+| Result Text Array | M/S | String | The name of the text array to load the data to. An existing array will be cleared first. |
+</details>
 
 ## TArray to File
-Saves contents of a Text Array to a file. The file will be overwritten if it exists.
+<details>
+<summary>Save the contents of a Text Array to a newline-delimtered file. The file will be overwritten if it exists.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| File to Save | M/S | String | The full path and name that the file will be saved to. |
+| TArray Name | M/S | String | The name of the text array that will be saved. |
+</details>
+
+***
 
 # Dictionaries
 Container with key/value pairs. For instance, you could store chatter information by using the viewer's name as a key and store multiple values for relevant information for that chatter.
