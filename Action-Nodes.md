@@ -1652,16 +1652,81 @@ If the the array index does not exist in the specific array, the array will not 
 ***
 
 # Dictionaries
-Container with key/value pairs. For instance, you could store chatter information by using the viewer's name as a key and store multiple values for relevant information for that chatter.
+Dictionaries are unordered containers with key/value pairs. Dictionary entries do not have an index. Dictionaries can be used, for example, to store chatter information by providing the viewer's name as a key and a text value for relevant information for that chatter. Multiple values per chatter can be specified by delimitering the text, and retreived with the [[Split Test Param node|Action-Nodes#split-text-param]].
 
 ## Set Dictionary Value
+<details>
+<summary>Set the value at a specified key. If the key does not exists, it will be created.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Dictionary Name | M/S | String | The name of the dictionary that should be modified. |
+| Key Name | M/S | String | The key for the specified values. |
+| Value | M/S | String | The value that should be set in the dictionary at the specifed key. |
+</details>
 
 ## Get Dictionary Value
+<details>
+<summary>Get the value at a specified key.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Dictionary Name | M/S | String | The name of the dictionary that should be searched. |
+| Key Name | M/S | String | The key from which the value should be retreived. |
+| Output Text Param Name | M/S | String | The name of the parameter that the dictionary value should be copied to. |
+
+**Note**
+Unlike the array dequeue functions, this does not remove the entry from the dictionary.
+</details>
 
 ## Clear Dictionary
+<details>
+<summary>Clear the specified dictionary, deleting it entirely.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Dictionary Name | M/S | String | The name of the dictionary that should be deleted. |
+</details>
 
 ## Pack Dictionary
+<details>
+<summary>Pack a specified dictionary and convert it to a single Base64-encoded text value.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Dictionary Name | M/S | String | The name of the dictionary that should be packed. |
+| Target Parameter | M/S | String | The name of the parameter that the packed text value will be stored to. |
+</details>
 
 ## Unpack Dictionary
+<details>
+<summary>Unpack Base64-encoded data to a dictionary.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Packed Data | M/S | String | The packed Base64-encoded data of a dictionary. |
+| Target Dictionary | M/S | String | The name of the dictionary that the unpacked data will be stored to. |
+</details>
 
 ## JSON to Dictionary
+<details>
+<summary>Deserialize a JSON text string to a dictionary.</summary>
+<br /><br />
+
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Json Data | M/S | String | The JSON string of a dictionary. |
+| Target Dictionary | M/S | String | The name of the dictionary that the deserialized JSON string will be stored to. |
+</details>
