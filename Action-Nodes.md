@@ -20,6 +20,15 @@ Types of Action Nodes:
 - [[Text Arrays|Action-Nodes#text-arrays]]
 - [[Dictionaries|Action-Nodes#dictionaries]]
 
+### Input and Output:
+- **M** - Manual input
+- **T** - Trigger output\*
+- **S** - Socket input/output\*\*
+<br />\*Action Nodes as a rule do not have Call Socket that signal if the the Action Node was activated or not. No Action Node will send trigger output.
+<br />\*\*Action Nodes do not have Output Socket Values, and so **S** will exclusively refer to Socket input.
+
+For more details on node input and output, see [[Input and Output methods|Node-Graphs#input-and-output-methods]]
+
 ***
 
 # Action Triggers
