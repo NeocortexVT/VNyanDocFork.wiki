@@ -389,9 +389,11 @@ Usually, when multiple wires are connected to a single Call Socket, the order of
 </details>
 
 ## Message Box
-A message box used to add documentation within graphs. The Message Box node in its entirety is an input field, and can be edited by clicking anywhere within it.
+<details>
+<summary>A message box used to add documentation within graphs. The Message Box node in its entirety is an input field, and can be edited by clicking anywhere within it.<br /><br />
 
-The node supports Rich Text editing so it's possible to enter markup inside angle brackets. Supports *italics*, **bold**, size, and color. Note that the markup will disappear while the textbox is selected. To remove a markup tag, put the cursor at the beginning of the marked-up text and press backspace, and put the cursor near the end of the text and press delete.
+The node supports Rich Text editing so it's possible to enter markup inside angle brackets. Supports *italics*, **bold**, size, and color. Note that the markup will disappear while the textbox is selected. To remove a markup tag, put the cursor at the beginning of the marked-up text and press backspace, and put the cursor near the end of the text and press delete.</summary>
+<br /><br />
 
 **Markup Tags:**
 | Name | Method | Type | Description |
@@ -400,3 +402,4 @@ The node supports Rich Text editing so it's possible to enter markup inside angl
 | italics | M | String | \<i>message\</i> |
 | size | M | String | \<size=20>message\</size> |
 | color | M | String | \<color=red>message\</color>. The color tag accepts the names of common colors or color hexadecimal value. |
+</details>
