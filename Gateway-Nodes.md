@@ -196,7 +196,7 @@ Suppose Value 1 and 2 are set to "yes" and "no" respectively, and Comparison Val
 | --- | --- | --- | --- |
 | true | T | - | Send a trigger signal if the condition of the logic operation is met. |
 | false | T | - | Send a trigger signal is the condition of the logic operation is unmet. |
-
+</details>
 
 ***
 
