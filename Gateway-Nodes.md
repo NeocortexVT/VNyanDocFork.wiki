@@ -9,7 +9,7 @@ Types of Gateway nodes:
 ### Input and Output:
 - **M** - Manual input
 - **T** - Trigger output
-- **S** - Socket input/output\*\*
+- **S** - Socket input/output\*
 <br />\*Gateway Nodes do not have Output Socket Values, and so **S** will exclusively refer to Socket input.
 
 For more details on node input and output, see [[Input and Output methods|Node-Graphs#input-and-output-methods]]
@@ -140,45 +140,95 @@ Audio Input can be a virtual audio cable, like VB Audio Cable or similar (note t
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Audio Input | M | - | The audio device whose input volume will be compared against Volume. |
-| Frequencies | M | - | Which frequencies to monitor. Options include All, Low, Mid, and High. |
-| Volume | M | Int | Value between 0 and 100 to check against the input's volume. Can be a number or *[parameter]*. |
-| *Current Volume* | M | Int | Displays current volume. |
+| Frequencies | M | - | The frequency band across which the volume is taken. <ul><li>**All** - Read the volume across the entire frequency spectrum.</li><li>**Low** - Read the volume across the bass frequency specrtum (??? - ??? Hz).</li><li>**Mid** - Read the volume across the middle frequency specrtum (??? - ??? Hz).</li><li>**High** - Read the volume across the treble frequency specrtum (??? - ??? Hz).</li></ul> |
+| Volume | M/S | Float | A value between 0 and 100 to which the input volume will be compared. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| *Current Volume* | - | Float | The current input volume. |
+| >= | T | - | Send a trigger signal if the input volume at the moment the node is triggered is larger than or equal to Volume. |
+| < | T | - | Send a trigger signal if the input volume at the moment the node is triggered is smaller than Volume. |
+</details>
 
 ## Filter Heart Rate
-Chooses output socket based on current heart rate. If heartrate is greater than or equal to the Heart Rate value, then first output is chosen. Otherwise, second output is chosen.
+<details>
+<summary>Send a trigger signal depending on whether the heartrate registered by Pulsoid exceeds a specified value. Heartrate is expressed in beats per minute. Pulsoid must be connected in order for this node to work.</summary>
+<br /><br />
 
-To use this node make sure to connect Pulsoid.
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Heart Rate | M/S | Int | Value against which heart rate will be checked. |
 
-**Builtin Parameters**
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| *Current HR* | - | Int | The current heart rate in beats per minute. |
+| >= | T | - | Send a trigger signal if heartrate at the moment the node is triggered is larger than or equal to Heart Rate. |
+| < | T | - | Send a trigger signal if heartrate at the moment the node is triggered is smaller than Heart Rate. |
+
+**Builtin Parameters** ??? These should be added to the Parameters page.
 - *[heartrate]* contains current heart rate
 - *[heartpercent]* percentage (0.0-1.0) of heart rate between 30-300
-
-**Input Values:**
-| Name | Method | Type | Description |
-| --- | --- | --- | --- |
-| Heart Rate | M | Int | Value to check against the heart rate. Can be a number or *[parameter]*. |
-| *Current HR* | M | - | Displays current heart rate. |
+</details>
 
 ## Filter Hotkey
-Chooses output socket based on whether the specified hotkey is pressed or not at the time when the node is triggered. If pressed, then the first output is chosen. If not, then the second output is chosen.
+<details>
+<summary>Send a trigger signal depending on whether a specified key combination is pressed at the moment the node is activated.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Set Hotkey | M | - | Choose your specified hotkey by pressing the button and inputting the key on your keyboard. Accepts most keyboard inputs except for TAB, Caps Lock, or punctuations like the semi-colon, period, etc. CTRL, ALT and SHIFT can be used as modifiers with other keys. |
+| Set Hotkey | M | - | The key combination to check for the moment the node is activated. The key combination can be specified by pressing the Set Hotkey button and pressing the desired key combination on your key board. TAB, Caps Lock, META, or punctuation like the semi-colon, period, etc. are not accepted as input. CTRL, ALT and SHIFT can be used as modifiers with other keys. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| On | T | - | Send a trigger signal if the specified key combination is pressed at the moment the node is activated. |
+| Off | T | - | Send a trigger signal if the specified key combination is not pressed at the moment the node is activated. |
+</details>
+
+## Filter Gesture
+<details>
+<summary>Send a trigger signal depending on whether a selected gesture is registered by the [[Gestures System|General-Settings#gestures]] at the moment the node is activated.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Gesture | M | - | The gesture to check for the moment the node is activated. Gestures must be registered in the [[Gestures Menu|General-Settings#gestures]] first. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| On | T | - | Send a trigger signal if the specified gesture is registered at the moment the node is activated. |
+| Off | T | - | Send a trigger signal if the specified gesture is not registered at the moment the node is activated. |
+</details>
 
 ## Filter Gamepad Button
-Chooses output socket based on whether the specified gamepad button is pressed or not. If a gamepad is connected to your computer, this should pick up immediately.
-
-### Joystick Input
-If you want to read joystick direction input, there are built-in parameters that will be available once a controller is connected.
+<details>
+<summary>Send a trigger signal depending on whether a specified gamepad button is pressed at the moment the node is activated. VNyan should automatically connect any currently plugged in gamepads.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Button | M | - | Dropdown with each button input. |
-| Right Joystick | M | - | _gamepadrightx, _gamepadrighty |
-| Left Joystick | M | - | _gamepadleftx, _gamepadlefty |
+| Button | M | - | The button to check for the moment the node is activated. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| On | T | - | Send a trigger signal if the specified button is pressed at the moment the node is activated. |
+| Off | T | - | Send a trigger signal if the specified button is not pressed at the moment the node is activated. |
+</details>
+
+**Note**
+To filter based on joystick directional input, use the [[Filter Parameter node|gateway-Nodes#filter-parameter]]. Joystick directional input is stored to the _gamepadrightx, _gamepadrighty, _gamepadleftx, and _gamepadlefty parameters automatically when a gamepad is connected.
+
+??? What happens when multiple gamepads are connected?
+</details>
 
 # Randomizer Nodes
 
