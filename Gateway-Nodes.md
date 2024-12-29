@@ -6,11 +6,20 @@ Types of Gateway nodes:
 - [[Randomizer Nodes|Gateway-Nodes#randomizer-nodes]]
 - [[Other Nodes|Gateway-Nodes#other-nodes]]
 
+### Input and Output:
+- **M** - Manual input
+- **T** - Trigger output
+- **S** - Socket input/output\*\*
+<br />\*Gateway Nodes do not have Output Socket Values, and so **S** will exclusively refer to Socket input.
+
+For more details on node input and output, see [[Input and Output methods|Node-Graphs#input-and-output-methods]]
+
 
 # Value Filter Nodes
 ## Filter Blendshape
 <details>
-<summary>Send trigger signal depending on a Blendshape Clip value.</summary>
+<summary>Send a trigger signal depending on a Blendshape Clip value.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -21,61 +30,116 @@ Types of Gateway nodes:
 **Output Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
+| >= | T | - | Send a trigger signal if the blendshape value of the named blendshape is larger or equal to Value. |
+| < | T | - | Send a trigger signal if the blendshape value of the named blendshape is smaller than Value. |
+
+**Note**
+The first value of this node is a Blendshape Name.
+</details>
 
 ## Filter Parameter
-[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_parameterfilter.png|alt=ParameterFilterNode]]
-
-Chooses output socket based on comparison with numeric parameter value against another value. If the parameter is greater than the value, the first socket is chosen. If the parameter is equal to the value, the second socket is chosen. If the parameter is lesser than the value, the third socket is chosen.
+<details>
+<summary>Send a trigger signal depending on a numeric parameter value.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Parameter name | M | Int | Name of the numeric parameter |
-| Value | M | Int | Value or *[parameter]* to compare a |
+| Parameter Name | M/S | String | Name of the numeric parameter whose value will be checked. |
+| Value | M/S | Int | The value to compare the numeric parameter value to. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| > | T | - | Send a trigger signal if the blendshape value of the named blendshape is larger than Value. |
+| = | T | - | Send a trigger signal if the blendshape value of the named blendshape is equal to Value. |
+| < | T | - | Send a trigger signal if the blendshape value of the named blendshape is smaller than Value. |
+
+**Note**
+The first value of this node is a Parameter Name.
+</details>
 
 ## Compare Text
-[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_comparetext.png|alt=CompareTextNode]]
-
-Compares text or parameter values and chooses one of two output sockets based on whether comparison is true or false.
+<details>
+<summary>Send a trigger signal depending on whether a condition over a text value is true or false.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Operation | M | Int | Whether to check if the first value equals the second value, or if the first value contains the second value. Can also set whether the comparison is case-sensitive or case-insensitive  |
-| Text Value | M | String | Text or \<text parameter> input |
-| Compare Value | M | Int | Text or \<text parameter> input to compare to first Text value |
+| Operation | M | - | Whether to check if the first value is exactly equal to the second value, or if the first value contains the second value. Has case-sensitive and case-insensitive options. |
+| Text Value | M/S | String | The text value what will be checked. |
+| Compare Value | M/S | String | A text value to which the first text value will be compared. |
 
-## Logic Filter
-[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_logicfilter.png|alt=LogicFilterNode]]
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| true | T | - | Send a trigger signal if the condition of the text comparison is met. |
+| false | T | - | Send a trigger signal if the condition of the text comparison is not met. |
+</details>
 
-Compares two values to a comparison according to a logic operation and chooses one of two output sockets based on whether the operation is true or false. Can take either values or text.
+## Compare Decimal
+<details>
+<summary>Send a trigger signal depending on the relationship between two values.</summary>
+<br /><br />
 
-There are two comparisons made by this node. First, it checks if Value 1 equals the Comparison Value using the set Operation. Next, it checks if Value 2 equals the Comparison Value. The results of those two comparisons are combined according to the Operation.
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value 1 | M/S | Float | The value on the left side of the comparison. |
+| Value 2 | M/S | Float | The value on the right side of the comparison. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| > | T | - | Send a trigger signal if Value 1 is larger than Value 2. |
+| = | T | - | Send a trigger signal if Value 1 is equal to Value 2. |
+| < | T | - | Send a trigger signal if Value 1 is smaller than Value 2. |
+
+**Note**
+The first value of this node is a number.
+</details>
+
+## Text Logic Filter
+<details>
+<summary>Perform a logic operation over two comparisons of text values to a condition, and send a trigger signal depending on whether the operation is true or false. Can take either values or text.
+
+The node makes two comparisons. First, it checks if Value 1 equals the Comparison Value using the set Operation. Next, it checks if Value 2 equals the Comparison Value. The results of those two comparisons are combined according to the selected operation.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value 1 | M/S | String | The first value to compare against the Comparison Value. |
+| Value 2 | M/S | String | The second value to compare against the Comparison Value. |
+| Comparison Value | M/S | String | The value to compare both Values 1 and 2 to. |
+| Operation | M | - | The logic operation along which comparison 1 and 2 should be combined:<ul><li>**AND** - Check whether Value 1 and 2 both match Compare Value</li><li>**OR** - Check whether either Value 1, 2, or both match Compare Value</li><li>**XOR** - Check whether only one Value matches Compare Value</li><li>**NAND** - Check whether Value 1 and 2 do not both match Condition Value</li><li>**NOR** - Check whether Value 1 and 2 both do not match Compare Value</li><li>**XNOR)** - Check whether Value 1 and 2 both either match or do not match Compare Value.</li></ul> |
+| Case Insensitive | M/S | Bool | Toggle whether the comparisons are case insensitive. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| true | T | - | Send a trigger signal if the condition of the logic operation is met. |
+| false | T | - | Send a trigger signal is the condition of the logic operation is unmet. |
 
 **Example**
 
-With settings 5, 2, 5, and AND, the Logic Filter node would output False. With settings 5, 2, 5, and OR, the Logic Filter node would output true. 
-
-**Input Values:**
-| Name | Method | Type | Description |
-| --- | --- | --- | --- |
-| Value 1 | M | Int | First value, *\[parameter\]*, or *\<text parameter>* input |
-| Value 2 | M | Int | Second value, *\[parameter\]*, or *\<text parameter>* input |
-| Comparison Value | M | Int | Value to compare against both Values 1 and 2. |
-| Operation | M | - | Set the logic operation. Options include AND, OR, XOR, NAND, NOR, and XNOR. |
-| Case Insensitive | M | - | Toggle to use case insensitive comparison |
+Suppose Value 1 and 2 are set to "yes" and "no" respectively, and Comparison Value is set to "yes". If Operation is set to AND, the *false* Socket will send a trigger signal, since Value 1 and 2 are not both "yes". If Operation is set to OR, the *true* Socket will send a trigger signal, since one of the two values is "yes". 
+</details>
 
 # Input Filter Nodes
-
+These nodes are used to check if certain inputs are present at the moment that the node is triggered.
 ## Filter Volume
-Chooses output socket based on volume of specific input device. If volume is greater than or equal to the Volume value, then first output is chosen. Otherwise, second output is chosen.
+<details>
+<summary>Send a trigger signal depending on whether the volume of the input from a specified microphone exceeds a specified value.
 
-If you want to the input to be music then you should use a virtual audio cable, like VB Audio Cable or similar, to route the music as it's own device. (note that swapping default audio devices in Windows while VNyan is running will break audio processing)
+Audio Input can be a virtual audio cable, like VB Audio Cable or similar (note that swapping default audio devices in Windows while VNyan is running will break audio processing).</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Audio Input | M | - | Input device to monitor |
+| Audio Input | M | - | The audio device whose input volume will be compared against Volume. |
 | Frequencies | M | - | Which frequencies to monitor. Options include All, Low, Mid, and High. |
 | Volume | M | Int | Value between 0 and 100 to check against the input's volume. Can be a number or *[parameter]*. |
 | *Current Volume* | M | Int | Displays current volume. |
@@ -96,7 +160,7 @@ To use this node make sure to connect Pulsoid.
 | *Current HR* | M | - | Displays current heart rate. |
 
 ## Filter Hotkey
-Chooses output socket based on whether the specified hotkey is pressed or not at  the time when the node is triggered. If pressed, then the first output is chosen. If not, then the second output is chosen.
+Chooses output socket based on whether the specified hotkey is pressed or not at the time when the node is triggered. If pressed, then the first output is chosen. If not, then the second output is chosen.
 
 **Input Values:**
 | Name | Method | Type | Description |
