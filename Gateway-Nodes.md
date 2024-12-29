@@ -9,15 +9,18 @@ Types of Gateway nodes:
 
 # Value Filter Nodes
 ## Filter Blendshape
-[[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_blendshapefilter.png|alt=BlendshapeFilterNode]]
-
-Chooses output socket based on Blendshape Clip value.
+<details>
+<summary>Send trigger signal depending on a Blendshape Clip value.</summary>
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Blendshape Name | M | String | Name of the Blendshape Clip |
-| Value | M | Int | Value or *[parameter]* to set the blendshape to. |
+| Blendshape Name | M/S | String | Name of the Blendshape Clip whose value will be checked. |
+| Value | M/S | Int | The value to compare the Blendshape Clip value to. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
 
 ## Filter Parameter
 [[https://github.com/Suvidriel/VNyanDoc/blob/main/images/nodes/node_parameterfilter.png|alt=ParameterFilterNode]]
