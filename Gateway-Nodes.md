@@ -133,7 +133,7 @@ Suppose Value 1 and 2 are set to "yes" and "no" respectively, and Comparison Val
 These nodes are used to check if certain inputs are present at the moment that the node is triggered.
 ## Filter Volume
 <details>
-<summary>Send a trigger signal depending on whether the volume of the input from a specified microphone exceeds a specified value.
+<summary>Send a trigger signal depending on whether the volume of the input from a specified microphone exceeds a specified value.<br /><br />
 
 Audio Input can be a virtual audio cable, like VB Audio Cable or similar (note that swapping default audio devices in Windows while VNyan is running will break audio processing).</summary>
 <br /><br />
@@ -224,7 +224,6 @@ Audio Input can be a virtual audio cable, like VB Audio Cable or similar (note t
 | --- | --- | --- | --- |
 | On | T | - | Send a trigger signal if the specified button is pressed at the moment the node is activated. |
 | Off | T | - | Send a trigger signal if the specified button is not pressed at the moment the node is activated. |
-</details>
 
 **Note**
 To filter based on joystick directional input, use the [[Filter Parameter node|gateway-Nodes#filter-parameter]]. Joystick directional input is stored to the _gamepadrightx, _gamepadrighty, _gamepadleftx, and _gamepadlefty parameters automatically when a gamepad is connected.
