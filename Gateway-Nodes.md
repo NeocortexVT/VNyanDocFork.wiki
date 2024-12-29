@@ -102,7 +102,7 @@ The first value of this node is a number.
 
 ## Text Logic Filter
 <details>
-<summary>Perform a logic operation over two comparisons of text values to a condition, and send a trigger signal depending on whether the operation is true or false. Can take either values or text.
+<summary>Perform a logic operation over two comparisons of text values to a condition, and send a trigger signal depending on whether the operation is true or false. Can take either values or text. <br /><br />
 
 The node makes two comparisons. First, it checks if Value 1 equals the Comparison Value using the set Operation. Next, it checks if Value 2 equals the Comparison Value. The results of those two comparisons are combined according to the selected operation.</summary>
 <br /><br />
@@ -126,6 +126,8 @@ The node makes two comparisons. First, it checks if Value 1 equals the Compariso
 
 Suppose Value 1 and 2 are set to "yes" and "no" respectively, and Comparison Value is set to "yes". If Operation is set to AND, the *false* Socket will send a trigger signal, since Value 1 and 2 are not both "yes". If Operation is set to OR, the *true* Socket will send a trigger signal, since one of the two values is "yes". 
 </details>
+
+***
 
 # Input Filter Nodes
 These nodes are used to check if certain inputs are present at the moment that the node is triggered.
