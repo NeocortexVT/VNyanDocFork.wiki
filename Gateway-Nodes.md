@@ -127,6 +127,77 @@ The node makes two comparisons. First, it checks if Value 1 equals the Compariso
 Suppose Value 1 and 2 are set to "yes" and "no" respectively, and Comparison Value is set to "yes". If Operation is set to AND, the *false* Socket will send a trigger signal, since Value 1 and 2 are not both "yes". If Operation is set to OR, the *true* Socket will send a trigger signal, since one of the two values is "yes". 
 </details>
 
+## Cooldown
+<details>
+<summary>Check whether the Cooldown node is on cooldown, send a trigger signal depending on whether it was or not, and if the cooldown was not active, put the node on cooldown for the specified amount of time.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Cooldown milliseconds | M/S | Int | The duration of the cooldown that the cooldown node will be put on after being activated when it is not on cooldown. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Ok | T | - | Send a trigger signal if the Cooldown node is not on cooldown at the moment it is activated. |
+| On Cooldown | T | - | Send a trigger signal if the Cooldown node is on cooldown at the moment it is activated. |
+</details>
+
+## Text Switch
+<details>
+<summary>Send a different trigger signal depending on whether an input text value matches one of the specified text values.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Switch Value | M/S | String | The input text that will be compared against the specified cases. |
+| Case 1-5 Value| M/S | String | The text value where, if Switch Value matches it, a trigger signal will be sent for that case. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Case 1-5 Value | T | - | Send a trigger signal is the Switch Value matches the specific Case Value. |
+| Else | T | - | Send a trigger signal is Switch Value matched none of the Case Values. |
+</details>
+
+## Bool Filter
+<details>
+<summary>Send a trigger signal depending on whether an input boolean is true or false at the moment the Bool Filter node is activated. </summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Input Value | S | Bool | The boolean value that determines which trigger signal the Bool Filter node sends. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| true | T | - | Send a trigger signal if Input Value is *true* when the Bool Filter node is activated. |
+| false | T | - | Send a trigger signal if Input Value is *false* when the Bool Filter node is activated. |
+</details>
+
+## Bool Logic Filter
+<details>
+<summary>Perform a logic operation over two boolean values, and send a trigger signal depending on whether the operation is true or false.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value 1 | S | Bool | The first boolean value in the logic operation. |
+| Operation | M | - | The logic operation along which values 1 and 2 should be combined:<ul><li>**AND** - Check whether Value 1 and 2 both match Compare Value</li><li>**OR** - Check whether either Value 1, 2, or both match Compare Value</li><li>**XOR** - Check whether only one Value matches Compare Value</li><li>**NAND** - Check whether Value 1 and 2 do not both match Condition Value</li><li>**NOR** - Check whether Value 1 and 2 both do not match Compare Value</li><li>**XNOR)** - Check whether Value 1 and 2 both either match or do not match Compare Value.</li></ul> |
+| Value 2 | S | Bool | The second boolean value in the logic operation. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| true | T | - | Send a trigger signal if the condition of the logic operation is met. |
+| false | T | - | Send a trigger signal is the condition of the logic operation is unmet. |
+
+
 ***
 
 # Input Filter Nodes
@@ -234,51 +305,98 @@ To filter based on joystick directional input, use the [[Filter Parameter node|g
 # Randomizer Nodes
 
 ## Random2 Split
-Node for randomly splitting output between 2 sockets
+<details>
+<summary>Randomly send one of two trigger signals.</summary>
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| - | T | - | Two Call Sockets, one of which will send a trigger signal whenever the node is activated. |
+</details>
 
 ## Random10 Split
-Node for randomly splitting output between 10 sockets
+<details>
+<summary>Randomly send one of ten trigger signals.</summary>
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| - | T | - | Ten Call Sockets, one of which will send a trigger signal whenever the node is activated. |
+
+**Note**
+Unconnected Call Sockets can be selected for an output signal, effectively providing a 10% change nothing will happen when the node is activated.
+</details>
 
 # Other Nodes
 
 ## TArray Contains
-Checks if Text Array contains item with specified case-sensitive text value. If the Text Array contains the value, then the first output is chosen. Otherwise, the second output is chosen.
+<details>
+<summary>Check if a given Text Array contains an item that exactly matches a specified case-sensitive text value.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Text Array Name | M | String | Name of the array to check |
-| Value | M | Int | Text or \<text parameter> input value (case-sensitive) |
+| Text Array Name | M/S | String | The name of the array to check. |
+| Case Sensitive Value | M/S | String | The text value that will be searched for in the Text Array. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Yes | T | - | Send a trigger signal if Case Sensitive Value exists in the Text Array. |
+| No | T | - | Send a trigger signal if Case Sensitive Value does not exist in the Text Array. |
+</details>
 
 ## Ordered Execution
-Executes all output sockets in order from top to bottom.
+<details>
+<summary>Execute all output sockets in order from top to bottom.
 
-Usually when connecting multiple wires to a single output socket, the order of execution is based on the order that the wires were created, and can change during VNyan's startup. With Ordered Execution you can specify the order to be sure it remains the same. 
+Usually, when multiple wires are connected to a single Call Socket, the order of execution is based on the order that the wires were created. This order can change during VNyan's startup. Using the Ordered Execution node, the order in which multiple nodes are activated can be ensured to remain the same between sessions.</summary>
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| - | T | - | Five Call Sockets which will send trigger signals in order. |
+</details>
 
 ## Cycler5 Split
-Splitter that advances to next socket after execution. Empty sockets are skipped.
+<details>
+<summary>Send one trigger signal each time the node is activated, in order from top to bottom. Empty sockets are skipped.</summary>
+<br /><br />
+
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Next Output | - | - | Which socket will send a trigger signal the next time the node is activated. Advances to the next connected socket whenever the node is activated. After all connected sockets have sent a trigger signal, it will cycle back to the first connected socket. |
+| - | T | - | Five Call Sockets which will send trigger signals in order. Each time the Cycler5 Split node is activated, only the socket listed in Next Output will send a trigger signal. |
+</details>
 
 ## Wait
-Waits specific milliseconds before continuing execution of output nodes. Will not stop parent node's other child nodes from execution
+<details>
+<summary>Wait a specified amount of milliseconds after being activated before sending a trigger signal to connected nodes. The node will not stop the parent node's other child nodes from executing.</summary>
+<br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Wait milliseconds | M | Int | Wait time in milliseconds. Number of *[parameter]* |
+| Wait milliseconds | M/S | Int | The time to wait after the wait node is activated before sending a trigger signal to connected nodes, in milliseconds. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| - | T | - | Send a trigger signal after the wait-time has elapsed. |
+</details>
 
 ## Message Box
-Message box for documentation within graphs.
+A message box used to add documentation within graphs. The Message Box node in its entirety is an input field, and can be edited by clicking anywhere within it.
 
-The node supports Rich Text editing so it's possible to enter markup inside angle brackets. Supports *italics*, **bold**, size, and color. 
+The node supports Rich Text editing so it's possible to enter markup inside angle brackets. Supports *italics*, **bold**, size, and color. Note that the markup will disappear while the textbox is selected. To remove a markup tag, put the cursor at the beginning of the marked-up text and press backspace, and put the cursor near the end of the text and press delete.
 
-Note that the markup will disappear once it's active, but it is still present. To remove the tag, put the cursor near the beginning of the text and press backspace, and put the cursor near the end of the text and press delete.
-
- - The color tag accepts the name of a common color or color hex.
-
-**Input Values:**
+**Markup Tags:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | bold | M | String | \<b>message\</b> |
 | italics | M | String | \<i>message\</i> |
-| size | M | String | \<size=20>message\<size> |
-| color | M | String | \<color=red>message\<color> |
+| size | M | String | \<size=20>message\</size> |
+| color | M | String | \<color=red>message\</color>. The color tag accepts the names of common colors or color hexadecimal value. |
