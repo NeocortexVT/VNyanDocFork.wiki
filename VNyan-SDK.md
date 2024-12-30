@@ -128,7 +128,7 @@ This component links the blendshape value of a mesh's blendshape on the attached
 |Update Mode | - | Indicate at which events the Blendshape Parameter value should be updated. This setting has three options: <ul><li>**Every Frame** - The Blendshape parameter is updated every frame (default).</li><li>**On Enable** - Update the Blendshape Parameter when the mesh is triggered.</li><li>**On Awake** - Update the Blendshape Parameter only when the blendshape mesh is first loaded in.</li></ul> | 
 
 ### Call VNyan Trigger
-This component will make the GameObject call a Trigger-callback node in VNyan's Node Graph. <!--???When is it called???-->
+This component will make the GameObject call a Trigger-callback node in VNyan's Node Graph. ???When is it called???
 | Name | Type | Description |
 | --- | --- | --- |
 | Trigger Name | String | The name of the trigger to call, as used in VNyan. |
