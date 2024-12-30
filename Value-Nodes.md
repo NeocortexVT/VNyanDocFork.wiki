@@ -327,7 +327,8 @@ Type conversion nodes convert the data type of a value. These nodes can be used 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Value | S | vector3 | The three dimensional vector whose component values will be extracted. |
+| Audio Input | M | - | The audio device whose input volume will be compared against Volume. |
+| Frequencies | M | - | The frequency band across which the volume is taken. <ul><li>**All** - Read the volume across the entire frequency spectrum.</li><li>**Low** - Read the volume across the bass frequency specrtum (??? - ??? Hz).</li><li>**Mid** - Read the volume across the middle frequency specrtum (??? - ??? Hz).</li><li>**High** - Read the volume across the treble frequency specrtum (??? - ??? Hz).</li></ul> |
 
 **Output Values:**
 | Name | Method | Type | Description |
