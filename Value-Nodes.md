@@ -18,6 +18,227 @@ For more details on node input and output, see [[Input and Output methods|Node-G
 # Type Conversion Nodes
 Type conversion nodes convert the data type of a value. These nodes can be used to connect Value Sockets of different data types. Text to X nodes can be used to manually input values to Value Input Sockets.
 
+## Bone to Vector3
+<details>
+<summary>Convert the transformation values of a VRM Humanoid bone to a three-dimensional vector.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Bone to read | M | - | The bone whose transformation values will be read as a 3D vector. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Local Position | S | Vector3 | The position transformation values local to the bone as a vector3. |
+| Local Rotation | S | Vector3 | The rotation transformation values local to the bone as a vector3. |
+| Local Scale | S | Vector3 | The scale transformation values of the bone as a vector3 value. |
+| World Position | S | Vector3 | The position transformation values relative to the world origin as a vector3. |
+| World Rotation | S | Vector3 | The rotation transformation values relative to the world origin as a vector3. |
+</details>
+
+## Bool to Number
+<details>
+<summary>Convert a boolean value to an integer.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | Bool | The boolean value which will be converted to an integer value. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | Int | The output integer value representing a boolean. true = 1, false = 0. |
+</details>
+
+## Bool to Text
+<details>
+<summary>Convert a boolean value to text.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | Bool | The boolean value which will be converted to text. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | String | The textual value of a boolean. "true"/"false". |
+</details>
+
+## Color to Decimal
+<details>
+<summary>Convert a color hexadecimal value to its component RGB/HSV values.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Color | M/S | Color | A hexadecimal color value. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Red | S | Float | The numerical representation of the red component of the input color, scaled 0 to 1. |
+| Green | S | Float | The numerical representation of the green component of the input color, scaled 0 to 1. |
+| blue | S | Float | The numerical representation of the blue component of the input color, scaled 0 to 1. |
+| Hue | S | Float | The numerical representation of the hue of the input color, scaled 0 to 1. |
+| Saturation | S | Float | The numerical representation of the saturation of the input color, scaled 0 to 1. |
+| Value | S | Float | The numerical representation of the value of the input color, scaled 0 to 1. |
+</details>
+
+## Color to Text
+<details>
+<summary>Convert a color hexadecimal value to text.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | Color | A hexadecimal color value. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | String | The hexadecimal value of the input color as text. |
+</details>
+
+## Convert to Text
+<details>
+<summary>Convert text field input to a text value.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Text Value | M/S | String | The text to be converted to a text value. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | String | The input text as a text value. |
+</details>
+
+## Decimal to Color
+<details>
+<summary>Convert decimal values to a hexadecimal color value. Decimal values must be scaled 0 to 1.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Color mode | M | - | Whether the input values refer to RGB value or HSV values. |
+| R/H | S | Float | The red or hue value of the color, depending on the Color Mode. |
+| G/S | S | Float | The green or saturation value of the color, depending on the Color Mode. |
+| B/V | S | Float | The blue or value value of the color, depending on the Color Mode. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | Color | The hexadecimal value of the color defined by the input values. |
+</details>
+
+## Decimal to Number
+<details>
+<summary>Convert a float number to an integer number. Output values are always rounded down.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | Float | The float number to be converted to an integer. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | Int | The integer (rounded down) value of the input float. |
+</details>
+
+## Decimal to Text
+<details>
+<summary>Convert a float number to string representation. Rounds to the nearest significant number.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Decimal Places | M | Int | The number of decimal places included in the conversion. Rounds off the remainder. <=0 = no decimal values. |
+| Value | S | Float | The float number to be represented as text. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | String | The text representation of the input float up to the specified amount of decimals. |
+</details>
+
+## Decimal to Vector3
+<details>
+<summary>Convert three float numbers to a three dimensional vector.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| X/Y/Z Value | M/S | Float | The individual components of the output vector. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | vector3 | The output vector whose X/Y/Z components comprise of the provided input values. |
+</details>
+
+## Number to Decimal
+<details>
+<summary>Convert an integer number to a float value.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | Int | The integer to be converted to a float value. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | Float | The float representation of the input integer. |
+</details>
+
+## Number to Text
+<details>
+<summary>Represent an integer number as text value.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | Int | The integer to be converted to a text value. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | String | The text representation of the input integer. |
+</details>
+
+## Param to Decimal
+<details>
+<summary>Retrieve a parameter value as a float value.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Parameter Name | M/S | String | The name of the parameter whose value will be output as a float value. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | Float | The float value of the input parameter. |
+</details>
+
 ***
 
 # Operation Nodes
@@ -37,6 +258,57 @@ Operation nodes perform some kind of operation on the provided data, like manipu
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Value | S | Float | The decimal value found at the provided index of the specified array. |
+</details>
+
+## Decimal Operation
+<details>
+<summary>Perform simple arithmetic operations on two input values.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value 1 | S | Float | The value on the left side of the operation. |
+| Operation | M | - | The operation to perform. ???Copy from the action node |
+| Value 2 | S | Float | The value on the right side of the operation. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Output | S | Float | The result of the operation as a float number. |
+</details>
+
+## Dictionary Value
+<details>
+<summary>Retrieve the value of a specified key in a dictionary.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Dictionary Name | M/S | String | The name of the dictionary to retrieve a value from. |
+| Key | M/S | String | The key of the value to be retrieved. If the key does not exist in the dictionary, the node will not output a value.??? |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | String | The text value found at the provided key of the specified dictionary. |
+</details>
+
+## Math Expression
+<details>
+<summary>Evaluate specific mathematical expressions.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Expression | M/S | Text | The mathematical expression to be evaluated. ???Operations like exponents, square roots, sines, etc???? |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | Float | The result of the expression as a float number. |
 </details>
 
 ***
@@ -174,6 +446,24 @@ The Blendshape Processing Pipeline is a special set of nodes that is used to car
 | Values | S | Blendshape List | The complete list of blendshape clip values on the model before processing. |
 | Blendshapes to Smooth | M/S | String | A semi-colon-delimitered list of blendshapes whose behavior will be smoothed. Smooths all blendshapes if left empty. If there is another Blendshape Smooth node earlier in the chain, only smoothing of blendshapes listed here are overwritten. |
 | Smooth Amount | M/S | Float | The interpolation point between the target value and the original value in percentages. 0 = target value, i.e. no smoothing; 1 = starting value, effectively disabling the blendshape. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Values | S | Blendshape List | The complete list of blendshape clip values on the model after processing. |
+</details>
+
+## Set Mesh Blendshape
+<details>
+<summary>Copy the blendshape value of a blendshape clip to a mesh blendshape on the model. Can only target mesh blendshapes on the model. If multiple mesh blendshapes with the same name exist on the model, all will be targeted.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Values | S | Blendshape List | The complete list of blendshape clip values on the model before processing. |
+| Source Blendshape | M/S | String | The name of the blendshape clip whose value should be copied to the Target Mesh Blendshape. |
+| Target Mesh Blendshape | M/S | String | The name of the mesh blendshape whose value will be set to the blendshape value of Source Blendshape. |
 
 **Output Values:**
 | Name | Method | Type | Description |
