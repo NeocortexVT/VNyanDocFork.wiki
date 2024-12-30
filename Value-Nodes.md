@@ -4,7 +4,6 @@ Value and Operation nodes are node that either extract values, perform math func
 Types of Value Nodes:
 - [[Type Conversion Nodes|Value-Nodes#type-conversion-nodes]]
 - [[Operation Nodes|Value-Nodes#operation-nodes]]
-- [[Miscellaneous Value Nodes|Value-Nodes#miscellaneous-value-nodes]]
 - [[Blendshape Processing Pipeline|Value-Nodes#blendshape-processing-pipeline]]
 
 ### Input and Output:
