@@ -22,11 +22,11 @@ Through the prop system, you can add simple texts linked to your model or the en
 You can load a website or local html file as a browser prop. This can be used to bring twitch chat or different overlays into your VNyan environment. Specify the URL at the bottom of the Browser Prop window. Browser interaction is not supported, so you will not be able to click or navigate within the website itself. Websites that require login or authentication do not work either.
 
 ### NDI Prop
-<!-- Currently bugged? Unsure how to use -->
+???Currently bugged? Unsure how to use???
 
 ### VMC Tracker Mapping
 VNyan allows VMC tracker mapping through the prop system.
-<!-- Not sure how this works --> 
+???Not sure how this works??? 
 
 ## Pendulum Chains
 VNyan features a Pendulum chain physics system. These can be used to create things like eye wobbles, flowy arm or rig movements, and more!
