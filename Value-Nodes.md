@@ -5,7 +5,7 @@ Value and Operation nodes are node that either extract values, perform math func
 - **M** - Manual input
 - **T** - Trigger output\*
 - **S** - Socket input/output
-<br />\*Value Nodes do not accept or send trigger signals, and so Value Nodes do not have Call or Listen sockets.
+<br />\*Value Nodes do not accept or send trigger signals, and so Value Nodes do not have Call or Listener sockets.
 
 For more details on node input and output, see [[Input and Output methods|Node-Graphs#input-and-output-methods]]
 
