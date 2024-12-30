@@ -239,6 +239,102 @@ Type conversion nodes convert the data type of a value. These nodes can be used 
 | Value | S | Float | The float value of the input parameter. |
 </details>
 
+## Text to Bool
+<details>
+<summary>Convert text or text field input to a boolean value. Can be used to manually input values into Value Input Sockets.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Text Value | M/S | String | The text to be converted to a boolean value. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | Bool | The input text as a boolean value. "1"/"true"/"True" = true; all other input = false???. |
+</details>
+
+## Text to Color
+<details>
+<summary>Convert an HTML color value to a color value. Accepts text or text field input. Can be used to manually input values into Value Input Sockets.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Text Value | M/S | String | The HTML color to be converted to a color value. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | Color | The input text as color value. |
+</details>
+
+## Text to Decimal
+<details>
+<summary>Convert text or text field input to a float value. Can be used to manually input values into Value Input Sockets.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Text Value | M/S | String | The text to be converted to a float value. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | Float | The input text as a float value. |
+</details>
+
+## Text to Number
+<details>
+<summary>Convert text or text field input to an integer value. Can be used to manually input values into Value Input Sockets.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Text Value | M/S | String | The text to be converted to an integer value. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | Int | The input text as an integer value. |
+</details>
+
+## Vector3 to Decimal
+<details>
+<summary>Split a three dimension vector into its three component values as floats.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | vector3 | The three dimensional vector whose component values will be extracted. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| X/Y/Z | S | Float | The respective component values of the input vector as float values. |
+</details>
+
+## Volume to Decimal
+<details>
+<summary>Read microphone input volume as a decimal value.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | vector3 | The three dimensional vector whose component values will be extracted. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| X/Y/Z | S | Float | The volume of the input audio as a float value. |
+</details>
+
 ***
 
 # Operation Nodes
@@ -399,8 +495,6 @@ Parameter values can easily be concatenated with each other or other text/decima
 | --- | --- | --- | --- |
 | Value | S | String | The substring extracted from Text Value at Index of length Length as a text value. |
 </details>
-
-
 
 ***
 
