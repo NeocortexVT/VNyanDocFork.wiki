@@ -2,10 +2,10 @@
 Value and Operation nodes are node that either extract values, perform math functions, or change the data type of values. For instance, the Bone to Vector3 node converts bone transformation data to vector values, and the Decimal to Text node converts a decimal value to text.
 
 Types of Value Nodes:
-[[Type Conversion Nodes|Value-Nodes#type-conversion-nodes]]
-[[Operation Nodes|Value-Nodes#operation-nodes]]
-[[Miscellaneous Value Nodes|Value-Nodes#miscellaneous-value-nodes]]
-[[Blendshape Processing Pipeline|Value-Nodes#blendshape-processing-pipeline]]
+- [[Type Conversion Nodes|Value-Nodes#type-conversion-nodes]]
+- [[Operation Nodes|Value-Nodes#operation-nodes]]
+- [[Miscellaneous Value Nodes|Value-Nodes#miscellaneous-value-nodes]]
+- [[Blendshape Processing Pipeline|Value-Nodes#blendshape-processing-pipeline]]
 
 ### Input and Output:
 - **M** - Manual input
