@@ -72,8 +72,12 @@ You can export your chain with the *Export Chain* button in that specific pendul
 ## Stretch Bones
 Stretch bones were added in VNyan 1.4.5.
 
+???
+
 ## Stickers
 Stickers were added in VNyan 1.4.6. 
+
+???
 
 ***
 
@@ -126,3 +130,5 @@ You will find the following options in the **Colliders etc** menu:
 
 ## Gestures
 Gestures were introduced in VNyan 1.4.4.
+
+???
