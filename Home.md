@@ -101,7 +101,9 @@ It integrates with several services such as Twitch, YouTube, Chaturbate, Pulsoid
 - [[Randomizer Nodes|Gateway-Nodes#randomizer-nodes]]
 - [[Other Nodes|Gateway-Nodes#other-nodes]]
 ### [[Value Nodes]]
-- Placeholder
+- [[Type Conversion Nodes|Value-Nodes#type-conversion-nodes]]
+- [[Operation Nodes|Value-Nodes#operation-nodes]]
+- [[Blendshape Processing Pipeline|Value-Nodes#blendshape-processing-pipeline]]
 ### [[Parameters]]
 - [[Parameter Types|Parameters#parameters-types]]
 - [[Data Types|Parameters#data-types]]
