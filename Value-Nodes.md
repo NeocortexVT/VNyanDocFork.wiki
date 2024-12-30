@@ -1,6 +1,14 @@
 # Value and Operation Nodes
 Value and Operation nodes are node that either extract values, perform math functions, or change the data type of values. For instance, the Bone to Vector3 node converts bone transformation data to vector values, and the Decimal to Text node converts a decimal value to text.
 
+### Input and Output:
+- **M** - Manual input
+- **T** - Trigger output\*
+- **S** - Socket input/output
+<br />\*Value Nodes do not accept or send trigger signals, and so Value Nodes do not have Call or Listen sockets.
+
+For more details on node input and output, see [[Input and Output methods|Node-Graphs#input-and-output-methods]]
+
 ## Array Value
 <details>
 <summary>Retrieve the value at a specified index of a numerical array.</summary>
