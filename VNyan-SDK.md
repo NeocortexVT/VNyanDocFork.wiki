@@ -303,6 +303,7 @@ Lightmap textures:
 | Ambient Intensity | Float | ??? |
 
 ## Other Whitelisted Components
+??? VNyan doesn't have a whitelist, right?
 - uWindowCapture
 - Cinemachine
 - Embedded Browser
