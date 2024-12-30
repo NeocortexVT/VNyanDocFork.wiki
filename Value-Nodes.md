@@ -311,9 +311,96 @@ Operation nodes perform some kind of operation on the provided data, like manipu
 | Value | S | Float | The result of the expression as a float number. |
 </details>
 
-***
+## TArray Value
+<details>
+<summary>Retrieve the value at a specified index of a text array.</summary>
+<br /><br />
 
-# Miscellaneous Value Nodes
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Text Array Name | M/S | String | The name of the text array to retrieve a value from. |
+| Index | M/S | Int | The index whose value will be retrieved. If the index exceeds the array length, the node will not output a value.??? |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | String | The text value found at the provided index of the specified text array. |
+</details>
+
+## Text Concat
+<details>
+<summary>Combine two strings into one (see notes).</summary>
+<br /><br >
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Text Value | M/S | String | The text value onto which Concat Text will be concatenated. |
+| Concat Text | M/S | String | The text value that will be concatenated onto the end of Text Value. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | String | The text value that is the combination of the input text values. |
+
+**Note**
+Parameter values can easily be concatenated with each other or other text/decimal values in all input fields without using this node, by using the right syntax. For example, if param1 = "Text" and param2 = " text", then typing *<param1>text<param2>* into an input field will result in the input "Texttext text". See [[Parameters|parameters]] for more information.
+</details>
+
+## Text Length
+<details>
+<summary>Measure the number of characters of an input string.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Text Value | M/S | String | The text value whose length will be measures. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | Int | The number of characters in the input string. |
+</details>
+
+## Text Replace
+<details>
+<summary>Replace all instances of a substring with another string in text input.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Text Value | M/S | String | The full string in which the specified Old Value will be searched for and replaced with New Value. |
+| Old Value | M/S | String | The substring of which all instances will be replaced with New Value. |
+| New Value | M/S | String | The substring that will replace all instances of Old Value found within Text Value. If left empty, all instances of Old Value will be removed without replacement. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | String | The full string where all instances of Old Value have been replaces with New Value. |
+</details>
+
+## Text Substring
+<details>
+<summary>Extract a substring of a given length at a given location from a larger string.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Text Value | M/S | String | The full string from which the substring will be extracted. |
+| Index | M/S | Int | The index of the start of the substring inside Text Value. 0-indexed. |
+| Length | M/S | Int | The length of the substring to be extracted. For example, if Length = 3, a substring of three characters will be extracted, starting with the character at Index. If Length = 0/empty, then all characters including and after Index will be extracted. If Index + Length exceeds the Text Value length, only as many characters as are available until the end of Text Value are output. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Value | S | String | The substring extracted from Text Value at Index of length Length as a text value. |
+</details>
+
+
 
 ***
 
