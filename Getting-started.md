@@ -14,7 +14,7 @@ If you experience lag with VNyan, you can start it in GPU Priority mode. There i
 
 Alternatively, you can create a shortcut for VNyan.exe that automatically opens VNyan in GPU Priority Mode. After creating a shortcut, right-click and open `Properties`, then add `-gpu` at the end of the Target line (the top field). Make sure to also set VNyan to run with Admin privileges.
 
-<!--"Note that due to how Windows admin mode works, the Hotkey node will not be able to read keyboard inputs when VNyan is out of focus. You will still be able to use Websocket triggers and those can be set up in place of hotkeys." IS THIS TRUE? IT WORKS FINE ON MY PC-->
+Note that due to how Windows admin mode works, the Hotkey node will not be able to read keyboard inputs when VNyan is out of focus. You will still be able to use Websocket triggers and those can be set up in place of hotkeys." ???Is this true? It works fine on my PC???
 
 ## Updating VNyan
 If VNyan is installed through the Itch App, to update, simply open the Itch App, navigate to [the VNyan page](https://suvidriel.itch.io/vnyan), and press Update in the lower right corner. Make sure that the itch.io app updates VNyan into the same installation folder as the old version, rather than into a newly created folder. 
