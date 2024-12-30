@@ -24,6 +24,7 @@ For more details on node input and output, see [[Input and Output methods|Node-G
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Value | S | Float | The decimal value found at the provided index of the specified array. |
+</details>
 
 ***
 
