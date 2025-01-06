@@ -7,6 +7,8 @@ Its easy-to-use Node Graph interface allows you to design anything from simple c
 
 *This wiki was last updated on 06 Jan 2025*
 
+***
+
 ## [[Getting Started|Getting Started]]
 Everything you need to know to get VNyan up and running!
 
