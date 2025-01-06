@@ -3,7 +3,7 @@ VNyan's general settings can be found under `Menu > Settings` in the top right o
 ## [[Tracking Layers|Tracking Layers]]
 VNyan has many layers of animation that are blended and added to your model. From the initial base layer, there are separate layers for each type of tracking (Web Camera, ARKit, Leap Motion, and four VMC layers), the pose system, the animation system, the PoseLayer (used by the Expressive Body Tilt and other plugins), and the Additive Bone Rotation nodes. 
 
-Unless otherwise specified, you should assume that all tracking layers are blended after the base layer. Some exceptions to this are the PoseLayer which applies between tracking and the Additive Bone Rotation nodes, and the Pose and Animation systems which can be set to apply the Leap Motion tracking afterwards.
+Unless otherwise specified, you should assume that all tracking layers are blended after the base layer. Some exceptions to this are the PoseLayer, which is applied between tracking and the Additive Bone Rotation nodes, as well as the Pose and Animation systems, which can be configured so that Leap Motion tracking is applied afterwards.
 
 Available tracking layers:
 
@@ -27,7 +27,7 @@ Available Tracking Effects:
 ***
 
 ## [[Graphics|Graphics]]
-Various settings for VNyan display and performance
+Various settings to configure how VNyan is displayed and how it interacts with other graphical software.
 
 Graphics settings options:
 - [[Window Size|Graphics#window-size]]
@@ -40,7 +40,7 @@ Graphics settings options:
 ***
 
 ## [[Audio|Audio]]
-Volume sliders for the program as a whole, the built-in Bonk effect, and the built-in Confetti effect.
+Settings for AudioLink and Lip Sync in VNyan, as well as volume sliders for the program as a whole, the built-in Bonk effect, and the built-in Confetti effect.
 
 Audio settings options:
 - [[AudioLink Input|Audio#audiolink-input]]
@@ -65,5 +65,7 @@ Integration options:
 - [[Twitch|Integrations#twitch]]
 - [[Youtube|Integrations#youtube]]; Alternatively, you can use a Video ID. This ID can also be found from the URL: `https://www.youtube.com/watch?v=video_id_is_here`.
 - [[Kick|Integrations#kick]]
+- [[Tiltify|Integrations#tiltify]]
 - [[Chaturbate|Integrations#chaturbate]]
 - [[Lovense|Integrations#lovense]]
+- [[Fansly|Integrations#fansly]]
