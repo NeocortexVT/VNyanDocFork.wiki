@@ -12,7 +12,11 @@ This window lets you configure tracking through your system's webcam. Select you
 
 <details>
 
-<summary>**Click here for a detailed overview of adjustable tracking settings.**</summary>
+<summary>
+
+**Click here for a detailed overview of adjustable tracking settings.**
+
+</summary>
 
 | Setting Name | Description |
 | --- | --- |
