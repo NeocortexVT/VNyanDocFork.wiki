@@ -19,6 +19,7 @@ Everything you need to know to get VNyan up and running!
 ### [[Updating VNyan|Getting-started#updating-vnyan]]
 ### [[File System|Getting-started#file-system]]
 - [[Automatic Backups|Getting-started#automatic-backups]]
+### [[Profiles and Portable mode|Getting-started#profiles-and-portable-mode]]
 
 ***
 
