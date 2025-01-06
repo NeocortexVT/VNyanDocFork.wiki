@@ -5,10 +5,10 @@ Unless otherwise specified, you should assume that all tracking layers are blend
 ***
 
 ## Base Layer
-In the Base Layer window, you can apply a default Arm Angle onto the base layer of your model to position your arms out of T-Pose. You can also apply a Root Rotation, which will turn the root of your model if you need to adjust your model's default angle. Arm tracking during vsf-animations can also be toggled here.
+In the Base Layer window, you can apply a default Arm Angle onto the base layer of your model to position your arms out of T-Pose when no arm-tracking is used. You can also apply a Root Rotation, which will adjust your model's default angle if it is not facing in the desired direction. The Base Layer window also contains the toggle to enable or disable arm tracking during vsf-animations.
 
 ## Web Camera Tracking
-This window lets you configure tracking through your system's webcam. Select your camera device to turn tracking on. You can change the camera settings in case a different mode works better for you. These settings are provided from your device itself, so you will only have what is available to your device.
+he Web Camera Tracking window contains the configuration options for tracking through your system's webcam. Select your camera device to turn tracking on. You can change the camera settings in case a different mode works better for you. These settings are provided from your device itself, so you will only have what is available to your device. Running `VNyanCapture.exe`, you can find your device's recommended settings, and see if there are any issues when VNyan is trying to access your webcam. `VNyanCapture.exe` can be found in your VNyan install folder, under `\VNyan_Data\StreamingAssets\Mediapipe\`.
 
 <details>
 
@@ -43,9 +43,9 @@ This window lets you configure tracking through your system's webcam. Select you
 
 </details>
 
-**VNyan supports ARKit blendshape and head tracking using your Web Camera.** Using this feature for expression tracking requires that your avatar has all 52 ARKit blendshape clips. Note that *tongueOut* and *cheekPuff* blendshapes are currently not supported this way.
+**VNyan supports ARKit blendshape and head tracking using your Web Camera.** Using this feature for expression tracking requires that your avatar has all 52 ARKit blendshape clips???. Note that *tongueOut* and *cheekPuff* blendshapes are currently not supported this way.
 
-Under Blendshape Adjustment you can modify the weights and transformation curves of ARKit blendshapes as read by your webcam. Transformation curves can be adjusted by dragging the purple squares around. Right-clicking adds or removes adjustable points on the curve. **Note that these values do not affect the ARKit tracking described below.**
+Under Blendshape Adjustment you can modify the weights and transformation curves of tracking values to blendshape values for tracking blendshapes. Transformation curves can be adjusted by dragging the purple squares around. Right-clicking adds or removes adjustable points on the curve. **Note that these values do not affect the ARKit tracking described below.**
 
 Eye movements and blinks can be calibrated under Calibrate Eyes and Blinks. A window will pop up instructing you to look in specific directions before pressing a key to continue. Note that in order to cancel out of the calibration, you will have to close VNyan.
 
