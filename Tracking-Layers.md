@@ -10,9 +10,11 @@ In the Base Layer window, you can apply a default Arm Angle onto the base layer 
 ## Web Camera Tracking
 he Web Camera Tracking window contains the configuration options for tracking through your system's webcam. Select your camera device to turn tracking on. You can change the camera settings in case a different mode works better for you. These settings are provided from your device itself, so you will only have what is available to your device. Running `VNyanCapture.exe`, you can find your device's recommended settings, and see if there are any issues when VNyan is trying to access your webcam. `VNyanCapture.exe` can be found in your VNyan install folder, under `\VNyan_Data\StreamingAssets\Mediapipe\`.
 
+**VNyan supports ARKit blendshape and head tracking using your Web Camera.** Using this feature for expression tracking requires that your avatar has all 52 ARKit blendshape clips???. Note that *tongueOut* and *cheekPuff* blendshapes are currently not supported this way.
+
 <details>
 
-<summary><b>Click here for a detailed overview of adjustable tracking settings.</b></summary>
+<summary><i>Click here for a detailed overview of adjustable tracking settings.</i></summary>
 
 | Setting Name | Description |
 | --- | --- |
@@ -43,19 +45,17 @@ he Web Camera Tracking window contains the configuration options for tracking th
 
 </details>
 
-**VNyan supports ARKit blendshape and head tracking using your Web Camera.** Using this feature for expression tracking requires that your avatar has all 52 ARKit blendshape clips???. Note that *tongueOut* and *cheekPuff* blendshapes are currently not supported this way.
-
-Under Blendshape Adjustment you can modify the weights and transformation curves of tracking values to blendshape values for tracking blendshapes. Transformation curves can be adjusted by dragging the purple squares around. Right-clicking adds or removes adjustable points on the curve. **Note that these values do not affect the ARKit tracking described below.**
+Under Blendshape Adjustments you can modify the weights and transformation curves of tracking values to blendshape values for tracking blendshapes. Transformation curves can be adjusted by dragging the purple squares around. Right-clicking adds or removes adjustable points on the curve. **Note that these values do not affect the ARKit tracking described below.**
 
 Eye movements and blinks can be calibrated under Calibrate Eyes and Blinks. A window will pop up instructing you to look in specific directions before pressing a key to continue. Note that in order to cancel out of the calibration, you will have to close VNyan.
 
 
 ## ARKit Tracking
-VNyan supports ARKit blendshape and head tracking from most popular phone trackers, such as VTube Studio, MeowFace or iFacialMocap. Using this feature for expression tracking requires that your avatar has the 52 ARKit blendshape clips. Select your tracking method and enter the IP address of your device found within your tracking app. Tracking will start as soon as it is found by VNyan. Connection status is indicated by the coloured dot, which will show red when it is unavailable and green when connected successfully. Make sure to configure your firewall to give VNyan access to the internet.
+VNyan supports ARKit blendshape and head tracking from most popular phone trackers, such as VTube Studio, MeowFace or iFacialMocap. Using this feature for expression tracking requires that your avatar has the 52 ARKit blendshape clips. Select your tracking app and enter the IP address of your device found within the tracking app. Tracking will start as soon as it is found by VNyan. Connection status is indicated by the coloured dot, which will show red when it is unavailable and green when connected successfully. Make sure that your PC and phone are on the same network and to configure your firewall to give VNyan access to the internet.
 
 <details>
 
-<summary>Click here for a detailed overview of adjustable tracking settings.</summary>
+<summary><i>Click here for a detailed overview of adjustable tracking settings.</i></summary>
 
 | Setting Name | Description |
 | --- | --- |
@@ -82,20 +82,18 @@ VNyan supports ARKit blendshape and head tracking from most popular phone tracke
 
 </details>
 
-Under Blendshape Adjustment you can modify the weights and transformation curves of ARKit blendshapes as read by your ARKit tracking software. Transformation curves can be adjusted by dragging the purple squares around. Right-clicking adds or removes adjustable points on the curve. **Note that these values do not affect the ARKit webcam tracking described above.**
+Under Blendshape Adjustments you can modify the weights and transformation curves of tracking values to blendshape values for tracking blendshapes. Transformation curves can be adjusted by dragging the purple squares around. Right-clicking adds or removes adjustable points on the curve. **Note that these values do not affect the ARKit webcam tracking described above.**
 
 Eye movements and blinks can be calibrated under Calibrate Eyes and Blinks. A window will pop up instructing you to look in specific directions before pressing a key to continue. Note that in order to cancel out of the calibration, you will have to close VNyan.
 
 ## Leap Motion Tracking
 VNyan supports hand and arm tracking through Leap Motion. Make sure you have the latest firmware for your device as VNyan requires at least the Gemini version of the Leap Motion Service.
 
-For the best results with Leap Motion, it's recommended that you turn on the Arm Angle Setting to have your arms fall to the sides when tracking is lost - even when using Arm Sway.
-- Hand Speed sliders apply a smoothing transition between when tracking is lost and found.
-- Mirror Hands reverses the tracking between your left and right arms. Note that this will not be reflected in the Leap Motion nodes nor the builtin hand gesture parameters.
+For the best results with Leap Motion, it is recommended that you turn on the Arm Angle Setting to have your arms fall to the sides when tracking is lost - even when using Arm Sway. For certain configurations of Leap Motion, device orientation may have to be inverted through the Leap Motion UI.
 
 <details>
 
-<summary>Click here for a detailed overview of adjustable Leap Motion settings.</summary>
+<summary><i>Click here for a detailed overview of adjustable Leap Motion settings.</i></summary>
 
 | Setting Name | Description |
 | --- | --- |
@@ -115,9 +113,9 @@ For the best results with Leap Motion, it's recommended that you turn on the Arm
 
 ## VMC Layers
 
-# May need updating/expansion!
+???May need updating/expansion???
 
-Virtual Motion Capture-protocol is supoorted in VNyan. You can use up to four simultaneous VMC layers that you can use to bring in tracking from external sources.
+VNyan can receive tracking data from external software over the VMC protocol. VNyan supports up to four simultaneous VMC layers.
 
 ### VMC Tracker Mapping
 Allows you to bind tracker names received through VMC-protocol to 32 different VNyan Tracker slots. The tracker slots can then be used with Props.
