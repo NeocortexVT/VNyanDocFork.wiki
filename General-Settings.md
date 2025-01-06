@@ -59,7 +59,7 @@ Audio settings options:
 ***
 
 ## [[Integrations|Integrations]]
-Settings for the various service integrations available for VNyan. To connect to these services, you will first need to click the corresponding login buttons in the top left of VNyan's UI.
+Settings for the various service integrations available for VNyan. To connect to Twitch, Pulsoid and Tiltify, you will first need to click the corresponding login buttons in the top left of VNyan's UI when the top menu is visible. For the other services, login details must be specified in their respective settings menus before pressing the login button.
 
 Integration options:
 - [[Twitch|Integrations#twitch]]
