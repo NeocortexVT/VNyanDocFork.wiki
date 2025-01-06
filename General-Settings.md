@@ -69,3 +69,6 @@ Integration options:
 - [[Chaturbate|Integrations#chaturbate]]
 - [[Lovense|Integrations#lovense]]
 - [[Fansly|Integrations#fansly]]
+
+**Known Issues:**
+For Twtich, Pulsoid and Tiltify, when the login button is clicked, a login page will open, prompting the user to log in. If this page is closed too soon after it is opened, the handler for these services will crash, and these pages cannot be re-opened until VNyan is restarted.
