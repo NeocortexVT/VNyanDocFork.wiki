@@ -23,7 +23,7 @@ Everything you need to know to get VNyan up and running!
 ***
 
 ## [[General Settings|General Settings]]
-All the different options to configure VNyan, as well as integrated services.
+All the different options to configure VNyan and integrated services.
 
 ### [[Tracking Layers|Tracking Layers]]
 - [[Base Layer|Tracking-Layers#base-layer]]
