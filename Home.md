@@ -8,6 +8,8 @@ Its easy-to-use Node Graph interface allows you to design anything from simple c
 *This wiki was last updated on 06 Jan 2025*
 
 ## [[Getting Started|Getting Started]]
+Everything you need to know to get VNyan up and running!
+
 ### [[Installation|Getting-started#installation]]
 ### [[Running VNyan|Getting-started#running-vnyan]]
 - [[Running VNyan Normally|Getting-started#running-vnyan-normally]]
@@ -19,6 +21,7 @@ Its easy-to-use Node Graph interface allows you to design anything from simple c
 ***
 
 ## [[General Settings|General Settings]]
+All the different options to configure VNyan, as well as integrated services.
 
 ### [[Tracking Layers|Tracking Layers]]
 - [[Base Layer|Tracking-Layers#base-layer]]
@@ -59,6 +62,8 @@ Its easy-to-use Node Graph interface allows you to design anything from simple c
 ***
 
 ## [[Features|Features]]
+More advanced features and settings that help you make VNyan bring your model to life.
+
 ### [[Model Enhancements|Features#model-enhancements]]
 - [[Props|Features#props]]
 - [[Pendulum Chains|Features#pendulum-chains]]
@@ -71,6 +76,7 @@ Its easy-to-use Node Graph interface allows you to design anything from simple c
 ***
 
 ## [[Nodes & Graphs|Node Graphs]]
+An overview of VNyan's Node Graph system, how it works, details on all of the nodes, and more information on how to use VNyan's internal parameters.
 ### [[Callback Nodes]]
 - [[Local Callbacks|Callback-Nodes#local-callbacks]]
 - [[Twitch Callbacks|Callback-Nodes#twitch-callbacks]]
@@ -114,6 +120,7 @@ Its easy-to-use Node Graph interface allows you to design anything from simple c
 
 ***
 ## [[VNyan SDK]]
+Instructions and possibilities when creating models, worlds, props and more for VNyan!
 ### [[Converting Custom Assets for VNyan|VNyan-SDK#Converting-Custom-Assets-for-VNyan]]
 ### [[VNyan Components|VNyan-SDK#VNyan-Components]]
 ### [[Other Whitelisted Components|VNyan-SDK#Other-Whitelisted-Components]]
@@ -121,6 +128,7 @@ Its easy-to-use Node Graph interface allows you to design anything from simple c
 
 ***
 ## [[Plugins]]
+Information that will get you started with making your own plugins for VNyan for custom behavior. (WIP)
 ### [[Creating Plugins|Plugins#Plugins#creating-plugins-or-mods]]
 ### [[VNyan Plugin Interface]]
 ### [[Example Plugin|Plugins#example-plugin]]
