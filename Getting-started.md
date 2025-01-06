@@ -14,7 +14,7 @@ If you experience lag with VNyan, you can run it in GPU Priority mode. There is 
 
 Alternatively, you can create a shortcut for VNyan.exe that automatically opens VNyan in GPU Priority Mode. After creating a shortcut, right-click the shortcut and open `Properties`, then add `-gpu` at the end of the Target line (the top field; include a space before `-gpu`). Make sure to also set VNyan to run with Administrator privileges.
 
-**Note:**
+**Note:**<br />
 If other programs like OBS are running in Administrator mode when VNyan is not, then hotkeys in VNyan may not register as intended when VNyan is not the active window. It is recommended to run VNyan in Administrator mode when other software is also running in Administrator mode.
 
 ## Updating VNyan
