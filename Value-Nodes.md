@@ -626,7 +626,7 @@ The Blendshape Processing Pipeline is a special set of nodes that is used to car
 | --- | --- | --- | --- |
 | Values | S | Blendshape List | The complete list of blendshape clip values on the model before processing. |
 | Blendshapes to Smooth | M/S | String | A semi-colon-delimitered list of blendshapes whose behavior will be smoothed. Smooths all blendshapes if left empty. If there is another Blendshape Smooth node earlier in the chain, only smoothing of blendshapes listed here are overwritten. |
-| Smooth Amount | M/S | Float | The interpolation point between the target value and the original value in percentages, reevaluated each frame. 0 = target value, i.e. no smoothing; 1 = starting value, effectively disabling the blendshape. |
+| Smooth Amount | M/S | Float | Apply blendshape smoothing through linear interpolation. Each frame, the blendshape value is set to the interpolated value at the specified percentage between the final target value and the value in the previous frame. 0 = interpolated value matches target value, i.e. no smoothing; 1 = interpolated value matches previous value, effectively disabling the blendshape. |
 
 **Output Values:**
 | Name | Method | Type | Description |
