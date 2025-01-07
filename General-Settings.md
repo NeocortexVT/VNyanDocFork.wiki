@@ -17,7 +17,7 @@ Available tracking layers:
 
 ## [[Tracking Effects|Tracking Effects]]
 
-Tracking Effects are special movement effects added to your model to make it look more alive. VNyan's animation nodes contain options to temporarily disable these effects where they conflict or clash with the animation.
+Tracking Effects are special movement effects added to your model to make it look more alive. VNyan's [[animation nodes|Action-Nodes#animations]] contain options to temporarily disable these effects where they conflict or clash with the animation.
 
 Available Tracking Effects:
 - [[Expressive Body Tilt|Tracking-Effects#expressive-body-tilt]]
