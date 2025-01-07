@@ -135,7 +135,7 @@ You can set up VNyan such that different body parts are tracked through differen
 </details>
 
 ### VMC Tracker Mapping
-This menu allows you to set up prop trackers. Through the [[Props menu|ascasc]], a prop's transformations can be linked to those of the mapped tracker. To map a tracker, open the VMC Tracker Mapping menu, select the VNyan Tracker slot, and specify the tracker serial number or name. In the [[Props menu|ascasc]], a prop's Linked Bone can then be set to the Tracker slot, and the prop will then follow the tracker position.
+This menu allows you to set up prop trackers. Through the [[Props menu|Features#props]], a prop's transformations can be linked to those of the mapped tracker. To map a tracker, open the VMC Tracker Mapping menu, select the VNyan Tracker slot, and specify the tracker serial number or name. In the [[Props menu|Features#props]], a prop's Linked Bone can then be set to the Tracker slot, and the prop will then follow the tracker position.
 
 To use this feature, your tracker needs to be able to send Tracker transforms through VMC-protocol. The VMC-addresses used are:
 - `/VMC/Ext/Tra/Pos`
