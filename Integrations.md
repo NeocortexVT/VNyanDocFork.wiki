@@ -7,8 +7,8 @@ In this menu you can configure whether you want emotes used in chat to drop in y
 
 You can also use the interface to create Channel Point Redeems right within VNyan. Creating your redeems in VNyan gives you more control over them within VNyan. 
 
-### Youtube
-To use the Youtube integration, you will need to specify the Channel ID (or your current live video's ID), *after* which you can connect your YouTube by clicking the login button in the top left of the VNyan app. The Channel ID is a cryptic looking number you can find in the URL of your YouTube channel. For example, `https://www.youtube.com/channel/channel_id_is_here`. **USING CHANNEL ID IS CURRENTLY UNAVAILABLE.**
+### YouTube
+To use the YouTube integration, you will need to specify the Channel ID (or your current live video's ID), *after* which you can connect your YouTube by clicking the login button in the top left of the VNyan app. The Channel ID is a cryptic looking number you can find in the URL of your YouTube channel. For example, `https://www.youtube.com/channel/channel_id_is_here`. **USING CHANNEL ID IS CURRENTLY UNAVAILABLE.**
 
 Alternatively, you can use a Video ID. This ID can also be found from the URL: `https://www.youtube.com/watch?v=video_id_is_here`.
 
