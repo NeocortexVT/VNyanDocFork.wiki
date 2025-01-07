@@ -128,19 +128,18 @@ You can set up VNyan such that different body parts are tracked through differen
 | Setting Name | Description |
 | --- | --- |
 | Track <bone> | Adjust how much the specific VMC tracker contributes to specific bone movements. |
-| Smoothing | The amount of smoothing applied to the bone movement. |
+| Smoothing | Apply bone movement smoothing through linear interpolation. Each frame, the bone position is set to the interpolated position at the specified percentage between the final target position and the position in the previous frame. 0 = interpolated position matches target position, i.e. no smoothing; 1 = interpolated position matches previous position, effectively freezing the bone in place. |
 | Blendshape Tracking | Indicate whether Blendshape tracking values received from the specific VMC tracker should be applied to the model. |
 | Clear on Timeout | ??? |
 
 </details>
 
 ### VMC Tracker Mapping
-VMC Tracker mapping can be used to create prop trackers
-Allows you to bind tracker names received through VMC-protocol to 32 different VNyan Tracker slots. The tracker slots can then be used with Props.
+This menu allows you to set up prop trackers. Through the [[Props menu|ascasc]], a prop's transformations can be linked to those of the mapped tracker. To map a tracker, open the VMC Tracker Mapping menu, select the VNyan Tracker slot, and specify the tracker serial number or name. In the [[Props menu|ascasc]], a prop's Linked Bone can then be set to the Tracker slot, and the prop will then follow the tracker position.
 
-To use this feature your tracker needs to be able to send Tracker transforms through VMC-protocol. The VMC-addresses used are:
+To use this feature, your tracker needs to be able to send Tracker transforms through VMC-protocol. The VMC-addresses used are:
 - `/VMC/Ext/Tra/Pos`
 - `/VMC/Ext/Con/Pos`
 - `/VMC/Ext/Hmd/Pos`
 
-To see a list of your tracker names, load up your avatar and connect VMC-tracking. Then open the Monitor-window and scroll to the bottom to find the VMC Tracker list.
+You can find a list of all available tracker names in the Monitor-window, at the bottom under Received VMC Trackers, once your model is loaded in and VNyan is connected to VNC tracking.
