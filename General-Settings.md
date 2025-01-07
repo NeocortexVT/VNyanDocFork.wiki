@@ -5,6 +5,8 @@ VNyan has many layers of animation that are blended and added to your model. Fro
 
 Unless otherwise specified, you should assume that all tracking layers are blended after the base layer. Some exceptions to this are the PoseLayer, which is applied between tracking and the Additive Bone Rotation nodes, as well as the Pose and Animation systems, which can be configured so that Leap Motion tracking is applied afterwards.
 
+Different tracking methods can be mixed to achieve the desired tracking result. However, tracking is applied in order, and tracking values from later tracking layers will overwrite those from earlier layers if applied. **The order, from first to last, that tracking layers are applied is: SteamVR > VMC 1 > VMC 2 > VMC 3 > VMC 4 > ARKit > Web Camera > Leap Motion**. If, for example, you want to use VMC tracking for body movements and iPhone ARKit tracking for facial expressions, then the `Apply` values for body parts under ARKit Tracking should be disabled.
+
 Available tracking layers:
 
 - [[Base Layer|Tracking-Layers#base-layer]]
