@@ -1,6 +1,8 @@
 VNyan has many layers of animation that are blended and added to your model. From the initial base layer, there are separate layers for each type of tracking (Web Camera, ARKit, Leap Motion, and four VMC layers), the pose system, the animation system, the PoseLayer (used by the Expressive Body Tilt and other plugins), and the Additive Bone Rotation nodes. 
 
-Unless otherwise specified, you should assume that all tracking layers are blended after the base layer. Some exceptions to this are the PoseLayer which applies between tracking and the Additive Bone Rotation nodes, and the Pose and Animation systems which can be set to apply the Leap Motion tracking afterwards.
+Unless otherwise specified, you should assume that all tracking layers are blended after the base layer. Some exceptions to this are the PoseLayer which applies between tracking and the Additive Bone Rotation nodes, and the Pose and Animation systems which can be set to apply the Leap Motion tracking afterwards. 
+
+Different tracking methods can be mixed to achieve the desired tracking result. However, tracking is applied in order, and tracking values from later tracking layers will overwrite those from earlier layers if applied. **The order, from first to last, that tracking layers are applied is: SteamVR > VMC 1 > VMC 2 > VMC 3 > VMC 4 > ARKit > Web Camera > Leap Motion**. If, for example, you want to use VMC tracking for body movements and iPhone ARKit tracking for facial expressions, then the `Apply` values for body parts under ARKit Tracking should be disabled.
 
 ***
 
@@ -51,7 +53,7 @@ Eye movements and blinks can be calibrated under Calibrate Eyes and Blinks. A wi
 
 
 ## ARKit Tracking
-VNyan supports ARKit blendshape and head tracking from most popular phone trackers, such as VTube Studio, MeowFace or iFacialMocap. Using this feature for expression tracking requires that your avatar has the 52 ARKit blendshape clips. Select your tracking app and enter the IP address of your device found within the tracking app. Tracking will start as soon as it is found by VNyan. Connection status is indicated by the coloured dot, which will show red when it is unavailable and green when connected successfully. Make sure that your PC and phone are on the same network and to configure your firewall to give VNyan access to the internet.
+VNyan supports ARKit blendshape and head tracking from most popular phone trackers, such as VTube Studio, MeowFace or iFacialMocap. Using this feature for expression tracking requires that your avatar has the 52 ARKit blendshape clips. Select your tracking app and enter the IP address of your device found within the tracking app. Tracking will start as soon as it is found by VNyan. Connection status is indicated by the coloured dot, which will show red when it is unavailable and green when connected successfully. Make sure that the computer and phone are on the same network and to configure the firewall to give VNyan access to the internet.
 
 <details>
 
@@ -115,9 +117,25 @@ For the best results with Leap Motion, it is recommended that you turn on the Ar
 
 ???May need updating/expansion???
 
-VNyan can receive tracking data from external software over the VMC protocol. VNyan supports up to four simultaneous VMC layers.
+VNyan can receive tracking data from external software over the VMC protocol. VNyan supports up to four simultaneous VMC layers. VMC trackers are set up by specifying a port that the VMC software sends to. The firewall may need to be configured to allow traffic through the specified port.
+
+You can set up VNyan such that different body parts are tracked through different softwares (e.g. hand tracking through SlimeVR and leg tracking through XR Animator). In this case, make sure that the `Track` sliders for different body parts are enabled and disabled accordingly, or tracking of earlier VMC layers will be overwritten by the later ones. Tracking from different VMC Receivers can be blended through a weighted average by mixing `Track` values.
+
+<details>
+
+<summary><i>Click here for a detailed overview of adjustable VMC Tracking settings.</i></summary>
+
+| Setting Name | Description |
+| --- | --- |
+| Track <bone> | Adjust how much the specific VMC tracker contributes to specific bone movements. |
+| Smoothing | The amount of smoothing applied to the bone movement. |
+| Blendshape Tracking | Indicate whether Blendshape tracking values received from the specific VMC tracker should be applied to the model. |
+| Clear on Timeout | ??? |
+
+</details>
 
 ### VMC Tracker Mapping
+VMC Tracker mapping can be used to create prop trackers
 Allows you to bind tracker names received through VMC-protocol to 32 different VNyan Tracker slots. The tracker slots can then be used with Props.
 
 To use this feature your tracker needs to be able to send Tracker transforms through VMC-protocol. The VMC-addresses used are:
