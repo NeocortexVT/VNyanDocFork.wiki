@@ -64,7 +64,7 @@ Can be enabled/disabled at the bottom left of the props window. Enabling *Transf
 </details>
 
 ### VMC Tracker Mapping
-It is possible to use VMC Trackers as prop trackers in VNyan. First, the VMC tracker you want to use as prop tracker must be mapped in the [[VMC Tracking Settings|General-Settings#VMC-tracking]], by clicking the VMC Tracker Mapping button, and map a tracker slot to a VMC tracker. Once the tracker slot has been mapped, you can link a prop to the tracker position by selecting the mapped tracker slot as the *Linked Bone* of the prop. Your prop will now track to the VMC tracker.
+It is possible to use VMC Trackers as prop trackers in VNyan. First, the VMC tracker you want to use as prop tracker must be mapped in the [[VMC Tracking Settings|General-Settings#VMC-layers]], by clicking the VMC Tracker Mapping button, and map a tracker slot to a VMC tracker. Once the tracker slot has been mapped, you can link a prop to the tracker position by selecting the mapped tracker slot as the *Linked Bone* of the prop. Your prop will now track to the VMC tracker.
 
 ## Pendulum Chains
 VNyan features a Pendulum chain physics system. These can be used to create things like eye wobbles, flowy arm or rig movements, and more!
