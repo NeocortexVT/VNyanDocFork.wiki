@@ -114,9 +114,6 @@ For the best results with Leap Motion, it is recommended that you turn on the Ar
 </details>
 
 ## VMC Layers
-
-???May need updating/expansion???
-
 VNyan can receive tracking data from external software over the VMC protocol. VNyan supports up to four simultaneous VMC layers. VMC trackers are set up by specifying a port that the VMC software sends to. The firewall may need to be configured to allow traffic through the specified port.
 
 You can set up VNyan such that different body parts are tracked through different softwares (e.g. hand tracking through SlimeVR and leg tracking through XR Animator). In this case, make sure that the `Track` sliders for different body parts are enabled and disabled accordingly, or tracking of earlier VMC layers will be overwritten by the later ones. Tracking from different VMC Receivers can be blended through a weighted average by mixing `Track` values.
