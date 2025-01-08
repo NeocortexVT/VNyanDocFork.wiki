@@ -28,25 +28,43 @@ You can load a website or local html file as a browser prop. This can be used to
 In order to add browser props, open the Props menu, and under Prop to Add in the bottom left select *Browser*. Click *Add Prop*, and a new browser prop will be created. This only needs to be done once per [[profile|Getting-started#profiles-and-portable-mode]] and the prop will be created automatically when starting up VNyan in subsequent sessions. You can then specify the specific URL in the input field at the bottom of the [[prop settings window|Features#prop-controls]]. 
 
 ### NDI Prop
-???Currently bugged? Unsure how to use???
+The Props system can be used to display NDI data in VNyan directly. This way, images sent via the NDI protocol can be linked to parts of your model or world. In order to load NDI sources as props, you first need to create an NDI prop. Open the Props menu, and under Prop to Add in the bottom left select *NDI*. Click *Add Prop*, and a new NDI prop will be created. This only needs to be done once per [[profile|Getting-started#profiles-and-portable-mode]] and the prop will be created automatically when starting up VNyan in subsequent sessions. You can then specify the specific NDI source in the input field at the bottom of the [[prop settings window|Features#prop-controls]].
 
 ### Prop Controls
 Once a prop has successfully been added, a button will appear in the list above the *Prop to Add* option. This will also add an entry for the prop in the [[Toggle Prop node|action-nodes#toggle-prop]], which will allow you to toggle the visibility of the prop through the node graph system. The red/green indicator on the button indicates whether the prop is currently hidden or in view respectively. Props are initially visible when added to VNyan the first time. Clicking the button opens a settings menu to the right that allows you to configure the placement of the prop.
 
 <details>
 <summary><i>Click here for a detailed overview of the configuration options for the prop</i></summary>
+
+**Prop Settings:**
 | Name | Description|
 | --- | --- |
 | Prop Name | The name of the prop. This is the name that will appear in the [Toggle Prop node](./action-nodes#toggle-prop). |
-| Linked Bone | The bone that the prop will
+| Linked Bone | The bone that the prop will be linked to. The prop will copy all transformations of the linked bone. Options are: <ul><li>Certain VRM Humanoid Bones</li><li>Your VNyan world</li><li>[VMC Trackers](./Features#vmc-tracker-mapping)</li><li>The camera</li><li>A specific avatar game object</li></ul> |
+| Linked Game Object | **This field is only visible when the Avatar GameObject option is selected in *Linked Bone*.** The name of the GameObject on your avatar the prop will be linked to. Click the magnifying glass button to select the GameObject from a list. |
+| Position X/Y/Z | Adjust the **local** position transform of the prop. |
+| Rotation X/Y/Z | Adjust the **local** rotation transform of the prop. |
+| Scale X/Y/Z | Adjust the **local** scale transform of the prop. |
+| Always face camera | Force the prop to always face the camera directly, regardless of the rotation of the *Linked Bone*. Does not override *Rotation X/Y/Z* adjustments. |
+| Spout2 Source | **This field is only visible when the prop is a Spout2 prop**. The name of the Spout2 source for the prop. |
+| Text | **This field is only visible when the prop is a Text prop**. The text that will be displayed as the prop. The Text value can be a text parameter by entering the parameter name between `<>`. The text prop text will change automatically with the text parameter value. |
+| Browser URL | **This field is only visible when the prop is a Browser prop**. The URL of the webpage that will be displayed as a prop. Can also be a local path to an HTML file. |
+| NDI Source | **This field is only visible when the prop is an NDI prop**. The name of the NDI source for the prop. |
 
-You can specify the desired text at the bottom of the text prop window. Text prop texts can also be linked to a text parameter by entering the parameter name between `<>` like so: *\<example-parameter\>*. The text prop text will change automatically with the text parameter value. 
+**Additional controls:**
+| Name | Description |
+| --- | --- |
+| Delete | Remove the selected prop from the currently active VNyan profile. Settings will be lost, and can only be recovered from a [[backup|General-Settings#file-system]]. Does not delete the prop file. |
+| Clone | Add a copy of the selected prop to the currently active VNyan profile. Copies over all settings. |
+| Show/Hide | Toggle the visibility of the selected prop. |
 
-Specify the URL at the bottom of the Browser Prop window. 
+**Transform Mode:**
+Can be enabled/disabled at the bottom left of the props window. Enabling *Transform Mode* shows a gizmo that will allow you to adjust the selected prop's position, rotation or scale by clicking and dragging the mouse. **Transformations made with the gizmo are translated to local space, and may not reflect the mouse movement directly. Commonly the left-to-right transforms are mirrored.**
+
+</details>
 
 ### VMC Tracker Mapping
-VNyan allows VMC tracker mapping through the prop system.
-???Not sure how this works??? 
+It is possible to use VMC Trackers as prop trackers in VNyan. First, the VMC tracker you want to use as prop tracker must be mapped in the [[VMC Tracking Settings|General-Settings#VMC-tracking]], by clicking the VMC Tracker Mapping button, and map a tracker slot to a VMC tracker. Once the tracker slot has been mapped, you can link a prop to the tracker position by selecting the mapped tracker slot as the *Linked Bone* of the prop. Your prop will now track to the VMC tracker.
 
 ## Pendulum Chains
 VNyan features a Pendulum chain physics system. These can be used to create things like eye wobbles, flowy arm or rig movements, and more!
