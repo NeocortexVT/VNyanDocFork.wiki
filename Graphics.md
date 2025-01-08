@@ -15,7 +15,7 @@ VNyan supports custom color themes for the UI. To start creating a custom theme,
 VNyan supports sending a clean and resource-light Spout2 feed that can be captured in other programs like OBS. Here you can configure the Spout2 name used by VNyan that other programs should listen for. We generally recommend using Spout2 for window capture, as this is less resource intensive than direct window capture in, for example, OBS.
 
 ### NDI Sender
-VNyan supports NDI (Network Device Interface), as well as tools or programs based on the NDI protocol (like MultiV). Enabling the Use NDI allows you to send NDI data to other programs. Incoming NDi data can be displayed using [[props|features#props]].
+VNyan supports NDI (Network Device Interface), as well as tools or programs based on the NDI protocol (like MultiV). Enabling *Use NDI* allows you to send NDI data to other programs. Incoming NDi data can be displayed using [[props|features#props]].
 
 ### Virtual Web Camera
 VNyan can be used as a web camera to be picked up by other Windows programs. You can mirror the video in the Virtual Web Camera, and load a background image that will be applied behind your model.
