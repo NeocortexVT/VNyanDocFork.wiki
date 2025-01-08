@@ -1,14 +1,16 @@
 # Model Enhancements
-Model enhancements are special features in VNyan that allow you to add objects and behaviors to your model from within VNyan. The menus for these features can be found in the list on the right of VNyan. Currently these include Props, Pendulums and Stretch Bones.
+Model enhancements are special features in VNyan that allow you to add objects and behaviors to your model from within VNyan. The menus for these features can be found in the list on the right of VNyan. Currently these include Props, Stickers, Pendulums and Stretch Bones.
 
 ## Props
-VNyan has a system for placing props on your model that you can access from the side menu. There are a few types of props you can add: *.png* images, *.gif* animated images, *vnyan props*, *Spout2* sources, Text props, browser sources, and NDI sources.
+VNyan has a system for placing props on your model that you can access from the side menu. There are a few types of props you can add: *vnyan props*, *.png* images, *.gif* animated images, *Spout2* sources, Text props, browser sources, and NDI sources.
 
-### VNyan Prop object
+### VNyan Prop objects
 Users can make custom props for VNyan in Unity using the [[VNyan SDK|VNyan-SDK]]. VNyan props can be recognized by their `.vnprop` extensions. 
-Props can have different animators such as Dynamic Bones, particle effects, custom shaders and more. See [[this tutorial|https://www.youtube.com/watch?v=xynbV7uSRTk]] for instructions on how to make custom props (as well as other objects for VNyan).
+VNyan Prop objects can be stored anywhere on your computer, but a dedicated location can be found in VNyan's installation folder, under `Item\Props`. This folder also contains a number of default props that are packaged with VNyan.
 
-VNyan Prop objects can be linked to different parameters to control or change them. These need to be set in Unity when creating the prop object. For example, you could link animations in the prop to different parameter values. In VNyan, setting or changing the specified parameter value would affect the prop.
+To load a prop object into VNyan, open the Props menu, and under Prop to Add in the bottom left select *Load from file*. Clicking *Add Prop* will open a dialogue box that allows you to navigate to and select the prop you wish to add. This only needs to be done once per [[profile|Getting-started#profiles-and-portable-mode]] and will be done automatically when starting up VNyan in subsequent sessions. 
+ 
+Prop Objects can have different animators such as Dynamic Bones, particle effects, custom shaders and more. See [[this tutorial|https://www.youtube.com/watch?v=xynbV7uSRTk]] for instructions on how to make custom props (as well as other objects for VNyan). VNyan Prop objects can be linked to different parameters to control or change them using the [[VNyan SDK's components|VNyan-SDK#components]]. These need to be set in Unity when creating the prop object. For example, you can link animations in the prop to different parameter values using the [[Link Anim Param compnent|asca]]. Setting or changing the specified parameter value in VNyan will then control the prop.
 
 ### Spout2 Prop
 You can load Spout2 sources as props, allowing you to bring in any source that can send Spout2. This could be other instances of VNyan, or a Live2D model from VTube Studio. Specify the specific Spout2 source in the input field at the bottom of the window.
@@ -23,6 +25,16 @@ You can load a website or local html file as a browser prop. This can be used to
 
 ### NDI Prop
 ???Currently bugged? Unsure how to use???
+
+### Prop Controls
+Once a prop has successfully been added, a button will appear in the list above the *Prop to Add* option. This will also add an entry for the prop in the [[Toggle Prop node|action-nodes#toggle-prop]], which will allow you to toggle the visibility of the prop through the node graph system. The red/green indicator on the button indicates whether the prop is currently hidden or in view respectively. Props are initially visible when added to VNyan the first time. Clicking the button opens a settings menu to the right that allows you to configure the placement of the prop.
+
+<details>
+<summary><i>Click here for a detailed overview of the configuration options for the prop</i></summary>
+| Name | Description|
+| --- | --- |
+| Prop Name | The name of the prop. This is the name that will appear in the [Toggle Prop node](./action-nodes#toggle-prop). |
+| Linked Bone | The bone that the prop will
 
 ### VMC Tracker Mapping
 VNyan allows VMC tracker mapping through the prop system.
