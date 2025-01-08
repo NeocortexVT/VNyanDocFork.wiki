@@ -8,20 +8,24 @@ VNyan has a system for placing props on your model that you can access from the 
 Users can make custom props for VNyan in Unity using the [[VNyan SDK|VNyan-SDK]]. VNyan props can be recognized by their `.vnprop` extensions. 
 VNyan Prop objects can be stored anywhere on your computer, but a dedicated location can be found in VNyan's installation folder, under `Item\Props`. This folder also contains a number of default props that are packaged with VNyan.
 
-To load a prop object into VNyan, open the Props menu, and under Prop to Add in the bottom left select *Load from file*. Clicking *Add Prop* will open a dialogue box that allows you to navigate to and select the prop you wish to add. This only needs to be done once per [[profile|Getting-started#profiles-and-portable-mode]] and will be done automatically when starting up VNyan in subsequent sessions. 
+To load a prop object into VNyan, open the Props menu, and under Prop to Add in the bottom left select *Load from file*. Clicking *Add Prop* will open a dialogue box that allows you to navigate to and select the prop you wish to add. This only needs to be done once per [[profile|Getting-started#profiles-and-portable-mode]] and will be done automatically when starting up VNyan in subsequent sessions. The *Load from file* options also allows you to load in *.png* images and *.gif* animated images as props (however, see [[Stickers|features#stickers]].
  
-Prop Objects can have different animators such as Dynamic Bones, particle effects, custom shaders and more. See [[this tutorial|https://www.youtube.com/watch?v=xynbV7uSRTk]] for instructions on how to make custom props (as well as other objects for VNyan). VNyan Prop objects can be linked to different parameters to control or change them using the [[VNyan SDK's components|VNyan-SDK#VNyan-components]]. These need to be set in Unity when creating the prop object. For example, you can link animations in the prop to different parameter values using the [[Anim Param Link component|VNyan-SDK#anim-param-link]]. Setting or changing the specified parameter value in VNyan will then control the prop.
+Prop Objects can have different animators such as Dynamic Bones, particle effects, custom shaders and more. See [[this tutorial|https://www.youtube.com/watch?v=xynbV7uSRTk]] for instructions on how to make custom props (as well as other objects for VNyan). VNyan Prop objects can be linked to different parameters to control or change them by adding [[VNyan SDK's components|VNyan-SDK#VNyan-components]] to them in Unity. For example, you can link animations in the prop to different parameter values using the [[Anim Param Link component|VNyan-SDK#anim-param-link]]. Setting or changing the specified parameter value in VNyan will then control the prop.
 
 ### Spout2 Prop
-You can load Spout2 sources as props, allowing you to bring in any source that can send Spout2. This could be other instances of VNyan, or a Live2D model from VTube Studio. Specify the specific Spout2 source in the input field at the bottom of the window.
+You can load Spout2 sources as props, allowing you to bring in any source that can send Spout2. This can be other instances of VNyan, or a Live2D model from VTube Studio. In order to load Spout2 sources as props, you first need to create a Spout2 prop. Open the Props menu, and under Prop to Add in the bottom left select *Spout2*. Click *Add Prop*, and a new Spout2 prop will be created. This only needs to be done once per [[profile|Getting-started#profiles-and-portable-mode]] and the prop will be created automatically when starting up VNyan in subsequent sessions. You can then specify the specific Spout2 source in the input field at the bottom of the [[prop settings window|Features#prop-controls]].
 
-You could also use the [Spout2 Plugin for OBS](https://github.com/Off-World-Live/obs-spout2-plugin) to send sources in OBS to VNyan. For example, you could add the FugiTech Reactive discord app by first bringing it into OBS, and then sending it to VNyan as a Spout2 prop.
+You can use the [Spout2 Plugin for OBS](https://github.com/Off-World-Live/obs-spout2-plugin) to send sources from OBS to VNyan. For example, you can add the FugiTech Reactive discord app to VNyan by first bringing it into OBS, and then sending it to VNyan as a Spout2 prop.
 
 ### Text Prop
-Through the prop system, you can add simple texts linked to your model or the environment. You can specify the desired text at the bottom of the text prop window. Text prop texts can also be linked to a text parameter by entering the parameter name between `<>` like so: *\<example-parameter\>*. The text prop text will change automatically with the text parameter value. The font of the text prop cannot be altered; if you wish to use a different font, you will need to create your own text VNyan prop in Unity using the [[VNyan DSK|VNyan-SDK]].
+Through the prop system, you can add simple texts linked to your model or the environment. In order to add text props, open the Props menu, and under Prop to Add in the bottom left select *Text*. Click *Add Prop*, and a new text prop will be created. This only needs to be done once per [[profile|Getting-started#profiles-and-portable-mode]] and the prop will be created automatically when starting up VNyan in subsequent sessions. You can then specify the specific text in the input field at the bottom of the [[prop settings window|Features#prop-controls]]. 
+
+Text prop texts can be linked to a text parameter by entering the parameter name between `<>` like so: *\<example-parameter\>*. The text prop text will change automatically with the text parameter value. Properties of the text prop cannot be altered; if you wish to use a different font, font size, background, etc., you will need to create your own text VNyan prop in Unity using the [[VNyan DSK|VNyan-SDK]].
 
 ### Browser Prop
-You can load a website or local html file as a browser prop. This can be used to bring twitch chat or different overlays into your VNyan environment. Specify the URL at the bottom of the Browser Prop window. Browser interaction is not supported, so you will not be able to click or navigate within the website itself. Websites that require login or authentication do not work either.
+You can load a website or local html file as a browser prop. This can be used to bring twitch chat or different overlays into your VNyan environment. Browser interaction is not supported, so you will not be able to click or navigate within the website itself. Websites that require login or authentication do not work.
+
+In order to add browser props, open the Props menu, and under Prop to Add in the bottom left select *Browser*. Click *Add Prop*, and a new browser prop will be created. This only needs to be done once per [[profile|Getting-started#profiles-and-portable-mode]] and the prop will be created automatically when starting up VNyan in subsequent sessions. You can then specify the specific URL in the input field at the bottom of the [[prop settings window|Features#prop-controls]]. 
 
 ### NDI Prop
 ???Currently bugged? Unsure how to use???
@@ -35,6 +39,10 @@ Once a prop has successfully been added, a button will appear in the list above 
 | --- | --- |
 | Prop Name | The name of the prop. This is the name that will appear in the [Toggle Prop node](./action-nodes#toggle-prop). |
 | Linked Bone | The bone that the prop will
+
+You can specify the desired text at the bottom of the text prop window. Text prop texts can also be linked to a text parameter by entering the parameter name between `<>` like so: *\<example-parameter\>*. The text prop text will change automatically with the text parameter value. 
+
+Specify the URL at the bottom of the Browser Prop window. 
 
 ### VMC Tracker Mapping
 VNyan allows VMC tracker mapping through the prop system.
