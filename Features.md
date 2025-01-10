@@ -71,7 +71,7 @@ It is possible to use VMC Trackers as prop trackers in VNyan. First, the VMC tra
 ## Pendulum Chains
 VNyan features a Pendulum chain physics system. Such systems are commonly used in 2D Vtuber models to simulate physics or create certain effects, and can be used in VNyan to the same end on 3D Vtuber models. It can be used to create eye wobbles, flowy arm or rig movements, and more! The Pendulum chain window can be opened from the side-menu on the right of the app.
 
-### How to create a Chain
+### Creating Chains
 To create a Pendulum chain in VNyan, first set the *Amount of Pendulums* value in the bottom left of the Pendulums menu. This sets how many bones the new pendulum chain will have (up to 10 bones). Then press *Add Chain*, and a new entry will be created above it. Note that the chain length cannot be changed once created, so make sure you make it as long as you need. Generally, it is recommended to make your chain a bit longer than the length you will actually use, as more joints will help stabilize the chain's movement. Click the new entry to configure its setting in the window to the right of it.
 
 **Import/Export** <br /><br />
@@ -130,6 +130,24 @@ The sliders to the right of the *Preview* control the physical motion of your pe
 ***
 
 ## Stretch Bones
+Stretch bones are a feature in VNyan that allow parts of your model to react to other parts of the model, based on the distance between the two. This can be used to create muscle flex effects, enhance jiggle physics, control blendshapes, and more! The Stretch Bone window can be opened from the side-menu on the right of the app.
+
+A Stretch Bone system consists of an Anchor object, a Target Object, and a Stretch Bone Object. The distance between the Anchor Object and Target Object drives a transformation in the Stretch Bone Object. The position of the Anchor Object is based on the root of the object, and so is typically, though not necessarily, a non-tracked bone. The position of the Target Object is based on a value somewhere in the local space of the object. This value can be adjusted, for example halfway along the object, and is therefor more suited to be attached to moving bones, like tracking bones. The Stretch Bone Object is the bone that will be transformed based on the stretch values. This can be either of the other two bones (typically the Anchor Object rather than the Target Object), or a third, separate bone.
+
+### Creating Stretch Bones
+To create a Stretch Bone in VNyan, press *Add Bone* in the bottom left of the window, and a new entry will be created above it. Click the new entry to configure its setting in the window to the right of it.
+
+### Input Values
+Clicking on the name of a Stretch Bone system on the left opens a window that will let you configure the settings of that system. In this window, you can specify the Anchor, Target and Stretch Bone Objects, adjust the Target Object offsets, set limitations for the output values of the Stretch Bone system and link a blendshape to the output values.
+
+<details>
+<summary><i>Click here for a detailed explanation of all input options.</i></summary>
+
+| Name | Description |
+| --- | --- |
+
+</details>
+
 Stretch bones were added in VNyan 1.4.5.
 
 ???
