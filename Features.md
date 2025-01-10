@@ -66,37 +66,58 @@ Can be enabled/disabled at the bottom left of the props window. Enabling *Transf
 ### VMC Tracker Mapping
 It is possible to use VMC Trackers as prop trackers in VNyan. First, the VMC tracker you want to use as prop tracker must be mapped in the [[VMC Tracking Settings|Tracking-Layers#VMC-layers]], by clicking the VMC Tracker Mapping button, and map a tracker slot to a VMC tracker. Once the tracker slot has been mapped, you can link a prop to the tracker position by selecting the mapped tracker slot as the *Linked Bone* of the prop. Your prop will now track to the VMC tracker.
 
+***
+
 ## Pendulum Chains
-VNyan features a Pendulum chain physics system. These can be used to create things like eye wobbles, flowy arm or rig movements, and more!
+VNyan features a Pendulum chain physics system. Such systems are commonly used in 2D Vtuber models to simulate physics or create certain effects, and can be used in VNyan to the same end on 3D Vtuber models. It can be used to create eye wobbles, flowy arm or rig movements, and more! The Pendulum chain window can be opened from the side-menu on the right of the app.
 
 ### How to create a Chain
-Use the *Amount of Pendulums* slider to set how long you want your pendulum to be (up to 10 bones), and then press *Add Chain*. The chain length cannot be changed once created, so make sure you make it as long as you need. Generally it is recommended to have the chain be a bit longer than the length you will actually use, as more joints will help stabilize the chain's movement.
+To create a Pendulum chain in VNyan, first set the *Amount of Pendulums* value in the bottom left of the Pendulums menu. This sets how many bones the new pendulum chain will have (up to 10 bones). Then press *Add Chain*, and a new entry will be created above it. Note that the chain length cannot be changed once created, so make sure you make it as long as you need. Generally, it is recommended to make your chain a bit longer than the length you will actually use, as more joints will help stabilize the chain's movement. Click the new entry to configure its setting in the window to the right of it.
+
+**Import/Export** <br /><br />
+You can export your chain with the *Export Chain* button at the bottom of that specific pendulum's window when selected. Chains can be imported with the *Import Chain* button in the bottom left. Chains are stored as a `.vnchain` file. This allows you to create backups and share pendulum chains with the VNyan community. Importing a new chain will create a new entry, and will **not** replace existing chains.
 
 ### Input Values
-Pendulum chains are moved or driven by either parameters, blendshapes, or a combination of both. You can set multiple inputs to drive the chain by pressing the *+* icon. Pendulum chains take the following inputs:
+Pendulum chains are moved or driven by either parameters, blendshapes, or a combination of both. These values will move the first bone of the chain, pulling or twisting the rest of the chain in return. The amount that the bone is moved is equal to the sum of `Input value * Multiplier`. In the *Preview* at the bottom of the window, you can see how your chain responds to input value changes in real-time. The way that the rest of the chain responds to this movement can be adjusted under the Pendulum settings next to the preview window. You can set multiple inputs to drive the chain by pressing the *+* icon. 
+
+<details>
+<summary><i>Click here for an overview of the input settings for Pendulum chains.</i></summary>
 
 | Name | Description |
 | --- | --- |
 | Type | Specify whether the input value is a blendshape or a parameter. |
 | Value Name | Specify the name of the input blendshape or parameter. |
-| Multiplier | Scale how much the input value moves the chain. Setting a negative scale number will reverse the driven motion. **Multiplier must be set in order for the pendulum to be affected by the input!** |
+| Multiplier | Scale how much the input value moves the chain. Setting a negative scale number will reverse the driven motion. **Multiplier must be set to a value not equal to 0 in order for the pendulum to be affected by the input!** |
 | Effect | Set whether the input will move the top pendulum bone horizontally, or rotate the angle of the top pendulum bone. When using *Pos X*, the whole chain will shift left-to-right and come to rest in a vertical line. When using *angle*, the whole chain will rotate and sway, and come to rest at that new rotation. This might be useful if you want parameter changes to maintain some change in movement. |
 
+</details>
+
 ### Output Values
-You can set multiple outputs for your pendulum chain to affect either blendshapes, parameters, the rotation of a game object attached to your model, or a combination of all three. You can specify multiple output effects from the chain by pressing the *+* icon. Pendulum chains take the following output settings:
+You can set multiple outputs for your pendulum chain to affect either blendshapes, parameters, the rotation of a game object attached to your model, or a combination of all three. Output values are determined by the left-to-right positions of the Pendulum bones (the blue dots), the multiplier value and the offset value. Each output value is linked to one specific Pendulum bone in the *Bone #* field. You can specify multiple output effects for the chain by pressing the *+* icon. 
+
+<details>
+<summary><i>Click here for an overview of the output settings for Pendulum chains.</i></summary>
+
 | Name | Description |
 | --- | --- |
-| Bone # | Set which pendulum bone the output is linked to. Bone # **1** corresponds to the first bone or point in the chain. However, as this is used to drive the chain it will  likely not give useful output. Instead, Bone # should be # **2** or higher. |
+| Bone # | Set which pendulum bone the output is linked to. Bone # **1** corresponds to the first bone or point in the chain. As this effectively copies the input value to the output with a multiplier, this will likely not give useful output. Bone # **2** or higher will provide output that is more characteristic of Pendulum chains. |
 | Blendshape | Which blendshape should be driven by the specified bone if it is in a positive position (right half of the preview window). |
 | Negative Blendshape | Which blendshape should be driven by the specified bone if it is in a negative position (left half of the preview window). Specifying both **Blendshape** and **Negative Blendshape** can be used create back-and-forth movement between blendshapes.  |
-| Parameter | output the pendulum bone position value into your named parameter, allowing you to use it in other graphs. |
+| Parameter | Output the pendulum bone position value into a named parameter, allowing you to use it in other graphs. |
 | Offset | Additively shift the named parameter by the specified amount. For example, if you want the value of this parameter to be 5 when the pendulum is in rest, you would set *offset* to 5. (This setting does not work for blendshape or Avatar GameObject values.) |
-| Avatar GameObject | Pendulum bone movement will rotate the specified game object attached to your avatar. This could be your model's main skeleton bone, additional bones like for ears or a tail, or any mesh that is part of you model. |
+| Avatar GameObject | Pendulum bone movement will rotate the specified game object attached to your avatar. This could be your model's main skeleton bone, additional bones like ear or tail bones, or any mesh that is part of you model. |
 | Transform | Specify whether the pendulum bone should rotate the selected GameObject in the X, Y or Z rotation direction. |
 | Multiplier | Scale pendulum bone output by the specified value. This can be used to effect larger/smaller changes. **Multiplier must be set in order for the pendulum to have any effect on the output!** |
 
+</details>
+
 ### Pendulum Settings
-These sliders control the physical motion of your pendulum chain. Each slider works as follows:
+The sliders to the right of the *Preview* control the physical motion of your pendulum chain. In other words, these settings change how the bones in the pendulum respond to the movement initiated by the input values. 
+
+<details>
+
+<summary><i>Click here for an overview of the Pendulum behavior settings.</i></summary>
+
 | Name | Description |
 | --- | --- |
 | Damping | Determine the drag on the pendulum motion, reducing oscillations or for how long the pendulum swings. Higher damping results in slower movement with fewer swings, while lower damping results in more chaotic movement with more swings. |
@@ -104,8 +125,9 @@ These sliders control the physical motion of your pendulum chain. Each slider wo
 | Stiffness | How stiff the links are between each bone. Higher stiffness results in the chain bones moving all together, while lower stiffness causes pendulum bones to have more swing. |
 | Inert | How resistant each bone is to movement. Higher inertia means that more force/movement from each bone will be required to swing the next bone, resulting in more rigid left-to-right movement. |
 
-### Import/Export
-You can export your chain with the *Export Chain* button in that specific pendulum's window, and import chains with the *Import Chain* button. Chains are stored as a `.vnchain` file. Importing a new chain will not replace existing chains, but add them to the list.
+</details>
+
+***
 
 ## Stretch Bones
 Stretch bones were added in VNyan 1.4.5.
