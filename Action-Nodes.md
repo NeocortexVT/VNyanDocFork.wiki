@@ -631,6 +631,28 @@ Effects that can be turned on/off by triggering the same node multiple times.
 ***
 
 # Integrations
+## Emote Dropper
+<details>
+<summary>Adjust the Twitch emote dropper settings.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Emotes per emote | M/S | Int | The number of emotes dropped for each emote used in chat. |
+| Spawn Radius | M/S | Float | The radius ???around the avatar??? in which emotes are spawned. |
+| Size Multiplier | M/S | Float | A value with which the size of the emote is multiplied. |
+| Gravity Multiplier | M/S | Float | A value with which the effect of gravity on the dropped emote is multiplied, causing it to fall faster or slower. |
+| Lifetime milliseconds | M/S | Int | The amount of time after spawning the dropped emote before it despawns, in milliseconds. |
+| Emotes Face Camera | M/S | Bool | Specify whether emotes falls across the screen as 2d objects facing the camera, or 3d objects that can turn away from the camera. |
+</details>
+
+## Twitch Shoutout
+???
+
+## Load Twitch Profile
+???
+
 ## Edit Twitch Redeem
 <details>
 <summary>Edit the settings of a Twitch Redeem. Twitch integration must be enabled in the VNyan settings and the redeem must have been created through the [[VNyan Integration|Integrations#twitch]].</summary>
@@ -906,22 +928,6 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Scale | M/S | Float | The time scale with which Unity physics are calculated, ranging from 0 to 1. |
-</details>
-
-## Emote Dropper
-<details>
-<summary>Adjust the Twitch emote dropper settings.</summary>
-<br /><br />
-
-**Input Values:**
-| Name | Method | Type | Description |
-| --- | --- | --- | --- |
-| Emotes per emote | M/S | Int | The number of emotes dropped for each emote used in chat. |
-| Spawn Radius | M/S | Float | The radius ???around the avatar??? in which emotes are spawned. |
-| Size Multiplier | M/S | Float | A value with which the size of the emote is multiplied. |
-| Gravity Multiplier | M/S | Float | A value with which the effect of gravity on the dropped emote is multiplied, causing it to fall faster or slower. |
-| Lifetime milliseconds | M/S | Int | The amount of time after spawning the dropped emote before it despawns, in milliseconds. |
-| Emotes Face Camera | M/S | Bool | Specify whether emotes falls across the screen as 2d objects facing the camera, or 3d objects that can turn away from the camera. |
 </details>
 
 ## Take Screenshot
