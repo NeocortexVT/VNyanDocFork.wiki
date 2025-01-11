@@ -908,7 +908,7 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 
 ## Edit Twitch Redeem
 <details>
-<summary>Edit the settings of a Twitch Redeem. Twitch integration must be enabled in the VNyan settings.</summary>
+<summary>Edit the settings of a Twitch Redeem. Twitch integration must be enabled in the VNyan settings and the redeem must have been created through the [[VNyan Integration|Interations#twitch]].</summary>
 <br /><br />
 
 **Input Values:**
