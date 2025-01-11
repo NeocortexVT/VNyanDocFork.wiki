@@ -157,13 +157,9 @@ Stickers are a quick and easy way to stick images and animated gifs to you model
 
 Stickers can be added to VNyan from files or directly from the clipboard. To add a sticker from a file, open the stickers window from the side-menu and click the *Add from File* button. This will open a dialogue window where you can navigate to and select your file. To add a sticker from the clipboard, right-clock and copy, or `ctrl+c` the image or gif you want to add as a sticker, storing it in the Windows clipboard. Then simply click the *Add from Clipboard* button and the image or gif that was copied last will be added to VNyan.
 
-Once a sticker has been added to VNyan, it can be stuck to your model by opening the Stickers window from the side-menu, and dragging the sticker onto the model. The sticker will attach to the surface directly behind it, and follow the movement of your model when successfully attached. Stickers can be moved by dragging any existing stickers around when the Stickers window is open. Stickers can be scaled by scrolling the mouse wheel while the sticker is held by the mouse.
+Once a sticker has been added to VNyan, it can be stuck to your model by opening the Stickers window from the side-menu, and dragging the sticker onto the model. The sticker will attach to the surface directly behind it, and follow the movement of your model when successfully attached. Stickers can be moved by dragging any existing stickers around when the Stickers window is open. Stickers can be scaled by scrolling the mouse wheel while the sticker is held by the mouse. Stickers can be deleted by holding the sticker and pressing the `delete` key. **When using Spout2 for window capture, the Stickers window will not be visible in the capture.**
 
 **Note:** Due to their simplicity, stickers have a number of limitations. If any of these limitations need to be avoided, please use the [[Props system|Features#props]]. Stickers are always rendered on top of the model. A sticker behind the model will appear as if it is on top. The position or visibility of stickers cannot be controlled by nodes.
-
-Stickers were added in VNyan 1.4.6. 
-
-???
 
 ***
 
