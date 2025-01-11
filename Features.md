@@ -211,6 +211,22 @@ You will find the following options in the **Colliders etc** menu:
 | Right/Left Food Offsets | Rot X/Y/Z | Adjust the rotiation of food items that are spawned in your right/left hand. |
 
 ## Gestures
+The gestures system offers a way to activate VNyan node graphs similar to hotkeys, but using your hand shape as read by hand tracking instead of button input. This way, VNyan nodes can be activated without being directly within reach of a keyboard or stream deck, affording you more freedom while vtubing. The implementations can be as simple as toggling a facial expression when making a heart with your hands, playing a sound effect when making finger guns, or controlling animations by holding your fingers up, to name a few examples.
+
+The gesture system includes two nodes that offer different control over node graphs. The [[Gesture Node|Action-nodes#gesture]] will send a new trigger signal whenever the specified gesture is made. The [[Gesture Filter Node|Gateway-nodes#gesture-filter]] will instead filter existing trigger signals based on whether the specified gesture is held at the time the Gesture Filter Node receives a trigger signal. These two nodes can be combined to create two-handed gesture controls. Gestures must first be set up before they can be used in these nodes.
+
+To set up a gesture in VNyan, open the top menu in the app, and click the Gestures button. This will open the Gestures window. To add a new gesture configuration, click the *Add Gesture* button in the bottom left. This will add an entry above. Click the entry, and a settings menu will open to the right. Here you can rename the gesture, specify the hand of the gesture, configure the gesture, and delete and export gestures. Gestures can be imported by clicking the *Import Gesture* in the bottom left of the Gestures window, and selecting a `.vngest` file.
+
+VNyan offers the option to record gestures, allowing you to easily configure them. Select a specific gesture entry, hold the desired gesture, and click the *Record Gesture* button at the top of the configuration panel. After this, you can further configure the gesture settings with the parameters available in the panel. Hand tracking must be active for gesture recording to work.
+
+<details>
+<summary><i>Click here for a detailed description of the Gesture parameters.</i></summary>
+
+| Name | Description |
+| --- | --- |
+
+</details>
+
 Gestures were introduced in VNyan 1.4.4.
 
 ???
