@@ -631,6 +631,24 @@ Effects that can be turned on/off by triggering the same node multiple times.
 ***
 
 # Integrations
+## Edit Twitch Redeem
+<details>
+<summary>Edit the settings of a Twitch Redeem. Twitch integration must be enabled in the VNyan settings and the redeem must have been created through the [[VNyan Integration|Integrations#twitch]].</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Redeem to edit | M | - | The redeem whose settings should be modified by the node. |
+| Is Enabled | M/S | Bool | Specify whether to enable or disable the redeem. |
+| Title | M/S | String | Set the name of the redeem. Required. |
+| Channel Points Cost | M/S | Int | What to set the cost of the redeem to. |
+| Require User Input | M/S | Bool | Specify whether the redeem requires user input when redeemed. |
+| Prompt | M/S | String | The prompt asking for user input.??? |
+| Use Global Cooldown | M/S | Bool | Specify whether the cooldown is shared across chat or specific to each user. |
+| Cooldown Seconds | M/S | Int | The length of the redeem cooldown, in seconds. |
+</details>
+
 ## VTSPog TTS
 <details>
 <summary>Send a message to the VTSPog application. VTSPog needs to be running and correctly configured for this node to work.</summary>
@@ -906,24 +924,6 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 | Emotes Face Camera | M/S | Bool | Specify whether emotes falls across the screen as 2d objects facing the camera, or 3d objects that can turn away from the camera. |
 </details>
 
-## Edit Twitch Redeem
-<details>
-<summary>Edit the settings of a Twitch Redeem. Twitch integration must be enabled in the VNyan settings and the redeem must have been created through the [[VNyan Integration|Integrations#twitch]].</summary>
-<br /><br />
-
-**Input Values:**
-| Name | Method | Type | Description |
-| --- | --- | --- | --- |
-| Redeem to edit | M | - | The redeem whose settings should be modified by the node. |
-| Is Enabled | M/S | Bool | Specify whether to enable or disable the redeem. |
-| Title | M/S | String | Set the name of the redeem. Required. |
-| Channel Points Cost | M/S | Int | What to set the cost of the redeem to. |
-| Require User Input | M/S | Bool | Specify whether the redeem requires user input when redeemed. |
-| Prompt | M/S | String | The prompt asking for user input.??? |
-| Use Global Cooldown | M/S | Bool | Specify whether the cooldown is shared across chat or specific to each user. |
-| Cooldown Seconds | M/S | Int | The length of the redeem cooldown, in seconds. |
-</details>
-
 ## Take Screenshot
 Take a screenshot of VNyan when the node is activated. Ignores UI elements. Screenshots are stored by default in the `Pictures` directory, in a folder called `VNyan`. This node does not have input or output values.
 
@@ -941,6 +941,9 @@ Take a screenshot of VNyan when the node is activated. Ignores UI elements. Scre
 **Known Issues**:
 - VNyan's window size is currently linked to the window resolution. Adjusting the resolution values currently also adjust the window size. This will be fixed in a future update.
 </details>
+
+## Send Keys
+???
 
 ***
 
