@@ -302,6 +302,9 @@ To filter based on joystick directional input, use the [[Filter Parameter node|g
 ??? What happens when multiple gamepads are connected?
 </details>
 
+## Filter Steam VR Button
+???
+
 # Randomizer Nodes
 
 ## Random2 Split
