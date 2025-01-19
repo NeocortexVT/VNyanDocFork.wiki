@@ -174,7 +174,7 @@ This node has no input our output values.
 
 **Note**
 
-If the Mirror Hands setting is enabled in your Leap Motion Tracking settings, this will not be reflected by the **Hand** setting and you will find that the node will trigger for the opposite hands. In those cases, flip the Left/Right setting around. ???Does this mean that the left hand setting sends a trigger signal when the IRL right hand tracking status changes???
+If the Mirror Hands setting is enabled in your Leap Motion Tracking settings, this will not be reflected by the **Hand** setting and you will find that the node will trigger for the opposite hands. In those cases, flip the Left/Right setting around, i.e. if the tracking on the user's right hand is lost and Mirror Hands is enabled, the that will reflect on the left hand of the avatar.
 
 **Input Values:**
 | Name | Method | Type | Description |
@@ -215,14 +215,14 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Display Name | S | String | The display name of the viewer that redeemed the channel point redeem. |
-| Value | S | Int | ??? |
+| Value | S | Int | A number value contained within the message if there is exactly one, otherwise 0. |
 | Message | S | String | Any text that was passed along with the redeem. |
 | Redeem Name | S | String | The name of the redeem. |
 
 **Builtin Parameters:**
 | Name | Description |
 | --- | --- |
-| [message] | Contains redeem message converted to number??? |
+| [message] | A number value contained within the message if there is exactly one, otherwise 0. |
 | \<username> | See *Display Name* output value. |
 | \<message> | See *Message* output value. |
 | \<message2> | See *Redeem Name* output value. |
