@@ -225,7 +225,7 @@ A gesture **must** be recorded with the *Record Gesture* button. Simply hold the
 | Name | Description |
 | --- | --- |
 | Gesture Name | The name that the gesture is registered as. This name will show up in the dropdown menus in gesture-related nodes. |
-| Avatar Hand | The hand that the gesture will be read from. The gestures system will read the avatar's hand, not the user's hand, so mirroring hand tracking will swap what hand is monitored.??? |
+| Avatar Hand | The hand that the gesture will be read from. The gestures system will read the avatar's hand, not the user's hand, so mirroring hand tracking will swap what hand is monitored. **This also means that if you are blending tracking methods, the gesture is based on the final result!** |
 | Finger Angle Threshold | The range of angles that the held finger position can be off from the recorded finger position where the gesture is still registered as the gesture in question. |
 | Held Milliseconds | The number of milliseconds the gesture must be held at in order for the gesture to be registered as present. |
 
