@@ -215,18 +215,18 @@ The gestures system offers a way to activate VNyan node graphs similar to hotkey
 
 The gesture system includes two nodes that offer different control over node graphs. The [[Gesture Node|Action-nodes#gesture]] will send a new trigger signal whenever the specified gesture is made. The [[Gesture Filter Node|Gateway-nodes#gesture-filter]] will instead filter existing trigger signals based on whether the specified gesture is held at the time the Gesture Filter Node receives a trigger signal. These two nodes can be combined to create two-handed gesture controls. Gestures must first be set up before they can be used in these nodes.
 
-To set up a gesture in VNyan, open the top menu in the app, and click the Gestures button. This will open the Gestures window. To add a new gesture configuration, click the *Add Gesture* button in the bottom left. This will add an entry above. Click the entry, and a settings menu will open to the right. Here you can rename the gesture, specify the hand of the gesture, configure the gesture, and delete and export gestures. Gestures can be imported by clicking the *Import Gesture* in the bottom left of the Gestures window, and selecting a `.vngest` file.
+To set up a gesture in VNyan, open the top menu in the app, and click the Gestures button. This will open the Gestures window. To add a new gesture configuration, click the *Add Gesture* button in the bottom left. This will add an entry above. Click the entry, and a settings menu will open to the right. Here you can rename the gesture, specify the hand of the gesture, record a gesture, configure the sensitivity, and delete and export gestures. Gestures can be imported by clicking the *Import Gesture* in the bottom left of the Gestures window, and selecting a `.vngest` file.
 
-VNyan offers the option to record gestures, allowing you to easily configure them. Select a specific gesture entry, hold the desired gesture, and click the *Record Gesture* button at the top of the configuration panel. After this, you can further configure the gesture settings with the parameters available in the panel. Hand tracking must be active for gesture recording to work.
+A gesture **must** be recorded with the *Record Gesture* button. Simply hold the desired hand shape and click the button. Hand tracking must be enabled for this. The sensitivity of the hand gesture can be adjusted with the sliders below. The sliders are used to adjust the range of angles that fingers can be at to trigger the gesture. Higher values mean a wider range and the gesture will trigger more easily. After these values are set up, if your fingers are within the specified range of angles compared to the recorded gesture, VNyan will automatically register the gesture for any node graphs using gesture nodes.
 
 <details>
 <summary><i>Click here for a detailed description of the Gesture parameters.</i></summary>
 
 | Name | Description |
 | --- | --- |
+| Gesture Name | The name that the gesture is registered as. This name will show up in the dropdown menus in gesture-related nodes. |
+| Avatar Hand | The hand that the gesture will be read from. The gestures system will read the avatar's hand, not the user's hand, so mirroring hand tracking will swap what hand is monitored.??? |
+| Finger Angle Threshold | The range of angles that the held finger position can be off from the recorded finger position where the gesture is still registered as the gesture in question. |
+| Held Milliseconds | The number of milliseconds the gesture must be held at in order for the gesture to be registered as present. |
 
 </details>
-
-Gestures were introduced in VNyan 1.4.4.
-
-???
