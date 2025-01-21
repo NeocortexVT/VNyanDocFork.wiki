@@ -241,7 +241,7 @@ Audio Input can be a virtual audio cable, like VB Audio Cable or similar (note t
 | >= | T | - | Send a trigger signal if heartrate at the moment the node is triggered is larger than or equal to Heart Rate. |
 | < | T | - | Send a trigger signal if heartrate at the moment the node is triggered is smaller than Heart Rate. |
 
-**Builtin Parameters** ??? These should be added to the Parameters page.
+**Builtin Parameters**
 - *[heartrate]* contains current heart rate
 - *[heartpercent]* percentage (0.0-1.0) of heart rate between 30-300
 </details>
