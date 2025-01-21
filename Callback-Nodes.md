@@ -741,14 +741,14 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Command Text | M | String | The node will activate if the received command equals the text. **Note:** If **Command Text** is empty, then the node will trigger on *all* WebSocket messages received. This can be combined with the *Message* output to react to a variety of WebSocket commands. |
+| Command Text | M | String | The node will activate if the received command equals the text. The node will also activate on all received commands that start with this value, if space-separated. **Note:** If **Command Text** is empty, then the node will trigger on *all* WebSocket messages received. This can be combined with the *Message* output to react to a variety of WebSocket commands. |
 
 **Output Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Value | S | Int | The command text converted to a numerical value. |
-| Message | S | String | The full command payload. |
-| Data | S | Dict | ??? |
+| Value | S | Int | The command text *after* the value specified in Command Text converted to a numerical value. |
+| Message | S | String | The full command payload, including the value in Command Text. |
+| Data | S | Dict | The incoming command text converted to a Dictionary. **Note:** The incoming command text must be configured as a JSON string. This output only works if Command Text is left empty. Any filtering will need to be done in later nodes. |
 
 **Builtin Parameters:**
 | Name | Description |
@@ -759,14 +759,14 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 
 ## API Message
 <details>
-<summary>???</summary>
+<summary>Send a trigger signal when VNyan receives a web request with a given action name. VNyan listens to web request messages sent to http://localhost:8069 port.</summary>
 <br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Action | M | String | ??? |
-| Copy Payload to Dictionary | M | String | ??? |
+| Action | M | String | The value of the action parameter of the web request that the API Message node will respond to. Note: Unlike the WebSocket node, the API Message node does not activate on all web requests when the Action field is left empty. |
+| Copy Payload to Dictionary | M | String | The name of the dictionary to save the payload of the web request to. |
 
 **Output Values:**
 | Name | Method | Type | Description |
