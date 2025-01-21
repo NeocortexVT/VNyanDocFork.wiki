@@ -348,7 +348,7 @@ Operation nodes perform some kind of operation on the provided data, like manipu
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Array Name | M/S | String | The name of the numerical array to retrieve a value from. |
-| Index | M/S | Int | The index whose value will be retrieved. If the index exceeds the array length, the node will not output a value.??? |
+| Index | M/S | Int | The index whose value will be retrieved. If the index exceeds the array length, the node will output 0. |
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -383,7 +383,7 @@ Operation nodes perform some kind of operation on the provided data, like manipu
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Dictionary Name | M/S | String | The name of the dictionary to retrieve a value from. |
-| Key | M/S | String | The key of the value to be retrieved. If the key does not exist in the dictionary, the node will not output a value.??? |
+| Key | M/S | String | The key of the value to be retrieved. If the key does not exist in the dictionary, the node will output an empty value. |
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -416,7 +416,7 @@ Operation nodes perform some kind of operation on the provided data, like manipu
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Text Array Name | M/S | String | The name of the text array to retrieve a value from. |
-| Index | M/S | Int | The index whose value will be retrieved. If the index exceeds the array length, the node will not output a value.??? |
+| Index | M/S | Int | The index whose value will be retrieved. If the index exceeds the array length, the node will output an empty value. |
 
 **Output Values:**
 | Name | Method | Type | Description |
