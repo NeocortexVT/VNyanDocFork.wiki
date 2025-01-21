@@ -741,7 +741,7 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Command Text | M | String | The node will activate if the received command equals the text. The node will also activate on all received commands that start with this value, if space-separated. **Note:** If **Command Text** is empty, then the node will trigger on *all* WebSocket messages received. This can be combined with the *Message* output to react to a variety of WebSocket commands. |
+| Command Text | M | String | The node will activate if the received command equals the text. The node will also activate on all received commands that start with this value, if space-separated. **Note:** If **Command Text** is empty, then the node will trigger on *all* WebSocket messages received. This can be combined with the *Message* output to react to a variety of WebSocket commands, or *Dictionary* to import dictionaries into VNyan. |
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -771,9 +771,24 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 **Output Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Action | S | String | ??? |
-| json | S | String | ??? |
-| Payload | S | Dict | ??? |
+| Action | S | String | The name of the action that was responded to. |
+| json | S | String | The web request payload as a JSON string. |
+| Payload | S | Dict | The web request payload, converted to a dictionary without being stored. |
+
+*Examples*:
+POST-messages must be configured as JSON strings, containing an "action" string value, and a "payload" dictionary value. The node's Action value should then be set to the same value as the message's "action" value in order for the node to trigger.
+
+For example, the message `{
+"action":"Test",
+"payload":
+{
+"key1":"value1",
+"key2":2
+}
+}` will activate an API message node where Action is set to "Test", and output a dictionary with two key-value pairs; one with the pair "key1" and "value1" and one with the pair "key2" and 2.
+
+GET-messages are configured are browser URLs, targeting localhost:8069. The action and values are specified as parameters in the URL. The following URL will have the same results at the POST message above:
+`http://localhost:8069/?action=Test&key1=value1&key2=2` 
 
 </details>
 
