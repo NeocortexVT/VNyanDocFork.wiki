@@ -648,10 +648,28 @@ Effects that can be turned on/off by triggering the same node multiple times.
 </details>
 
 ## Twitch Shoutout
-???
+<details>
+<summary>Shout out a Twitch user by raining down their Twitch profile picture as an image. [[Twitch integration must be enabled in the VNyan settings|Integrations#twitch]]. Use with caution; ToS unfriendly profile pictures may evoke a response from Twitch.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Username | M/S | String | The username of the Twitch user to shout out. |
+
+</details>
 
 ## Load Twitch Profile
-???
+<details>
+<summary>Fetch details for a specific Twitch user. The node calls the [[Profile Loaded|action-nodes#profile-loaded]] node, which can be used to extract the results.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Username | M/S | String | The username of the Twitch user whose profile to load. |
+
+</details>
 
 ## Edit Twitch Redeem
 <details>
@@ -949,7 +967,19 @@ Take a screenshot of VNyan when the node is activated. Ignores UI elements. Scre
 </details>
 
 ## Send Keys
-???
+<details>
+<summary>Send a keystroke action to the currently active window through VNyan.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Key to Send | M | - | The keystroke to send to the active window. |
+| Key State | M/S | Int | The type of keystroke data to send to the active window. Can be set to downstroke, upstroke or a complete press. |
+
+**Known Issues**:
+- If either VNyan or the programme in the active window are ran as administrators, this may not work.
+</details>
 
 ***
 
@@ -1377,7 +1407,7 @@ Division performs float division.
 
 ## Tracker to Param
 <details>
-<summary>Read the transform of a VMC??? tracker to parameters.</summary>
+<summary>Read the transform of a VMC tracker set up through the [[VMC Tracker Mapping|Tracking-Layers#VMC-Tracker-mapping]] to parameters.</summary>
 <br /><br />
 
 **Input Values:**
@@ -1385,7 +1415,7 @@ Division performs float division.
 | --- | --- | --- | --- |
 | Tracker to Read | M | - | The tracker to take the transformation of. |
 | Value to read | M | - | Which transformation values to copy to a parameter. Can be set to the local or global values of the position, rotation or scale transformations. |
-| Parameter for X/Y/Z value | M/S | String | The names of the parameters to write the specific transfomration values to. |
+| Parameter for X/Y/Z value | M/S | String | The names of the parameters to write the specific transformation values to. |
 </details>
 
 ## Lerp Vector
