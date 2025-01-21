@@ -303,7 +303,21 @@ To filter based on joystick directional input, use the [[Filter Parameter node|g
 </details>
 
 ## Filter Steam VR Button
-???
+<details>
+<summary>Send a trigger signal depending on whether a specified Steam VR controller button is held at the moment the node is activated.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Button | M | - | The button whose state is checked at the time the node is activated. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| On | T | - | Send a trigger signal if the specified button is pressed at the moment the node is activated. |
+| Off | T | - | Send a trigger signal if the specified button is not pressed at the moment the node is activated. |
+</details>
 
 # Randomizer Nodes
 
