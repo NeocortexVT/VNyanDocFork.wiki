@@ -931,6 +931,7 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 | ARKit Tracking | M/S | Bool | Specify whether triggering this node enables or disables ARKit Tracking. |
 | Web Camera Tracking | M/S | Bool | Specify whether triggering this node enables or disables Web Camera Tracking. |
 | LeapMotion | M/S | Bool | Specify whether triggering this node enables or disables LeapMotion tracking. |
+| Steam VR | M/S | Bool | Specify whether triggering this node enables or disables SteamVR tracking. |
 | VMC Layer 1/2/3/4 | M/S | Bool | Specify whether triggering this node enables or disables the specified VMC Tracking Layer. |
 </details>
 
