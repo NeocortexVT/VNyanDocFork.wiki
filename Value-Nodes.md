@@ -365,7 +365,7 @@ Operation nodes perform some kind of operation on the provided data, like manipu
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Value 1 | S | Float | The value on the left side of the operation. |
-| Operation | M | - | The operation to perform. ???Copy from the action node |
+| Operation | M | - | Which mathematical operation to perform. Offers addition, subtraction, multiplication, division and modulo. |
 | Value 2 | S | Float | The value on the right side of the operation. |
 
 **Output Values:**
