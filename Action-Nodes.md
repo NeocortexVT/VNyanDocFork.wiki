@@ -1785,10 +1785,38 @@ Unlike the array dequeue functions, this does not remove the entry from the dict
 Nodes related to VR tracking
 
 ## Steam VR Calibration Slot
-???
+<details>
+<summary>Switch to the specified Steam VR calibration slot. This node will typically be used when switching between models with different calibrations.</summary>
+<br /><br />
 
-## Steam VR Tracker Mapping
-???
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Slot | M/S | Int | The index of the calibarion slot to switch to. |
+</details>
+
+## Steam VR Tracker Map
+<details>
+<summary>Switch to the specified Steam VR tracker mapping slot. This node will typically be used when switching between tracker configurations (e.g. full-body to upper-body only).</summary>
+<br /><br />
+
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Slot | M/S | Int | The index of the tracker mapping slot to switch to. |
+</details>
 
 ## Steam VR Calibration
-???
+<details>
+<summary>Run the Steam VR calibration through the node graph rather than through the Tracking Layers menu. </summary>
+<br /><br />
+
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Mode | M/S | Int | Specify whether to calibrate with the calibration dialogue, or to calibrate instantly without opening the calibration dialogue. It is recommended to add a [Wait](./gateway-nodes#wait) node before this node if Instant Calibration is selected, to ensure you time to assume a T-pose. For the socket input: 0 = Calibration Dialogue, 1 = Instant Calibration. |
+
+</details>
