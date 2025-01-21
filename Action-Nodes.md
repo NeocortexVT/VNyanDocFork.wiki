@@ -1427,7 +1427,7 @@ For instance, if the position of vector **a** is [5 2 0], and the position of ve
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Lerp Type | M | - | Whether to return the new position or the resulting angle (in degrees). ???What is angle here, 0=perpendicular, 0.5=halfway between perpendicular and parallel??? |
+| Lerp Type | M | - | Whether to perform positional interpolation or rotational interpolation. I.e. use *Angle* if you want to lerp between two angles rather than between two positions. |
 | Param X/Y/Z Name | M/S | String | The names of the parameters to write the specific transfomration values to. |
 | Value X/Y/Z 1 | M/S | Float | Positional values of the first vector. |
 | Value X/Y/Z 2 | M/S | Float | Second vector's positional values. |
