@@ -1514,7 +1514,7 @@ Nodes to manage numerical arrays. Arrays are indexed collections of numbers, so 
 ***
 
 # Text Parameters
-[[Text Parameters|Parameters#text-parameters]] allow you to store strings in a parameter to use elsewhere. There are some text-specific nodes you can use with these parameters, like [[Compare Text|Conditional-Nodes#compare-text]] and the nodes below.
+[[Text Parameters|Parameters#text-parameters]] allow you to store strings in a parameter to use elsewhere. There are some text-specific nodes you can use with these parameters, like [[Compare Text|Gateway-Nodes#compare-text]] and the nodes below.
 
 ## Set Text Param
 <details>
