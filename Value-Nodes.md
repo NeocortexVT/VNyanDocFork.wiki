@@ -251,7 +251,7 @@ Type conversion nodes convert the data type of a value. These nodes can be used 
 **Output Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Value | S | Bool | The input text as a boolean value. "1"/"true"/"True" = true; all other input = false???. |
+| Value | S | Bool | The input text as a boolean value. "1"/"true"/"on" (and case variations) = true; all other input = false. |
 </details>
 
 ## Text to Color
