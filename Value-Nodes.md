@@ -393,13 +393,13 @@ Operation nodes perform some kind of operation on the provided data, like manipu
 
 ## Math Expression
 <details>
-<summary>Evaluate specific mathematical expressions.</summary>
+<summary>Evaluate specific mathematical expressions and output the result as a float/decimal value.</summary>
 <br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Expression | M/S | Text | The mathematical expression to be evaluated. ???Operations like exponents, square roots, sines, etc???? |
+| Expression | M/S | Text | The mathematical expression to be evaluated. Supports the following Mathematical operatiors: +, -, *, /, % and ^. Supports the following logical operators: =, !=, AND, OR, <, <=, > and >=. Supports the use of parameters using the [parameter syntax](./parameters). |
 
 **Output Values:**
 | Name | Method | Type | Description |
