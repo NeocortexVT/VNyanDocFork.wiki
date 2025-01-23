@@ -80,6 +80,13 @@ More advanced features and settings that help you make VNyan bring your model to
 
 ## [[Nodes & Graphs|Node Graphs]]
 An overview of VNyan's Node Graph system, how it works, details on all of the nodes, and more information on how to use VNyan's internal parameters.
+### [[Parameters]]
+- [[Parameter Types|Parameters#parameters-types]]
+- [[Data Types|Parameters#data-types]]
+- [[Converting Parameters|Parameters#converting-parameters]]
+- [[Built-in Parameters|Parameters#built-in-parameters]]
+- [[OSC Parameters|Parameters#osc-parameters]]
+- [[Hand Gestures|Parameters#hand-gestures]]
 ### [[Callback Nodes]]
 - [[Local Callbacks|Callback-Nodes#local-callbacks]]
 - [[Twitch Callbacks|Callback-Nodes#twitch-callbacks]]
@@ -113,13 +120,6 @@ An overview of VNyan's Node Graph system, how it works, details on all of the no
 - [[Type Conversion Nodes|Value-Nodes#type-conversion-nodes]]
 - [[Operation Nodes|Value-Nodes#operation-nodes]]
 - [[Blendshape Processing Pipeline|Value-Nodes#blendshape-processing-pipeline]]
-### [[Parameters]]
-- [[Parameter Types|Parameters#parameters-types]]
-- [[Data Types|Parameters#data-types]]
-- [[Converting Parameters|Parameters#converting-parameters]]
-- [[Built-in Parameters|Parameters#built-in-parameters]]
-- [[OSC Parameters|Parameters#osc-parameters]]
-- [[Hand Gestures|Parameters#hand-gestures]]
 
 ***
 ## [[VNyan SDK]]
