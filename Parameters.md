@@ -69,7 +69,7 @@ VNyan comes with various builtin parameters - some which contain value only when
 * _righthandgesture, _lefthandgesture respond to different hand gestures (open hand, fist, thumbs up, pointy finger, gun, and rock-n-roll)
 
 ## OSC Parameters
-VNyan supports receiving parameters via OSC signals. You can send float (decimal) and string (text) parameters directly to VNyan from third party applications. The OSC receiver port can be set in Settings > Misc.
+VNyan supports receiving parameters via OSC signals. You can send float (decimal) and string (text) parameters directly to VNyan from third party applications. The OSC receiver port can be configured in Settings > Misc.
 
 VNyan listens to either of these specific OSC-addresses:
 - `/VNyan/Param/Float (name) (float value)`
