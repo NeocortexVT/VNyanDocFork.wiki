@@ -6,7 +6,7 @@ When working with nodes that specifically perform actions on parameters, it is i
 Besides using nodes that specifically work with parameters, it is also possible to enter a parameter's value directly into most input fields on nodes by entering the parameter name between specific brackets. The kind of brackets used depends on the type of the parameter. Text parameters are entered into input fields with angle brackets (`<>`, for example `<TextParameterName>`). Numerical parameters are entered into input fields with square brackets (`[]`, for example `[NumberParameterName]`). When parameter values are used like this, _they are interpreted as if the user typed them into the input field_. This means that it is possible to directly fill numerical parameters into Text-only fields, and vice versa if the text parameter contains a number. Number parameters that contain decimal values are also automatically converted to whole numbers when required.
 
 Content:
-- [[Value Monitor|Parameters#values-monitor]]
+- [[Values Monitor|Parameters#values-monitor]]
 - [[Parameter Types|Parameters#parameters-types]]
 - [[Parameter Tips and Tricks|Parameters#Parameter-Tips--Tricks]]
 - [[Data Types|Parameters#data-types]]
