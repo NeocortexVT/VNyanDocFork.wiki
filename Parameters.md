@@ -86,4 +86,4 @@ VNyan has hand gesture support that responds to your model's hands. It reads the
 ???
 
 Known Issues:
-- Blendshape values as reported in the monitor are not always accurate, and may sometimes be off by 1. ???
+- Blendshape values as reported in the monitor are not always accurate, and may sometimes be off by 1. This is a display issue, and does not affect the behavior of the values (e.g. in the filter blendshape node)???
