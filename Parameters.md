@@ -79,3 +79,11 @@ VNyan has hand gesture support that responds to your model's hands. It reads the
 - Finger Gun = 3
 - Pointy finger = 4
 - Rock-n-Roll/Devil horns = 5
+
+
+### Monitor
+
+???
+
+Known Issues:
+- Blendshape values as reported in the monitor are not always accurate, and may sometimes be off by 1. ???
