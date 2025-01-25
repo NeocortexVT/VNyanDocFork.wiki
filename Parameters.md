@@ -1,4 +1,4 @@
-# Parameters in VNyan
+## What are parameters?
 Parameters in VNyan are names that can be assigned values. These values can then be accessed through the names by wrapping them in correct kind of brackets.
 
 VNyan supports both numeric and text parameters. Most nodes in the application work only with specific type of parameters so pay attention to what parameter type you're supposed to use.
@@ -6,12 +6,22 @@ VNyan supports both numeric and text parameters. Most nodes in the application w
 Most node input fields are able to take in parameters. For text fields (like parameter or blendshape names), use text parameters with angled brackets like this: `<parameter>`. You can also combine text strings with parameters within text fields (for example, if you wanted the id to be `object[parameter]`). For number fields, use number parameters with square brackets like this: `[parameter]`.
 
 Content:
+- [[Value Monitor|Parameters#values-monitor]]
 - [[Parameter Types|Parameters#parameters-types]]
 - [[Data Types|Parameters#data-types]]
 - [[Converting Parameters|Parameters#converting-parameters]]
 - [[Built-in Parameters|Parameters#built-in-parameters]]
 - [[OSC Parameters|Parameters#osc-parameters]]
 - [[Hand Gestures|Parameters#hand-gestures]]
+
+## Values Monitor
+
+VNyan offer an intuitive and accessible monitor for values defined within it. To access the monitor, simply click the Monitor button in the side-menu on the right of the screen.
+
+The monitor provides an overview of currently defined blendshape values, numerical and text parameters, and any connected VMC trackers. The monitor also provides performance statistics that may provide useful information when troubleshooting poor performance when using VNyan. Specifically, it lists Draw Calls, Frame Time, and RAM and VRAM use. For reference, Draw Calls should typically be under 150 when no world is loaded.
+
+Known bugs:
+- The monitor does not always report Blendshape values accurately, and may sometimes appear off by 1. This is purely an issue with how values are displayed, and does not reflect the underlying values or how these values are otherwise used (e.g. the [[filter blendshape node|gateway-nodes#filter-blendshape]] will in these cases filter according to the underlying value, not the value that is displayed in the monitor).
 
 ## Parameter Types
 ### Numeric Parameters
@@ -79,11 +89,3 @@ VNyan has hand gesture support that responds to your model's hands. It reads the
 - Finger Gun = 3
 - Pointy finger = 4
 - Rock-n-Roll/Devil horns = 5
-
-
-### Monitor
-
-???
-
-Known Issues:
-- Blendshape values as reported in the monitor are not always accurate, and may sometimes be off by 1. This is a display issue, and does not affect the behavior of the values (e.g. in the filter blendshape node)???
