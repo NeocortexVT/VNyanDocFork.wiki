@@ -8,7 +8,7 @@ Besides using nodes that specifically work with parameters, it is also possible 
 Content:
 - [[Value Monitor|Parameters#values-monitor]]
 - [[Parameter Types|Parameters#parameters-types]]
-- [[Parameter Tips and Tricks|Parameters#Parameter-Tips-Tricks]]
+- [[Parameter Tips and Tricks|Parameters#Parameter-Tips--Tricks]]
 - [[Data Types|Parameters#data-types]]
 
 # Values Monitor
