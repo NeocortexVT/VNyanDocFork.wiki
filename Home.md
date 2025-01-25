@@ -5,7 +5,7 @@ Its easy-to-use Node Graph interface allows you to design anything from simple c
 
 **Below you will find a full overview of VNyan's features. If you have any further questions, you want to share your creations, or you are looking to meet other VNyan users, please join [our Discord](https://discord.gg/e2PZfNn).**
 
-*This wiki was last updated on 06 Jan 2025*
+*This wiki was last updated on 25 Jan 2025*
 
 ***
 
@@ -81,12 +81,10 @@ More advanced features and settings that help you make VNyan bring your model to
 ## [[Nodes & Graphs|Node Graphs]]
 An overview of VNyan's Node Graph system, how it works, details on all of the nodes, and more information on how to use VNyan's internal parameters.
 ### [[Parameters]]
+- [[Values Monitor|Parameters#values-monitor]]
 - [[Parameter Types|Parameters#parameters-types]]
+- [[Parameter Tips and Tricks|Parameters#Parameter-Tips--Tricks]]
 - [[Data Types|Parameters#data-types]]
-- [[Converting Parameters|Parameters#converting-parameters]]
-- [[Built-in Parameters|Parameters#built-in-parameters]]
-- [[OSC Parameters|Parameters#osc-parameters]]
-- [[Hand Gestures|Parameters#hand-gestures]]
 ### [[Callback Nodes]]
 - [[Local Callbacks|Callback-Nodes#local-callbacks]]
 - [[Twitch Callbacks|Callback-Nodes#twitch-callbacks]]
