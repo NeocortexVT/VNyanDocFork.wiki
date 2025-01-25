@@ -1,9 +1,9 @@
 ## What are parameters?
-Parameters in VNyan are names that can be assigned values. These values can then be accessed through the names by wrapping them in correct kind of brackets.
+Parameters in VNyan are named variables to which values can be assigned. VNyan supports both numeric and text parameters. Once a parameter has been set, their values can be accessed through the parameter names by using specific nodes in the Node Graph system or by wrapping the parameter name in certain brackets in node input fields. This way, node graphs can be created that respond to changes of a given parameter's value.
 
-VNyan supports both numeric and text parameters. Most nodes in the application work only with specific type of parameters so pay attention to what parameter type you're supposed to use.
+When working with nodes that specifically perform actions on parameters, it is important to be aware that these nodes typically only work with one type of parameter. If any node graphs that include any parameter actions are not behaving as intended, make sure you are using the right nodes for the type of parameter you are working with.
 
-Most node input fields are able to take in parameters. For text fields (like parameter or blendshape names), use text parameters with angled brackets like this: `<parameter>`. You can also combine text strings with parameters within text fields (for example, if you wanted the id to be `object[parameter]`). For number fields, use number parameters with square brackets like this: `[parameter]`.
+Besides using nodes that specifically work with parameters, it is also possible to enter a parameter's value directly into most input fields on nodes by entering the parameter name between specific brackets. The kind of brackets used depends on the type of the parameter. Text parameters are entered into input fields with angle brackets (`<>`, for example `<TextParameterName>`). Numerical parameters are entered into input fields with square brackets (`[]`, for example `[NumberParameterName]`). When parameter values are used like this, _they are interpreted as if the user typed them into the input field_. This means that it is possible to directly fill numerical parameters into Text-only fields, and vice versa if the text parameter contains a number. Number parameters that contain decimal values are also automatically converted to whole numbers when required.
 
 Content:
 - [[Value Monitor|Parameters#values-monitor]]
@@ -24,16 +24,21 @@ Known bugs:
 - The monitor does not always report Blendshape values accurately, and may sometimes appear off by 1. This is purely an issue with how values are displayed, and does not reflect the underlying values or how these values are otherwise used (e.g. the [[filter blendshape node|gateway-nodes#filter-blendshape]] will in these cases filter according to the underlying value, not the value that is displayed in the monitor).
 
 ## Parameter Types
-### Numeric Parameters
-The value of numeric parameters in VNyan can be accessed by putting the parameter name in square brackets like _[example]_. Numeric parameters default to value 0 so you'll be able to read parameter value even if it hasn't been initialized.
-
-### Timer Parameters
-The value of active timers can be read with timer parameters. To access a timer's value you can use syntax like *{example}*. If the timer doesn't exist the parameter will return value of 0.
+As outlined above, there are two main types of parameters in VNyan: Text Parameters and Numeric Parameters. VNyan also has two special kinds of parameters: Timer Parameters and Built-in Parameters. Detailed explanations are provided below.
 
 ### Text Parameters
-Text or string parameters. The value of text parameters can be accessed with angle brackets like *&lt;example&gt;*. 
+Text parameters, also called string parameters, are the most flexible parameter type in VNyan in terms of their values. Their value can be set to virtually anything, and will be represented as text. This also means that numerical values are stored exactly. Nodes that act on Text Parameters have names that contain "Text Param(eter)", and ask for Parameter names as input, rather than specific values. Any other nodes will not operate on text parameters directly. For other nodes, text parameters can be entered into input fields with angle brackets (`<>`, for example `<TextParameterName>`). This will interpret the parameter value as though it was typed in. This can be used to enter text parameter values for numerical input, however text parameter values must be a number in that case. 
 
-If no parameter is set, then will return the name of the parameter when it is called elsewhere. For example, if the text parameter *\<text1>* has no value set, then when you call it elsewhere it will return the text "\<text1>".
+### Numeric Parameters
+Numeric parameters are parameters that contain a decimal number value, also called floating point numbers, or floats for short. When a whole number is stored in a number parameter, it will be converted to a decimal value (e.g. 4 becomes 4.00000). Unlike for text parameters, nodes that act on Numeric Parameters have names that only contain "Param(eter)". Like text parameter nodes, these nodes ask for Parameter names as input, rather than specific values. Any other nodes will not operate on numeric parameters directly. For other nodes, numeric parameters can be entered into input fields with square brackets (`[]`, for example `[NumericParameterName]`). This will interpret the parameter value as though it was typed in, and can be used without restriction to enter numerical parameter values into text input fields. If the input field is for number values (integers) rather than decimal values (floats), typically the parameter value will be rounded down to the nearest whole number.
+
+### Timer Parameters
+Timer parameters are another kind of parameter in VNyan that represents the remaining time of an active timer started with the [[Start Timer node|action-nodes#start-timer]]. The remaining time of a timer can be used as node input by filling in the name of the timer as specified in the Start Timer node between curly brackets (`{}`, for example `{TimerName}`). This will enter the remaining time on the timer into the node input whenever the node is activated, in milliseconds. If the timer does not exist or has finished, the parameter will return a value of 0. Note: timers are not listed in the monitor.
+
+### Bracket Behavior
+
+
+If no parameter is set, then will return the name of the parameter when it is called elsewhere. For example, if the text parameter *\<text1>* has no value set, then when you call it elsewhere it will return the text "\<text1>". Parameters can be appended with normal text by combining the two
 
 ## Data Types
 More complex data containers supporting multiple values. These will not appear in the Monitor.
