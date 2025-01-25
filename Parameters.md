@@ -30,33 +30,13 @@ As outlined above, there are two main types of parameters in VNyan: Text Paramet
 Text parameters, also called string parameters, are the most flexible parameter type in VNyan in terms of their values. Their value can be set to virtually anything, and will be represented as text. This also means that numerical values are stored exactly. Nodes that act on Text Parameters have names that contain "Text Param(eter)", and ask for Parameter names as input, rather than specific values. Any other nodes will not operate on text parameters directly. For other nodes, text parameters can be entered into input fields with angle brackets (`<>`, for example `<TextParameterName>`). This will interpret the parameter value as though it was typed in. This can be used to enter text parameter values for numerical input, however text parameter values must be a number in that case. 
 
 ### Numeric Parameters
-Numeric parameters are parameters that contain a decimal number value, also called floating point numbers, or floats for short. When a whole number is stored in a number parameter, it will be converted to a decimal value (e.g. 4 becomes 4.00000). Unlike for text parameters, nodes that act on Numeric Parameters have names that only contain "Param(eter)". Like text parameter nodes, these nodes ask for Parameter names as input, rather than specific values. Any other nodes will not operate on numeric parameters directly. For other nodes, numeric parameters can be entered into input fields with square brackets (`[]`, for example `[NumericParameterName]`). This will interpret the parameter value as though it was typed in, and can be used without restriction to enter numerical parameter values into text input fields. If the input field is for number values (integers) rather than decimal values (floats), typically the parameter value will be rounded down to the nearest whole number.
+Numeric parameters are parameters that contain a decimal number value, also called floating point numbers, or floats for short. When a whole number is stored in a number parameter, it will be converted to a decimal value (e.g. 4 becomes 4.00000). Unlike for text parameters, nodes that act on Numeric Parameters have names that only contain "Param(eter)". Like text parameter nodes, these nodes ask for Parameter names as input, rather than specific values. Any other nodes will not operate on numeric parameters directly. For other nodes, numeric parameters can be entered into input fields with square brackets (`[]`, for example `[NumericParameterName]`). This will interpret the parameter value as though it was typed in, and can be used without restriction to enter numerical parameter values into text input fields. If the input field is for number values (integers) rather than decimal values (floats), typically the parameter value will be rounded down to the nearest whole number. Hexadecimal values are not supported as numeric parameters.
 
 ### Timer Parameters
 Timer parameters are another kind of parameter in VNyan that represents the remaining time of an active timer started with the [[Start Timer node|action-nodes#start-timer]]. The remaining time of a timer can be used as node input by filling in the name of the timer as specified in the Start Timer node between curly brackets (`{}`, for example `{TimerName}`). This will enter the remaining time on the timer into the node input whenever the node is activated, in milliseconds. If the timer does not exist or has finished, the parameter will return a value of 0. Note: timers are not listed in the monitor.
 
-### Bracket Behavior
-
-
-If no parameter is set, then will return the name of the parameter when it is called elsewhere. For example, if the text parameter *\<text1>* has no value set, then when you call it elsewhere it will return the text "\<text1>". Parameters can be appended with normal text by combining the two
-
-## Data Types
-More complex data containers supporting multiple values. These will not appear in the Monitor.
-
-### Numeric Arrays
-Arrays or lists with every entry being a numeric value.
-
-### Text Arrays
-Arrays or lists with every entry being a text value.
-
-### Dictionaries
-Container with key/value pairs. For instance, you could store chatter information by using the viewer's name as a key and store multiple values for relevant information for that chatter.
-
-## Converting Parameters
-Certain Nodes allow conversion between parameter types. To convert text parameter to numeric parameter, the Set Parameter-node should be used. In a similar manner, Set Text Parameter-node can convert numeric parameter to text.
-
-## Built-in parameters
-VNyan comes with various builtin parameters - some which contain value only when linked to a specific callback node. The help-file of each callback node contains information on which builtin parameters are supported.
+### Built-in parameters
+VNyan uses various builtin parameters to handle specific data. These parameters carry data that are not set by the user, but the user may want to access for various node graphs. Most notably, these parameters are linked to [[callback nodes|callback-nodes]] relating to service integration. They are used to carry data from these services into VNyan. The help-file and wiki entry of each callback node contains information on which builtin parameters are supported. It is not recommended to manually set values to these names, as trying to retrieve values from these names will always refer to the builtin parameters over user-set parameters, and so may lead to unintended behavior. Below is an overview of the names reserved for these builtin parameters:
 * [message] often contains numerical data related to the signalling callback node
 * [message2] may contain additional numerical data related to callback node
 * [message3] may contain additional numerical data related to callback node
@@ -67,6 +47,28 @@ VNyan comes with various builtin parameters - some which contain value only when
 * _gamepadrightx, _gamepadrighty contains x and y rotation of the Right Joystick
 * _gamepadleftx, _gamepadlefty contains x and y rotation of the Left Joystick
 * _righthandgesture, _lefthandgesture respond to different hand gestures (open hand, fist, thumbs up, pointy finger, gun, and rock-n-roll)
+
+## Hand Gestures
+VNyan has hand gesture support that responds to your model's hands. It reads the local rotations of your left and right hands after tracking is applied, so it should be compatible across different types VR trackers. The detected gestures are stored in the builtin parameters _righthandgesture and _lefthandgesture. Note that these values are not related to the gesture system that was introduced in VNyan's 1.4.5 update.
+
+### Supported Hand Gestures
+- Open hand = 0
+- Fist = 1
+- Thumbs Up = 2
+- Finger Gun = 3
+- Pointy finger = 4
+- Rock-n-Roll/Devil horns = 5
+
+## Parameter Tips & Tricks
+There is additional functionality to the parameter syntax described above that users may want to be aware of. This behavior is outlined below.
+
+### Undefined parameters
+If a parameter is not set, then using the bracket syntax described above as node input will set the input value to what is written in the input field verbatim. In other words, if a Compare Text node's value input is set to _\<text1>_, but there is no parameter by the name _text1_, then the text that will be compared is "\<text1>", including brackets. If any node graphs use parameter values with the bracket syntax, it may be worth adding functions that check these parameters are defined, as to avoid unintended behavior. Doubling the specific brackets for the parameter type of a specified parameter also prevents the parameter from being interpreted (e.g. \<\<text1>> will always return the value "\<\<text1>>", even if text1 exists).
+
+The exception to this are the curly brackets (`{}`) for timer nodes, and the builtin parameters. If no timer with the specified name exists, the value provided by using curly brackets is always 0. Adding a space somewhere within the curly brackets prevents this from happening. This may be relevant when trying to use data in JSON format or packed dictionaries. Using the bracket syntax on builtin parameter names will always return that parameter's value, even if it is empty. Similarly, it will always return the builtin parameter value, even if a user-specified value is set to that name.
+
+### Concatenating parameters
+Concatenating (i.e. adding after one another) input values can be done very easily with the bracket syntax. Adding different parameters in brackets in an input field will set that input value to one long, combined input value. For example, specifying the Text Value input of a Set Text Parameter node as "\<text1>[num1]" will create one big input that is the value of _text1_, followed by the value of _num1_. It is also possible to concatenate parameter values with constant values. For example "Avatar\<text1>" will create one long input that is "Avatar" followed by the value of _text1_
 
 ## OSC Parameters
 VNyan supports receiving parameters via OSC signals. You can send float (decimal) and string (text) parameters directly to VNyan from third party applications. The OSC receiver port can be configured in Settings > Misc.
@@ -84,13 +86,15 @@ These OSC parameters would typically follow the following address formats:
 - `/avatar/parameters/ParameterName (float value)`
 - `/avatar/parameters/sub-address/ParameterName (float value)`
 
-## Hand Gestures
-VNyan has hand gesture support that responds to your model's hands. It reads the local rotations of your left and right hands after tracking is applied, so it should be compatible across different types VR trackers. The detected gestures are stored in the builtin parameters _righthandgesture and _lefthandgesture.
+## Data Types
+More complex data containers supporting multiple values. These will not appear in the Monitor.
 
-### Supported Hand Gestures
-- Open hand = 0
-- Fist = 1
-- Thumbs Up = 2
-- Finger Gun = 3
-- Pointy finger = 4
-- Rock-n-Roll/Devil horns = 5
+### Numeric Arrays
+Arrays or lists with every entry being a numeric value.
+
+### Text Arrays
+Arrays or lists with every entry being a text value.
+
+### Dictionaries
+Container with key/value pairs. For instance, you could store chatter information by using the viewer's name as a key and store multiple values for relevant information for that chatter.
+
