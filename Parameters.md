@@ -49,7 +49,7 @@ VNyan uses various builtin parameters to handle specific data. These parameters 
 * _righthandgesture, _lefthandgesture respond to different hand gestures (open hand, fist, thumbs up, pointy finger, gun, and rock-n-roll)
 
 ## Hand Gestures
-VNyan has hand gesture support that responds to your model's hands. It reads the local rotations of your left and right hands after tracking is applied, so it should be compatible across different types VR trackers. The detected gestures are stored in the builtin parameters _righthandgesture and _lefthandgesture. Note that these values are not related to the gesture system that was introduced in VNyan's 1.4.5 update.
+VNyan has hand gesture support that responds to your model's hands. It reads the local rotations of your left and right hands after tracking is applied, so it should be compatible across different types VR trackers. The detected gestures are stored in the builtin parameters _righthandgesture and _lefthandgesture. Note that these values are not related to the gesture system that was introduced in VNyan's 1.4.4 update.
 
 ### Supported Hand Gestures
 - Open hand = 0
