@@ -8,11 +8,8 @@ Besides using nodes that specifically work with parameters, it is also possible 
 Content:
 - [[Value Monitor|Parameters#values-monitor]]
 - [[Parameter Types|Parameters#parameters-types]]
+- [[Parameter Tips and Tricks|Parameters#Parameter-Tips-Tricks]]
 - [[Data Types|Parameters#data-types]]
-- [[Converting Parameters|Parameters#converting-parameters]]
-- [[Built-in Parameters|Parameters#built-in-parameters]]
-- [[OSC Parameters|Parameters#osc-parameters]]
-- [[Hand Gestures|Parameters#hand-gestures]]
 
 # Values Monitor
 
