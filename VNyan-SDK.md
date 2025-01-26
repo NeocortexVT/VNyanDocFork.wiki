@@ -37,16 +37,17 @@ Props are objects that are linked to one of your avatar's bones. These could, fo
 To convert a Unity GameObject to a VNyan prop item, first import the VNyan SDK to your Unity project. Then, you must make sure the GameObject you want to convert is placed in a new, empty GameObject. Then select the top-level GameObject, open the VNyan SDK dropdown menu in the menu bar at the top of the screen and select `Export Prop`. No special components are required for prop exports, but optional ones may be added.
 
 ### Custom Objects
-???
+Custom Objects are asset bundles that can be spawned into your VNyan scene. They are recognized by their `.vnobj` extension. Custom Objects have no requirements or restrictions in what can be done with them. Custom Objects do not have any component requirements or restrictions.
+
+Custom Objects can be used to initialize plugins. For this, the core component of the plugin must be attached to the Custom Object and contain the functions required to initialize plugins. In this case, the Custom Object is typically an empty gameobject, though if the plugin requires a UI, the UI object may be parented to the empty game object.
 
 ### [[Injected Animations|VNyan-SDK#injected-anim]]
 Injected animations are animations that describe bone movements of a humanoid avatar. They do not contain any specific information on the mesh or bone shapes, and so can be applied to any model with the humanoid armature. VNyan injected animations are stored as `.vnanim` files.
 
 To create injected animations, create a Unity Humanoid Animation file of the desired animation first. Then create an empty GameObject, and attach the [[Injected Animation component|VNyan-SDK#injected-anim]] to it. Provide a name for the animation that is used in VNyan to select the animation and add a reference to the Unity Humanoid Animation file. Then select the GameObject, open the VNyan SDK dropdown menu in the menu bar at the top of the screen and select `Export Injected Anim`. 
 
-???
-
 ### Bone Rotations as JSON
+VNyan's [[Set Pose node|action-nodes#set-pose]] utilizes bone rotation data in JSON format to assign poses to humanoid bones.
 ???
 
 ### Export VSFavatar for VNyan
@@ -269,7 +270,7 @@ This component is used to specify the behavior of VNyan's main camera. Using thi
 | Camera Smoothing | Float | Specify the amount of smoothing to apply to the main camera's movements. ??? |
 
 ### VNyan Liquid Collider
-Enables VNyan's liquids to collide with the attached GameObject. Requires a collider component is attached to the GameObject. ???
+Enables VNyan's liquids to collide with the attached GameObject. Requires a collider component is attached to the GameObject this component is attached to. ???
 
 This component has no values that can be adjusted.
 
@@ -310,6 +311,6 @@ Lightmap textures:
 - VSFavatar
 
 ## VSeeFace SDK
-[VSeeFace SDK](https://github.com/emilianavt/VSeeFaceSDK) can be used with VNyan for both avatars and other assets. If the avatar model is only to be used in VNyan then **[Unity 2020.3.48](https://unity.com/releases/editor/whats-new/2020.3.48)** and **[UniVRM 0.104](https://github.com/vrm-c/UniVRM/releases/tag/v0.104.0)** should be used, and it is recommened to use the VNyan SDK. However, if the model is also required to work with VSeeFace, then it's recommended to use **Unity 2019.4.31** and **[UniVRM 0.89](https://github.com/vrm-c/UniVRM/releases/tag/v0.89.0)**
+[VSeeFace SDK](https://github.com/emilianavt/VSeeFaceSDK) can be used with VNyan for both avatars and other assets. If the avatar model is only to be used in VNyan then **[Unity 2020.3.48](https://unity.com/releases/editor/whats-new/2020.3.48)** and **[UniVRM 0.104](https://github.com/vrm-c/UniVRM/releases/tag/v0.104.0)** should be used, and it is recommended to use the VNyan SDK. However, if the model is also required to work with VSeeFace, then it is recommended to use **Unity 2019.4.31** and **[UniVRM 0.89](https://github.com/vrm-c/UniVRM/releases/tag/v0.89.0)**
 
-If you require any VNyan SDK components to work on a vsfavatar exported from the VSF SDK, you can add them to the whitelist export in `AvatarCheck.cs` (found [here in the VSF SDK](https://github.com/emilianavt/VSeeFaceSDK/blob/master/VSF%20SDK/AvatarCheck.cs)), or disable this check from the vsfavatar export completely. Likely the model will not work in VSeeFace anymore, but should load without issue in VNyan. This is not necessary when exporting a vsfavatar through the VNyan SDK.
+If you require any VNyan SDK components to work on a vsfavatar exported from the VSF SDK, you can add them to the whitelist export in `AvatarCheck.cs` (found [here in the VSF SDK](https://github.com/emilianavt/VSeeFaceSDK/blob/master/VSF%20SDK/AvatarCheck.cs)), or disable this check from the vsfavatar export completely. Likely the model will no longer work in VSeeFace, but should load without issue in VNyan. This is not necessary when exporting a vsfavatar through the VNyan SDK.
