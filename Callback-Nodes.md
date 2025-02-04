@@ -149,7 +149,7 @@ This node has no input our output values.
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Collision Type | M | - | Collision event type to listen to: <ul><li>**Collision Enter** - ???</li><li>**Trigger Enter** - ???</li><ul> |
+| Collision Type | M | - | Collision event type to listen to: <ul><li>**Collision Enter** - Specify that node should listen for collision object type colliders.</li><li>**Trigger Enter** - Specify that the node should listen for trigger object type colliders</li><ul>These properties are set in the collider component of the object in Unity. For more details on the different collider types, see [the Unity Documentation](https://docs.unity3d.com/2020.3/Documentation/Manual/CollidersOverview.html). |
 
 **Output Values:**
 | Name | Method | Type | Description |
