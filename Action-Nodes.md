@@ -1060,11 +1060,14 @@ Post-processing etc effects
 | --- | --- | --- | --- |
 | Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
 | Colored | M/S | Bool | Specify whether the noise adds color values to the output image. |
-| Intensity | M/S | Float | The saliency of the noise. |
+| Intensity | M/S | Float | Strength of the noise. Higher leads to a more prominent effect. |
 | Grain Size | M/S | Float | The size of the noise grains. |
-| Luminance | M/S | Float | How close noise values are to the original color values.??? |
+| Luminance | M/S | Float | How strongly darkness in the scene contributes to noise. Lower values mean less noise in dark areas. |
 | Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
 | Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+
+For more details, see the [Unity Documentation](https://docs.unity3d.com/Packages/com.unity.postprocessing@2.3/manual/Grain.html).
+
 </details>
 
 ## Bloom
@@ -1117,17 +1120,20 @@ Post-processing etc effects
 
 ## Motion Blur
 <details>
-<summary>Add a motion blur effect to the output image.</summary>
+<summary>Simulate the effects of a moving physical camera to add a motion blur effect to the output image.</summary>
 <br /><br />
 
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Active | M/S | Bool | Specify whether triggering the node should activate or deactivate the effect. |
-| Shutter Angle | M/S | Int | ??? |
-| Sample Count | M/S | Int | ??? |
+| Shutter Angle | M/S | Int | The angle of the shutter of the simulated camera. Larger values create a stronger blur. |
+| Sample Count | M/S | Int | Number of samples of the scene taken per simulated exposure interval. Higher values create a higher quality affect at the cost of performance. |
 | Is Toggle | M/S | Bool | Specify whether triggering the node a second time disables the effect. |
 | Transition Seconds | S | Float | The amount of time over which the effect fades in and out. |
+
+For more details, see the [Unity Documentation](https://docs.unity3d.com/Packages/com.unity.postprocessing@3.4/manual/Motion-Blur.html).
+
 </details>
 
 ## Vignette
