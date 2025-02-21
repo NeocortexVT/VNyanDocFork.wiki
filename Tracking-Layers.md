@@ -12,7 +12,7 @@ In the Base Layer window, you can apply a default Arm Angle onto the base layer 
 ## Web Camera Tracking
 he Web Camera Tracking window contains the configuration options for tracking through your system's webcam. Select your camera device to turn tracking on. You can change the camera settings in case a different mode works better for you. These settings are provided from your device itself, so you will only have what is available to your device. Running `VNyanCapture.exe`, you can find your device's recommended settings, and see if there are any issues when VNyan is trying to access your webcam. `VNyanCapture.exe` can be found in your VNyan install folder, under `\VNyan_Data\StreamingAssets\Mediapipe\`.
 
-**VNyan supports ARKit blendshape and head tracking using your Web Camera.** Using this feature for expression tracking requires that your avatar has all 52 ARKit blendshape clips???. Note that *tongueOut* and *cheekPuff* blendshapes are currently not supported this way.
+**VNyan supports ARKit blendshape and head tracking using your Web Camera.**. Note that *tongueOut* and *cheekPuff* blendshapes are currently not supported this way.
 
 <details>
 
@@ -37,8 +37,8 @@ he Web Camera Tracking window contains the configuration options for tracking th
 | Pelvis Stiffness | Adjusts rotation of the hip bone. ??? |
 | Maintain Hip Position | Adjusts movement of the hip bone. |
 | Tracking Smoothing | Applies smoothing to reduce jitter in tracking data. |
-| Body Smoothing | ??? |
-| Blendshape Smoothing | ??? |
+| Body Smoothing | Add lerp-based smoothing of body movements. Each frame, bone positions and rotations are determined by the position/rotation in the last frame, the target position/rotation, and the Body Smoothing value. This value specifies the factor by which the current position/rotation values of the body are determined by the values in the previous frame. 0 = body movement perfectly follows the target transforms; 1 = body movement perfectly follows the transforms in the previous frame (effectively disables body movement). |
+| Blendshape Smoothing | Add lerp-based smoothing of blendshape changes. Each frame, blendshape values are determined by the values in the last frame, the target value, and the Blendshape Smoothing value. This value specifies the factor by which the current blendshape values are determined by the values in the previous frame. 0 = blendshape values perfectly follow the target values; 1 = blendshape values perfectly follow the values in the previous frame (effectively disables body movement). |
 | Jitter Removal | Reduces jitter in model movement. **not recommended**. |
 | Hand Offset X/Y/Z | Offset the standard hand position of the model. |
 | Apply <bone> | Adjust how much webcam tracking contributes to specific bone movements. |
@@ -112,6 +112,9 @@ For the best results with Leap Motion, it is recommended that you turn on the Ar
 | Tracking Mode | Select whether Leap Motion should track your hole arms, only hand and finger movements, or only finger movements. |
 
 </details>
+
+## SteamVR Tracking
+???
 
 ## VMC Layers
 VNyan can receive tracking data from external software over the VMC protocol. VNyan supports up to four simultaneous VMC layers. VMC trackers are set up by specifying a port that the VMC software sends to. The firewall may need to be configured to allow traffic through the specified port.
