@@ -259,15 +259,26 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 <summary>Sends a trigger signal once every time a viewer (re)subscribes.  Also sends a trigger signal for *each* gifted subscription.</summary>
 <br />
 
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Subscription Type | M | - | Specify whether the node should activate on normal subscriptions, gifted subscriptions, or both. |
+
 **Output Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Display Name | S | String | The display name of the viewer that redeemed the channel point redeem. |
+| Amount | S | Int | The amount of months subscribed in advance *or* the amount gift subs that were gifted. |
+| Total | S | Int | The total cumulative months the user has subscribed to the channel *or* the total amount of subs the user has gifted to the channel. |
+| Tier | S | Int | The tier of the received subscription(s) as a number. Tier 1 = 1000; Tier 2 = 2000; Tier 3 = 3000. |
 
 **Builtin Parameters:**
 | Name | Description |
 | --- | --- |
 | \<username> | See *Display Name* output value. |
+
+**Note for the community:**
+Presumably, prime subs are also given a *Tier* value of 1000, but this is not verified. Please let us know if you have confirmed this so we can update the wiki.
 
 </details>
 
