@@ -34,3 +34,4 @@ VNyan can receive OSC parameters through this specified port. You can read more 
 - **Allow 3rd party Mods/Plugins** - This setting must be enabled to allow mods and plugins to run. To load mods and plugins, restart VNyan after enabling this setting. Both the .dll and .vnobj related to a 3rd party Mods and Plugins must be stored in the VNyan install folder under `Items\Assemblies`.
 - **Cache VSFAvatars for fast reload** - Caches your avatars. Allows for smoother transitions when loading models through the node graphs, at the cost of using more memory.
 - **Hide NSFW Integrations** - Hides mention and display of Chaturbate, Lovense and Fansly integration in VNyan. On by default since VNyan 1.4.4.
+- **use legacy camera tracking rig** - Use a standard Vroid tracking rig rather than the user model itself as a tracking rig. Disabling may lead to improved tracking on compatible models, but can lead to strange behavior with certain armatures.
