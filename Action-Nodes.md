@@ -45,7 +45,7 @@ Action Trigger Nodes are nodes that will perform a specific action when they are
 | Items | M | - | Which throwable item to throw when throwing items. When multiple items are selected, the node will randomly select one of the toggled items each time an item is spawned. The list only contains throwable items loaded into VNyan, loaded from `items\throwables` when starting VNyan. |
 | Amount to throw | M/S | Int | The amount of items to throw. When multiple items are selected from the *Items* list and *Amount to throw* is larger than 1, multiple different items can be thrown per trigger, with the total amount thrown equal to the value set in *Amount to throw*. |
 | Destroy after seconds | M/S | Int | Number of seconds to wait after a copy of an item is thrown before despawning. |
-| Flinch Power | M/S | Float | The amount that the head(/target bone???) flinches when hit by the throwable. 0 = none, 1 = max. |
+| Flinch Power | M/S | Float | The amount that the head flinches when hit by the throwable. 0 = none, 1 = max. |
 | Time between throws | M/S | Int | When *Amount to throw* is larger than 1, the amount of time between each thrown item, in milliseconds. |
 | Sticky Override | M | - | Set whether thrown items stick to the avatar or not. <ul><li>**Default** - Only items that internally have the sticky property will stick to the avatar.</li><li>**Sticky** - All items thrown by the node will stick to the avatar.</li><li>**Not Sticky** - No items thrown by the node will stick to the avatar. |
 | Volume | M/S | Float | Volume multiplier applied to all audio sources in thrown items. |
@@ -56,11 +56,14 @@ Action Trigger Nodes are nodes that will perform a specific action when they are
 | Throw Height | M/S | Float | Height added to the throw direction. Can be used to correct the throw when the target is over/undershot. |
 | Force | M/S | Float | The amount of force with which the item is thrown. |
 | Stick for milliseconds | M/S | Int | How long sticky items will stick to the target after hitting, before falling off. |
+
+**Note for the community:**
+We are currently unsure whether Flinch Power is applied only to the Head bone, or to whichever bone is set as the Target bone. Please let us know if you can confirm.
 </details>
 
 ## Bubble
 <details>
-<summary>Fires 2D images from the camera towards the Avatar. Bubbles will always face the camera. Bubbles can be added by placing .png, .gif (and others???) images inside `vnyan/Items/Bubbles`.</summary>
+<summary>Fires 2D images from the camera towards the Avatar. Bubbles will always face the camera. Bubbles can be added by placing .png, .gif images inside `vnyan/Items/Bubbles`.</summary>
 <br /><br />
 
 **Input Values:**
@@ -68,7 +71,7 @@ Action Trigger Nodes are nodes that will perform a specific action when they are
 | --- | --- | --- | --- |
 | Items | M | - | Which images to fire when firing bubbles. When multiple items are selected, the node will randomly select one of the toggled items each time an item is spawned. The list only contains images items loaded into VNyan, loaded from `items\bubbles` when starting VNyan. |
 | Amount to throw | M/S | Int | The amount of images to fire. When multiple items are selected from the *Items* list and *Amount to throw* is larger than 1, multiple different images can be fired per trigger, with the total amount fired equal to the value set in *Amount to throw*. |
-| Flinch Power | M/S | Float |  The amount that the head(/target bone???) flinches when hit by the bubbles. 0 = none, 1 = max.  |
+| Flinch Power | M/S | Float |  The amount that the head flinches when hit by the bubbles. 0 = none, 1 = max.  |
 | Item Tag | M/S | String | A user-specified item tag used by the [Collision node](./Callback-Nodes#Collision) to filter events. Empty = not in use. |
 | Scale | M/S | Float | A value by which to scale thrown items. Values smaller than 1 will shrink the thrown items, values larger than 1 will expand the thrown items. |
 | Bubble Speed | M/S | Float | The speed at which bubbles travel to the target. |
@@ -76,6 +79,9 @@ Action Trigger Nodes are nodes that will perform a specific action when they are
 | Is Sticky | M/S | Bool | Toggle whether the bubble sticks on the avatar instead of destroying it right away. |
 | Sticky Destroy Time | M/S | Int | If *Is Sticky* is toggled on, the amount of time to wait after bubbles stick to the target before being destroyed, in milliseconds. |
 | Direction | M | - | The direction from where the bubbles are shot, relative to the camera. |
+
+**Note for the community:**
+We are currently unsure whether Flinch Power is applied only to the Head bone, or to whichever bone is set as the Target bone. Please let us know if you can confirm.
 </details>
 
 ## Food
@@ -180,7 +186,7 @@ For a custom headpat effect, you could use the [[Props|Features#props]] system i
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Sound File | M/S | String | The path to the sound file to play (.mp3, .ogg or .wav). |
-| Volume | M/S | Float | A multiplier for the playback volume of the sound effect, ranging from 0 to 1.??? |
+| Volume | M/S | Float | A multiplier for the playback volume of the sound effect, ranging from 0 to 1. |
 | Duration in milliseconds | M/S | Int | The amount of milliseconds to play the audio. |
 | Fade Out in milliseconds | M/S | Int | The duration of a fade-out effect at the end of the sound effect in milliseconds. |
 </details>
@@ -194,7 +200,7 @@ For a custom headpat effect, you could use the [[Props|Features#props]] system i
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Sound File | M/S | String | The path to the sound file to play (.mp3, .ogg or .wav). |
-| Volume | M/S | Float | A multiplier for the playback volume of the music, ranging from 0 to 1.??? |
+| Volume | M/S | Float | A multiplier for the playback volume of the music, ranging from 0 to 1. |
 | Loop | M/S | Bool | Toggle whether the audio loops when it finished playing. |
 </details>
 
@@ -312,7 +318,7 @@ Stop the currently playing VNyan animations. This node does not have input or ou
 
 ## Play MMD motion
 <details>
-<summary>Play a VMD motion on the avatar and camera. Note that not all motions play well on Unity humanoid rigs without more precise retargeting. If your motion does not work as intended, then we recommend using tools like MMD4Mecanim and adding the motion to the vsfavatar file???.<br /><br />
+<summary>Play a VMD motion on the avatar and camera. Note that not all motions play well on Unity humanoid rigs without more precise retargeting. If your motion does not work as intended, then we recommend using tools like MMD4Mecanim and adding the motion to the vsfavatar file.<br /><br />
 
 This node can also add Camera VMD motion. However, Camera motion will not work without a VMD motion.</summary>
 <br /><br />
@@ -323,7 +329,7 @@ This node can also add Camera VMD motion. However, Camera motion will not work w
 | VMD File | M | String | Path to the character motion file. |
 | Camera VMD File | M | String | Path to the camera motion file. Requires Character motion data in order to work. |
 | Music File | M | String | Path to the music file to play during motion. |
-| Volume | M/S | Float |  A multiplier for the playback volume of the music, ranging from 0 to 1.??? |
+| Volume | M/S | Float |  A multiplier for the playback volume of the music, ranging from 0 to 1. |
 | Lipsync from motion | M/S | Bool | Toggle whether to apply lipsync blendshapes from motion data. |
 | Head Stiffness | M/S | Float | A modifier to adjust how much the motion data influences the head movement. Some motions may move the unity humanoid rig head too much, which can be corrected with this value. |
 | Camera Y-adjust | M/S | Float | A multiplier to move the camera along the Y-axis. |
@@ -331,6 +337,9 @@ This node can also add Camera VMD motion. However, Camera motion will not work w
 
 Known Issues:
 - VMD-files are loaded at startup, and accessed when the node is triggered. Consequently, despite the fact that the node has input sockets for the VMD Character and Camera files, the node will not work as intended when setting these file names through the sockets.
+
+**Note for the community:**
+We would like to include (a reference to) instruction on how to add MMD motions to a vsfavatar file, as suggested in the node description.
 </details>
 
 ## Stop MMD motion
@@ -640,11 +649,14 @@ Effects that can be turned on/off by triggering the same node multiple times.
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Emotes per emote | M/S | Int | The number of emotes dropped for each emote used in chat. |
-| Spawn Radius | M/S | Float | The radius ???around the avatar??? in which emotes are spawned. |
+| Spawn Radius | M/S | Float | The radius in which emotes are spawned. |
 | Size Multiplier | M/S | Float | A value with which the size of the emote is multiplied. |
 | Gravity Multiplier | M/S | Float | A value with which the effect of gravity on the dropped emote is multiplied, causing it to fall faster or slower. |
 | Lifetime milliseconds | M/S | Int | The amount of time after spawning the dropped emote before it despawns, in milliseconds. |
 | Emotes Face Camera | M/S | Bool | Specify whether emotes falls across the screen as 2d objects facing the camera, or 3d objects that can turn away from the camera. |
+
+**Note for the community:**
+It is unconformed whether the Spawn Radius is centered around the avatar or the world origin.
 </details>
 
 ## Twitch Shoutout
@@ -684,9 +696,12 @@ Effects that can be turned on/off by triggering the same node multiple times.
 | Title | M/S | String | Set the name of the redeem. Required. |
 | Channel Points Cost | M/S | Int | What to set the cost of the redeem to. |
 | Require User Input | M/S | Bool | Specify whether the redeem requires user input when redeemed. |
-| Prompt | M/S | String | The prompt asking for user input.??? |
+| Prompt | M/S | String | The prompt asking for user input. |
 | Use Global Cooldown | M/S | Bool | Specify whether the cooldown is shared across chat or specific to each user. |
 | Cooldown Seconds | M/S | Int | The length of the redeem cooldown, in seconds. |
+
+**Note for the community:**
+We would like to add more details about the *Promt* input. Please let us know if you have more information about it.
 </details>
 
 ## VTSPog TTS
@@ -728,11 +743,14 @@ Although *Seconds* does not support millisecond input, the node can be activated
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Preset name | M/S | String | The name of the preset to start. Currently only the 4 builtin presets (pulse, wave, fireworks, earthquake) are supported by Lovense Remote.??? Still true??? |
+| Preset name | M/S | String | The name of the preset to start. Currently only the 4 builtin presets (pulse, wave, fireworks, earthquake) are supported by Lovense Remote. |
 | Seconds | M/S | Int | The duration of the action, in seconds. Does not support milliseconds. 0 = active until disabled. |
 
 **Note**
 Although *Seconds* does not support millisecond input, the node can be activated at intervals smaller than a second.
+
+**Note for the community:**
+It is unconfirmed whether the builtin presets are still the only presets supported by this node. Please let us know if you can confirm.
 </details>
 
 ***
@@ -809,9 +827,12 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Bone to Rotate | M | - | The avatar bone to rotate. |
-| Rotation X/Y/Z | M/S | Float | The target rotation for the bone along the specific axis, in Euler-angles, ???in local space???. |
+| Rotation X/Y/Z | M/S | Float | The target rotation for the bone along the specific axis, in Euler-angles. |
 | Smooth Time | M/S | Int | The amount of time to move from the initial rotation to the target rotation, in milliseconds. |
 | Is Toggle | M/S | Bool | Specify whether the node is treated as a toggle. Toggles turn themselves off when triggered a second time with the same *Rotation X/Y/Z*. Otherwise triggering the node multiple times with the same values will not do anything. |
+
+**Note for the community:**
+We are currently unsure whether the *Rotation X/Y/Z* values are Euler angles in local or global space. Please let us know if you can confirm.
 </details>
 
 ## Additive Bone Rotation
@@ -865,9 +886,12 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | GameObject Name | M/S | String | The name of the GameObject to rotate. |
-| Rotation X/Y/Z | M/S | Float | The target rotation for the object along the specific axis, in Euler-angles, ???in local space???. |
+| Rotation X/Y/Z | M/S | Float | The target rotation for the object along the specific axis, in Euler-angles. |
 | Smooth Time | M/S | Int | The amount of time to move from the initial rotation to the target rotation, in milliseconds. |
 | Is Toggle | M/S | Bool | Specify whether the node is treated as a toggle. Toggles turn themselves off when triggered a second time with the same *Rotation X/Y/Z*. Otherwise triggering the node multiple times with the same values will not do anything. |
+
+**Note for the community:**
+We are currently unsure whether the *Rotation X/Y/Z* values are Euler angles in local or global space. Please let us know if you can confirm.
 </details>
 
 ## Object Scale
@@ -1307,10 +1331,13 @@ The Ambient Light node is a toggle, and activating it a second time will disable
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Sky Image | M/S | String | ??? |
-| Depth Image | M/S | String | ??? |
-| Depth Multiplier | M/S | Float | ??? |
-| Depth Max Cap | M/S | Float | ??? |
+| Sky Image | M/S | String |  |
+| Depth Image | M/S | String |  |
+| Depth Multiplier | M/S | Float |  |
+| Depth Max Cap | M/S | Float |  |
+
+**Note for the community:**
+Any details on the node input is missing. Please let us know if you can add any details.
 </details>
 
 ***
@@ -1371,8 +1398,11 @@ Division performs float division.
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Audio Input | M | - | The audio device from which the volume level is read. |
-| Frequencies | M | - | The frequency band across which the volume is taken. <ul><li>**All** - Read the volume across the entire frequency spectrum.</li><li>**Low** - Read the volume across the bass frequency specrtum (??? - ??? Hz).</li><li>**Mid** - Read the volume across the middle frequency specrtum (??? - ??? Hz).</li><li>**High** - Read the volume across the treble frequency specrtum (??? - ??? Hz).</li></ul> |
+| Frequencies | M | - | The frequency band across which the volume is taken. <ul><li>**All** - Read the volume across the entire frequency spectrum.</li><li>**Low** - Read the volume across the bass frequency spectrum.</li><li>**Mid** - Read the volume across the middle frequency spectrum.</li><li>**High** - Read the volume across the treble frequency spectrum.</li></ul> |
 | Parameter Name | M/S | String | The name of the parameter to write the output to. |
+
+**Note for the community:**
+We would like to add more detailed information about the frequency bands for the *Frequency* settings. If you have more information about this, please let us know.
 </details>
 
 ## Blendshape to Param
