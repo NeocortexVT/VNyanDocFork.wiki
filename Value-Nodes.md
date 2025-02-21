@@ -391,6 +391,41 @@ Operation nodes perform some kind of operation on the provided data, like manipu
 | Value | S | String | The text value found at the provided key of the specified dictionary. |
 </details>
 
+## Get Camera Transform
+<details>
+<summary>Retrieve global transform values of the active camera.</summary>
+<br /><br />
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Position | S | Vector3 | A vector containing the X/Y/Z position values of the camera. |
+| Rotation | S | Vector3 | A vector containing the X/Y/Z Euler angle values of the camera. |
+| FOV | S | Float | The current FoV value for the active camera. |
+| Focal Length | S | Float | The current focal length of the camera. |
+
+**Notes for the community:**
+Focal length presumably outputs values in millimeters. Please let us know if you can confirm this.
+</details>
+
+## Get CObject Transform
+<details>
+<summary>Retrieve global transform values of the specified custom object.</summary>
+<br /><br />
+
+**Input Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| CObject ID | M/S | Text | The ID of the custom object whose transform values you wish to retrieve. |
+
+**Output Values:**
+| Name | Method | Type | Description |
+| --- | --- | --- | --- |
+| Position | S | Vector3 | A vector containing the X/Y/Z position values of the custom object. |
+| Rotation | S | Vector3 | A vector containing the X/Y/Z Euler angle values of the custom object. |
+| Scale | S | Vector3 | A vector containing the X/Y/Z scaling values of the custom object. |
+</details>
+
 ## Math Expression
 <details>
 <summary>Evaluate specific mathematical expressions and output the result as a float/decimal value.</summary>
