@@ -276,6 +276,9 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 | Name | Description |
 | --- | --- |
 | \<username> | See *Display Name* output value. |
+| [message] | See *Tier* output value. |
+| [message2] | See *Amount* output value. |
+| [message3] | See *Total* output value. |
 
 **Note for the community:**
 Presumably, prime subs are also given a *Tier* value of 1000, but this is not verified. Please let us know if you have confirmed this so we can update the wiki.
@@ -343,8 +346,8 @@ Presumably, prime subs are also given a *Tier* value of 1000, but this is not ve
 | --- | --- | --- | --- |
 | Command | M | String | The command that will activate the Commands node. Should be entered without "!". |
 | Userlevel | M | - | Userlevel of the chatter required to activate the Commands node. <ul><li>**Everyone** - Anyone in chat using the command will activate the Commands node.</li><li>**VIP** - Anyone in chat with the VIP role using the commands will activate the Commands node.</li><li>**Moderator** - Only mods of the channel can activate the Commands node when using the specific command.</li><li>**Broadcaster** - Only the streamer can activate the Commands node when using the specific command.</li><li>**Subscriber** - Any subscriber in chat using the command will activate the Commands node.</li></ul> |
-| Allowed username | M | String | Only allow the viewer with the specified username to activate the Commands node. ???Does this supersede the userlevel setting???Can this be a list??? |
-| Excluded username | M | String | Exclude the viewer with the specified username from activating the Commands node. ???Does this supersede the userlevel setting???Can this be a list??? |
+| Allowed username | M | String | Only allow the viewer with the specified username to activate the Commands node. |
+| Excluded username | M | String | Exclude the viewer with the specified username from activating the Commands node. |
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -360,6 +363,9 @@ Presumably, prime subs are also given a *Tier* value of 1000, but this is not ve
 | [message] | See *Value* output value. |
 | \<message> | Contains the whole chat message including the command. |
 | \<message2> | See *Message* output value. |
+
+**Note for the community:**
+We are unsure whether the *Allowed/Excluded Username* input can be provided as a semicolon-delimitered list. It is also unknown whether these values supersede the *UserLevel* setting, or if these are combined.
 </details>
 
 ## Chat message
@@ -371,8 +377,8 @@ Presumably, prime subs are also given a *Tier* value of 1000, but this is not ve
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Userlevel | M | - | Userlevel of the chatter required to activate the Chat Message node. <ul><li>**Everyone** - Chat messages from anyone in chat will activate the Chat Message node.</li><li>**VIP** - Chat messages from anyone in chat with the VIP role will activate the Chat Message node.</li><li>**Moderator** - Only chat messages from mods of the channel will activate the Chat Message node.</li><li>**Broadcaster** - Only chat messages from the streamer will activate the Chat Message node.</li><li>**Subscriber** - Chat messages from any subscriber will activate the Chat Message node.</li></ul> |
-| Allowed username | M | String | Only allow the viewer with the specified username to activate the Chat Message node. ???Does this supersede the userlevel setting???Can this be a list??? |
-| Excluded username | M | String | Exclude the viewer with the specified username from activating the Chat Message node. ???Does this supersede the userlevel setting???Can this be a list??? |
+| Allowed username | M | String | Only allow the viewer with the specified username to activate the Chat Message node. |
+| Excluded username | M | String | Exclude the viewer with the specified username from activating the Chat Message node. |
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -385,6 +391,9 @@ Presumably, prime subs are also given a *Tier* value of 1000, but this is not ve
 | --- | --- |
 | \<username> | See *Display Name* output value. |
 | \<message> | See *Message* output value. |
+
+**Note for the community:**
+We are unsure whether the *Allowed/Excluded Username* input can be provided as a semicolon-delimitered list. It is also unknown whether these values supersede the *UserLevel* setting, or if these are combined.
 </details>
 
 ## Ad Break
@@ -412,8 +421,10 @@ Presumably, prime subs are also given a *Tier* value of 1000, but this is not ve
 | --- | --- | --- | --- |
 | Display Name | S | String | The username of the user whose details were loaded. |
 | Profile Pic URL | S | String | The URL to the user's profile picture. |
-| Description | S | String | ??? |
+| Description | S | String |  |
 
+**Note for the community:**
+It is unknown what information the *Description* output contains. Please let us know if you have more info.
 </details>
 
 ***
@@ -429,13 +440,13 @@ Presumably, prime subs are also given a *Tier* value of 1000, but this is not ve
 | --- | --- | --- | --- |
 | Command | M | String | The command that will activate the Commands node. Should be entered without "!". |
 | Userlevel | M | - | Userlevel of the chatter required to activate the Commands node. <ul><li>**Everyone** - Anyone in chat using the command will activate the Commands node.</li><li>**Member** - Any channel member in chat using the command will activate the Commands node.</li><li>**Moderator** - Only mods of the channel can activate the Commands node when using the specific command.</li><li>**Broadcaster** - Only the streamer can activate the Commands node when using the specific command.</li></ul> |
-| Allowed username | M | String | Only allow the viewer with the specified username to activate the Command node. ???Does this supersede the userlevel setting???Can this be a list??? |
+| Allowed username | M | String | Only allow the viewer with the specified username to activate the Command node. |
 
 **Output Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Username | S | String | The display name of the viewer that activated the Command node. |
-| Userlevel | S | Int | A number corresponding to the user level of the chatter using the command (Broadcaster = ???, Mod = ???, Member = ???, Others = ??? |
+| Userlevel | S | Int | A number corresponding to the user level of the chatter using the command. |
 | Message | S | String | The full message following the command. |
 | Value | S | Int | Any numerical value that immediately follows the command (e.g. 4 in "!play 4"). |
 
@@ -447,6 +458,10 @@ Presumably, prime subs are also given a *Tier* value of 1000, but this is not ve
 | \<message2> | See *Message* output value. |
 | [message] | See *Value* output value. |
 | [message3] | See *Userlevel* output value. |
+
+**Note for the community:**
+We are unsure whether the *Allowed Username* input can be provided as a semicolon-delimitered list. It is also unknown whether these values supersede the *UserLevel* setting, or if these are combined.
+It is currently unknown what values are associated with what Userlevel in the *Userlevel* output values. Please let us know if you have more information.
 </details>
 
 ## Youtube Chat
@@ -458,13 +473,13 @@ Presumably, prime subs are also given a *Tier* value of 1000, but this is not ve
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Userlevel | M | - | Userlevel of the chatter required to activate the Chat node. <ul><li>**Everyone** - Anyone chat message will activate the Chat node.</li><li>**Member** - Any chat message from channel members will activate the Chat node.</li><li>**Moderator** - Only chat messages from mods of the channel can activate the Chat node.</li><li>**Broadcaster** - Only chat messages from the streamer can activate the Chat node.</li></ul> |
-| Allowed username | M | String | Only allow the viewer with the specified username to activate the YouTube Chat node. ???Does this supersede the userlevel setting???Can this be a list??? |
+| Allowed username | M | String | Only allow the viewer with the specified username to activate the YouTube Chat node. |
 
 **Output Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Username | S | String | The username of the viewer that activated the YouTube Chat node. |
-| Userlevel | S | Int | A number corresponding to the user level of the chatter chatting (Broadcaster = ???, Mod = ???, Member = ???, Others = ??? |
+| Userlevel | S | Int | A number corresponding to the user level of the chatter chatting. |
 | Message | S | String | The full message typed in chat. |
 
 **Builtin Parameters:**
@@ -473,6 +488,10 @@ Presumably, prime subs are also given a *Tier* value of 1000, but this is not ve
 | \<username> | See *Display Name* output value. |
 | \<message> | See *Message* output value. |
 | [message3] | See *Userlevel* output value. |
+
+**Note for the community:**
+We are unsure whether the *Allowed Username* input can be provided as a semicolon-delimitered list. It is also unknown whether these values supersede the *UserLevel* setting, or if these are combined.
+It is currently unknown what values are associated with what Userlevel in the *Userlevel* output values. Please let us know if you have more information.
 </details>
 
 ## Youtube Super Chat
@@ -492,7 +511,10 @@ Presumably, prime subs are also given a *Tier* value of 1000, but this is not ve
 | \<username> | See *Userame* output value. |
 | \<message> | The full chat message sent with the super chat. |
 | \<message2> | See *Amount* output value. |
-| [message3] | The userlevel of the user sending the super chat as a number. (Broadcaster = ???, Mod = ???, Member = ???, Others = ??? |
+| [message3] | The userlevel of the user sending the super chat as a number. |
+
+**Note for the community:**
+It is currently unknown what values are associated with what Userlevel in the *Userlevel* output values. Please let us know if you have more information.
 </details>
 
 ## Youtube Sticker
@@ -511,7 +533,10 @@ Presumably, prime subs are also given a *Tier* value of 1000, but this is not ve
 | --- | --- |
 | \<username> | See *Userame* output value. |
 | \<message2> | See *Amount* output value. |
-| [message3] | The userlevel of the user sending the super chat as a number. (Broadcaster = ???, Mod = ???, Member = ???, Others = ??? |
+| [message3] | The userlevel of the user sending the super chat as a number. |
+
+**Note for the community:**
+It is currently unknown what values are associated with what Userlevel in the *Userlevel* output values. Please let us know if you have more information.
 </details>
 
 ## Youtube New Member
@@ -530,7 +555,10 @@ Presumably, prime subs are also given a *Tier* value of 1000, but this is not ve
 | --- | --- |
 | \<username> | See *Userame* output value. |
 | \<message> | See *Message* output value. |
-| [message3] | The userlevel of the user sending the super chat as a number. (Broadcaster = ???, Mod = ???, Member = ???, Others = ??? |
+| [message3] | The userlevel of the user sending the super chat as a number. |
+
+**Note for the community:**
+It is currently unknown what values are associated with what Userlevel in the *Userlevel* output values. Please let us know if you have more information.
 </details>
 
 ***
@@ -545,7 +573,7 @@ Presumably, prime subs are also given a *Tier* value of 1000, but this is not ve
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Command | M | String | The command that will activate the Commands node. Should be entered without "!". |
-| Allowed username | M | String | Only allow the viewer with the specified username to activate the Command node. ???Does this supersede the userlevel setting???Can this be a list??? |
+| Allowed username | M | String | Only allow the viewer with the specified username to activate the Command node. |
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -561,6 +589,9 @@ Presumably, prime subs are also given a *Tier* value of 1000, but this is not ve
 | \<message> | Contains the whole chat message including the command. |
 | \<message2> | See *Message* output value. |
 | [message] | See *Value* output value. |
+
+**Note for the community:**
+We are unsure whether the *Allowed Username* input can be provided as a semicolon-delimitered list. It is also unknown whether these values supersede the *UserLevel* setting, or if these are combined.
 </details>
 
 ## Kick Chat
@@ -571,7 +602,7 @@ Presumably, prime subs are also given a *Tier* value of 1000, but this is not ve
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Allowed username | M | String | Only allow the viewer with the specified username to activate the Kick Chat node. ???Does this supersede the userlevel setting???Can this be a list??? |
+| Allowed username | M | String | Only allow the viewer with the specified username to activate the Kick Chat node. |
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -584,6 +615,9 @@ Presumably, prime subs are also given a *Tier* value of 1000, but this is not ve
 | --- | --- |
 | \<username> | See *Display Name* output value. |
 | \<message> | See *Message* output value. |
+
+**Note for the community:**
+We are unsure whether the *Allowed Username* input can be provided as a semicolon-delimitered list. It is also unknown whether these values supersede the *UserLevel* setting, or if these are combined.
 </details>
 
 ## Kick Sub
@@ -607,7 +641,7 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Allowed username | M | String | Only allow the viewer with the specified username to activate the YouTube Chat node. ???Does this supersede the userlevel setting???Can this be a list??? |
+| Allowed username | M | String | Only allow the viewer with the specified username to activate the YouTube Chat node. |
 | Userlevel | M | - | Userlevel of the chatter required to activate the Chat node. <ul><li>**Everyone** - Anyone chat message will activate the Chat node.</li><li>**Fanclub** - Any chat message from Fanclub members will activate the Chat node.</li><li>**Moderator** - Only chat messages from mods of the channel can activate the Chat node.</li></ul> |
 
 **Output Values:**
@@ -621,7 +655,11 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 | --- | --- |
 | \<username> | See *Display Name* output value. |
 | \<message> | See *Message* output value. |
-| [message3] | The userlevel of the user sending the super chat as a number. (Broadcaster = ???, Mod = ???, Member = ???, Others = ??? |
+| [message3] | The userlevel of the user sending the super chat as a number. |
+
+**Note for the community:**
+We are unsure whether the *Allowed Username* input can be provided as a semicolon-delimitered list. It is also unknown whether these values supersede the *UserLevel* setting, or if these are combined.
+It is currently unknown what values are associated with what Userlevel in the *Userlevel* output values. Please let us know if you have more information.
 </details>
 
 ## Chaturbate Tips
@@ -693,7 +731,7 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Allowed username | M | String | Only allow the viewer with the specified username to activate the Fansly Chat node. ???Does this supersede the userlevel setting???Can this be a list??? |
+| Allowed username | M | String | Only allow the viewer with the specified username to activate the Fansly Chat node. |
 
 **Output Values:**
 | Name | Method | Type | Description |
@@ -706,6 +744,9 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 | --- | --- |
 | \<username> | See *Display Name* output value. |
 | \<message> | See *Message* output value. |
+
+**Note for the community:**
+We are unsure whether the *Allowed Username* input can be provided as a semicolon-delimitered list. It is also unknown whether these values supersede the *UserLevel* setting, or if these are combined.
 </details>
 
 ## Fansly Tips
@@ -716,8 +757,8 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 **Input Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
-| Min Bits | M | Int??? | Minimum tip amount to activate the node. |
-| Max Bits | M | Int??? | Maximum tip amount to activate the node. |
+| Min Bits | M | Int | Minimum tip amount to activate the node. |
+| Max Bits | M | Int | Maximum tip amount to activate the node. |
 
 **Output Values:**
 | Name | Method | Type | Description |
