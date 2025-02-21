@@ -327,12 +327,15 @@ Type conversion nodes convert the data type of a value. These nodes can be used 
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Audio Input | M | - | The audio device whose input volume will be compared against Volume. |
-| Frequencies | M | - | The frequency band across which the volume is taken. <ul><li>**All** - Read the volume across the entire frequency spectrum.</li><li>**Low** - Read the volume across the bass frequency specrtum (??? - ??? Hz).</li><li>**Mid** - Read the volume across the middle frequency specrtum (??? - ??? Hz).</li><li>**High** - Read the volume across the treble frequency specrtum (??? - ??? Hz).</li></ul> |
+| Frequencies | M | - | The frequency band across which the volume is taken. <ul><li>**All** - Read the volume across the entire frequency spectrum.</li><li>**Low** - Read the volume across the bass frequency spectrum.</li><li>**Mid** - Read the volume across the middle frequency spectrum.</li><li>**High** - Read the volume across the treble frequency spectrum.</li></ul> |
 
 **Output Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | X/Y/Z | S | Float | The volume of the input audio as a float value. |
+
+**Note for the community:**
+We would like to add more detailed information about the frequency bands for the *Frequency* settings. If you have more information about this, please let us know.
 </details>
 
 ***
@@ -582,12 +585,15 @@ The Blendshape Processing Pipeline is a special set of nodes that is used to car
 | --- | --- | --- | --- |
 | Values | S | Blendshape List | The complete list of blendshape clip values on the model before processing. |
 | Blendshape List | M/S | String | A semi-colon-delimitered list of blendshapes of which the activation curve should be altered. |
-| Multiplier Curve | M | - | The multiplier curve of the blendshape activation. The curve can be adjusted by dragging the purple squares. Additional points on the curve can be created by right-clicking in the window, and deleted by right-clicking a square. When the curve is created from two or fewer points, it is linear, otherwise it is polynomial(Cubic???). |
+| Multiplier Curve | M | - | The multiplier curve of the blendshape activation. The curve can be adjusted by dragging the purple squares. Additional points on the curve can be created by right-clicking in the window, and deleted by right-clicking a square. When the curve is created from two or fewer points, it is linear, otherwise it is polynomial. |
 
 **Output Values:**
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Values | S | Blendshape List | The complete list of blendshape clip values on the model after processing. |
+
+**Note for the community:**
+The polynomial function by which a curve with more than two points is plotted is presumably cubic, but unconfirmed.
 </details>
 
 ## Blendshape Mapper
