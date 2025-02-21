@@ -213,7 +213,7 @@ Audio Input can be a virtual audio cable, like VB Audio Cable or similar (note t
 | Name | Method | Type | Description |
 | --- | --- | --- | --- |
 | Audio Input | M | - | The audio device whose input volume will be compared against Volume. |
-| Frequencies | M | - | The frequency band across which the volume is taken. <ul><li>**All** - Read the volume across the entire frequency spectrum.</li><li>**Low** - Read the volume across the bass frequency specrtum (??? - ??? Hz).</li><li>**Mid** - Read the volume across the middle frequency specrtum (??? - ??? Hz).</li><li>**High** - Read the volume across the treble frequency specrtum (??? - ??? Hz).</li></ul> |
+| Frequencies | M | - | The frequency band across which the volume is taken. <ul><li>**All** - Read the volume across the entire frequency spectrum.</li><li>**Low** - Read the volume across the bass frequency spectrum.</li><li>**Mid** - Read the volume across the middle frequency spectrum.</li><li>**High** - Read the volume across the treble frequency spectrum.</li></ul> |
 | Volume | M/S | Float | A value between 0 and 100 to which the input volume will be compared. |
 
 **Output Values:**
@@ -222,6 +222,9 @@ Audio Input can be a virtual audio cable, like VB Audio Cable or similar (note t
 | *Current Volume* | - | Float | The current input volume. |
 | >= | T | - | Send a trigger signal if the input volume at the moment the node is triggered is larger than or equal to Volume. |
 | < | T | - | Send a trigger signal if the input volume at the moment the node is triggered is smaller than Volume. |
+
+**Note for the community:**
+We would like to add more detailed information about the frequency bands for the *Frequency* settings. If you have more information about this, please let us know.
 </details>
 
 ## Filter Heart Rate
@@ -299,7 +302,8 @@ Audio Input can be a virtual audio cable, like VB Audio Cable or similar (note t
 **Note**
 To filter based on joystick directional input, use the [[Filter Parameter node|gateway-Nodes#filter-parameter]]. Joystick directional input is stored to the _gamepadrightx, _gamepadrighty, _gamepadleftx, and _gamepadlefty parameters automatically when a gamepad is connected.
 
-??? What happens when multiple gamepads are connected?
+**Note for the community:**
+The behavior when multiple gamepads are connected is currently unknown, e.g. which gamepad is given priority, or are all gamebads read?
 </details>
 
 ## Filter Steam VR Button
