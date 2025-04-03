@@ -24,7 +24,7 @@ he Web Camera Tracking window contains the configuration options for tracking th
 | Link Eye Blinks | Force both eyes on your model to blink if one of them blinks. |
 | Linked Blink Threshold | Adjust how sensitive Linked Eye Blinks' activation is, for example to allow winking. |
 | Mirror Tracking | Inverts left and right during tracking; makes webcam tracking function as a mirror. |
-| Convert ARKit Tracking to Simple Blendshapes | ??? |
+| Convert ARKit Tracking to Simple Blendshapes | \* |
 | Plant Feet | Forces your model's feet to remain planted on the floor. |
 | Track Blendshapes | Toggle whether webcam tracking should be used for facial tracking. |
 | Track Hands | Enables hand tracking through webcam (Experimental) |
@@ -34,16 +34,19 @@ he Web Camera Tracking window contains the configuration options for tracking th
 | Nod Range | Caps the pitch of the head rotation. |
 | Altitude Range | Caps how much your model can move up and down. |
 | Depth Range | Caps how much your model can move forwards and backwards. |
-| Pelvis Stiffness | Adjusts rotation of the hip bone. ??? |
+| Pelvis Stiffness | Adjusts rotation of the hip bone. \* |
 | Maintain Hip Position | Adjusts movement of the hip bone. |
 | Tracking Smoothing | Applies smoothing to reduce jitter in tracking data. |
 | Body Smoothing | Add lerp-based smoothing of body movements. Each frame, bone positions and rotations are determined by the position/rotation in the last frame, the target position/rotation, and the Body Smoothing value. This value specifies the factor by which the current position/rotation values of the body are determined by the values in the previous frame. 0 = body movement perfectly follows the target transforms; 1 = body movement perfectly follows the transforms in the previous frame (effectively disables body movement). |
-| Blendshape Smoothing | Add lerp-based smoothing of blendshape changes. Each frame, blendshape values are determined by the values in the last frame, the target value, and the Blendshape Smoothing value. This value specifies the factor by which the current blendshape values are determined by the values in the previous frame. 0 = blendshape values perfectly follow the target values; 1 = blendshape values perfectly follow the values in the previous frame (effectively disables body movement). |
+| Blendshape Smoothing | Add lerp-based smoothing of blendshape changes. Each frame, blendshape values are determined by the values in the last frame, the target value, and the Blendshape Smoothing value. This value specifies the factor by which the current blendshape values are determined by the values in the previous frame. 0 = blendshape values perfectly follow the target values; 1 = blendshape values perfectly follow the values in the previous frame (effectively disables blendshape tracking). |
 | Jitter Removal | Reduces jitter in model movement. **not recommended**. |
 | Hand Offset X/Y/Z | Offset the standard hand position of the model. |
 | Apply <bone> | Adjust how much webcam tracking contributes to specific bone movements. |
-| Locomotion | ??? |
-| Gaze Strength | ??? |
+| Locomotion | \* |
+| Gaze Strength | \* |
+
+**Community Note:**
+Entries marked with a \* are either missing information or contain unconfirmed information.
 
 </details>
 
@@ -65,7 +68,7 @@ VNyan supports ARKit blendshape and head tracking from most popular phone tracke
 | Linked Eye Blinks | Force both eyes on your model to blink if one of them blinks. |
 | Linked Blink Threshold | Adjust how sensitive Linked Eye Blinks' activation is, for example to allow winking. |
 | Mirror Tracking | Inverts left and right during tracking; makes ARKit tracking function as a mirror. |
-| Convert ARKit Tracking to Simple Blendshapes | ??? |
+| Convert ARKit Tracking to Simple Blendshapes | \* |
 | Plant Feet | Forces your model's feet to remain planted on the floor. |
 | Track Blendshapes | Toggle whether webcam tracking should be used for facial tracking. |
 | Movement Range | Caps the overall movement range of your model. |
@@ -74,13 +77,16 @@ VNyan supports ARKit blendshape and head tracking from most popular phone tracke
 | Nod Range | Caps the pitch of the head rotation. |
 | Altitude Range | Caps how much your model can move up and down. |
 | Depth Range | Caps how much your model can move forwards and backwards. |
-| Pelvis Stiffness | Adjusts rotation of the hip bone. ??? |
+| Pelvis Stiffness | Adjusts rotation of the hip bone. \* |
 | Maintain Hip Position | Adjusts movement of the hip bone. |
-| Smoothing | ??? |
+| Smoothing | Add lerp-based smoothing of blendshape changes. Each frame, blendshape values are determined by the values in the last frame, the target value, and the Blendshape Smoothing value. This value specifies the factor by which the current blendshape values are determined by the values in the previous frame. 0 = blendshape values perfectly follow the target values; 1 = blendshape values perfectly follow the values in the previous frame (effectively disables blendshape tracking). |
 | Jitter Removal | Reduces jitter in model movement. **not recommended**. |
 | Apply <bone> | Adjust how much ARKit tracking contributes to specific bone movements. |
-| Locomotion | ??? |
-| Gaze Strength | ??? |
+| Locomotion | \* |
+| Gaze Strength | \* |
+
+**Community Note:**
+Entries marked with a \* are either missing information or contain unconfirmed information.
 
 </details>
 
@@ -103,18 +109,26 @@ For the best results with Leap Motion, it is recommended that you turn on the Ar
 | Show Device | Shows a digital version of your Leap Motion tracker in front of your model to compare assumed placement and real placement. |
 | Position <Dimension> | Adjust where Leap Motion is relative to your model. |
 | Hand Distance | Indicate how far from your tracker your hands are located. |
-| Scale | ??? |
-| Rotation X/Y/Z | ??? |
+| Scale | \* |
+| Rotation X/Y/Z | \* |
 | Track Blendshapes | Toggle whether webcam tracking should be used for facial tracking. |
 | Hand Down Speed | Adjust how fast your model's hands move when tracking is lost. |
 | Hand Up Speed | Adjust how fast your model's hands move when tracking is found. |
 | Mirror Hands | Swap how your hands are mapped to your model; makes Leap Motion tracking function as a mirror. |
 | Tracking Mode | Select whether Leap Motion should track your hole arms, only hand and finger movements, or only finger movements. |
 
+**Community Note:**
+Entries marked with a \* are either missing information or contain unconfirmed information.
+
 </details>
 
 ## SteamVR Tracking
-???
+*SteamVR tracking support was added in VNyan 1.5.0.*
+
+VNyan supports up to 11-point VR tracking.
+
+**Community Note:**
+This section requires substantial expansion, including a detailed overview of all the configuration values.
 
 ## VMC Layers
 VNyan can receive tracking data from external software over the VMC protocol. VNyan supports up to four simultaneous VMC layers. VMC trackers are set up by specifying a port that the VMC software sends to. The firewall may need to be configured to allow traffic through the specified port.
@@ -130,7 +144,10 @@ You can set up VNyan such that different body parts are tracked through differen
 | Track <bone> | Adjust how much the specific VMC tracker contributes to specific bone movements. |
 | Smoothing | Apply bone movement smoothing through linear interpolation. Each frame, the bone position is set to the interpolated position at the specified percentage between the final target position and the position in the previous frame. 0 = interpolated position matches target position, i.e. no smoothing; 1 = interpolated position matches previous position, effectively freezing the bone in place. |
 | Blendshape Tracking | Indicate whether Blendshape tracking values received from the specific VMC tracker should be applied to the model. |
-| Clear on Timeout | ??? |
+| Clear on Timeout | \* |
+
+**Community Note:**
+Entries marked with a \* are either missing information or contain unconfirmed information.
 
 </details>
 
