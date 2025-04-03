@@ -130,7 +130,7 @@ Instructions and possibilities when creating models, worlds, props and more for 
 ### [[VSeeFace SDK|VNyan-SDK#vseeface-sdk]]
 
 ***
-## [[Plugins]]
+## [[Plugins (WIP)|Plugins-(wip)]]
 Information that will get you started with making your own plugins for VNyan for custom behavior. (WIP)
 ### [[Creating Plugins|Plugins#Plugins#creating-plugins-or-mods]]
 ### [[VNyan Plugin Interface]]
