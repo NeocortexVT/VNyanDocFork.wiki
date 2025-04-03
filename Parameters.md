@@ -84,14 +84,19 @@ The exception to this are the curly brackets (`{}`) for timer nodes, and the bui
 Concatenating (i.e. adding after one another) input values can be done very easily with the bracket syntax. Adding different parameters in brackets in an input field will set that input value to one long, combined input value. For example, specifying the Text Value input of a Set Text Parameter node as "\<text1>[num1]" will create one big input that is the value of _text1_, followed by the value of _num1_. It is also possible to concatenate parameter values with constant values. For example "Avatar\<text1>" will create one long input that is "Avatar" followed by the value of _text1_
 
 # Data Types
-More complex data containers supporting multiple values. These will not appear in the Monitor.
+VNyan supports more complex data containers in addition to the ones describes above. These containers contain a collection of values that are accessed via an index or a key. These will not appear in the Monitor.
 
 ### Numeric Arrays
-Arrays or lists with every entry being a numeric value.
+Numeric arrays are lists or arrays containing exclusively numeric values. These arrays are indexed, meaning their entries can be accessed via their position in the array. Numeric arrays are zero-indexed, which means that the index of the first value is 0.
+
+Arrays can be created or modified via the [[Array nodes|ascaca]]. Arrays are created automatically when a value is added to a non-existent array. **Numeric arrays cannot be accessed or modified by the TArray nodes.**
 
 ### Text Arrays
-Arrays or lists with every entry being a text value.
+Text arrays are lists or arrays containing text values. Numeric values inside a text array will be represented as text, rather than as their value. Text arrays are indexed, meaning their entries can be accessed via their position in the array. Text arrays are zero-indexed, which means that the index of the first value is 0.
+
+Text arrays can be created or modified via the [[TArray nodes|ascaca]]. Text arrays are created automatically when a value is added to a non-existent array. **Text arrays cannot be accessed or modified by the Array nodes.**
 
 ### Dictionaries
-Container with key/value pairs. For instance, you could store chatter information by using the viewer's name as a key and store multiple values for relevant information for that chatter.
+Dictionaries are like text arrays in that they store a collection of text values. However, dictionaries are unordered, and so entries cannot be accessed via their indices. Instead, each value inside a dictionary has an associated key used to access it. In other words, each entry is a key/value pair.
 
+An example use case for a dictionary is to keep track of how often a chatter has used a command. The keys would consist of usernames, and the value for each key would be the number of times the command was used. **Note that only one instance of a given key can exists within a dictionary at a time. Providing a different value for an existing key will overwrite the previous value.**
