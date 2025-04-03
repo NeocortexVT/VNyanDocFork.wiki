@@ -102,7 +102,7 @@
 </details>
 
 ***
-
+<!--
 <details>
 
 <summary>
@@ -133,7 +133,7 @@
 </details>
 
 ***
-
+-->
 ## [[FAQ]]
 
 ## [[Release Notes]]
