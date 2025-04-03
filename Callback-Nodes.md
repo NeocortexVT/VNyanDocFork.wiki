@@ -280,7 +280,7 @@ Twitch callbacks use the EventSub API and require authentication with Twitch. Yo
 | [message2] | See *Amount* output value. |
 | [message3] | See *Total* output value. |
 
-**Note for the community:**
+**Community Note:**
 Presumably, prime subs are also given a *Tier* value of 1000, but this is not verified. Please let us know if you have confirmed this so we can update the wiki.
 
 </details>
@@ -364,7 +364,7 @@ Presumably, prime subs are also given a *Tier* value of 1000, but this is not ve
 | \<message> | Contains the whole chat message including the command. |
 | \<message2> | See *Message* output value. |
 
-**Note for the community:**
+**Community Note:**
 We are unsure whether the *Allowed/Excluded Username* input can be provided as a semicolon-delimitered list. It is also unknown whether these values supersede the *UserLevel* setting, or if these are combined.
 </details>
 
@@ -392,7 +392,7 @@ We are unsure whether the *Allowed/Excluded Username* input can be provided as a
 | \<username> | See *Display Name* output value. |
 | \<message> | See *Message* output value. |
 
-**Note for the community:**
+**Community Note:**
 We are unsure whether the *Allowed/Excluded Username* input can be provided as a semicolon-delimitered list. It is also unknown whether these values supersede the *UserLevel* setting, or if these are combined.
 </details>
 
@@ -423,7 +423,7 @@ We are unsure whether the *Allowed/Excluded Username* input can be provided as a
 | Profile Pic URL | S | String | The URL to the user's profile picture. |
 | Description | S | String |  |
 
-**Note for the community:**
+**Community Note:**
 It is unknown what information the *Description* output contains. Please let us know if you have more info.
 </details>
 
@@ -459,7 +459,7 @@ It is unknown what information the *Description* output contains. Please let us 
 | [message] | See *Value* output value. |
 | [message3] | See *Userlevel* output value. |
 
-**Note for the community:**
+**Community Note:**
 We are unsure whether the *Allowed Username* input can be provided as a semicolon-delimitered list. It is also unknown whether these values supersede the *UserLevel* setting, or if these are combined.
 It is currently unknown what values are associated with what Userlevel in the *Userlevel* output values. Please let us know if you have more information.
 </details>
@@ -489,7 +489,7 @@ It is currently unknown what values are associated with what Userlevel in the *U
 | \<message> | See *Message* output value. |
 | [message3] | See *Userlevel* output value. |
 
-**Note for the community:**
+**Community Note:**
 We are unsure whether the *Allowed Username* input can be provided as a semicolon-delimitered list. It is also unknown whether these values supersede the *UserLevel* setting, or if these are combined.
 It is currently unknown what values are associated with what Userlevel in the *Userlevel* output values. Please let us know if you have more information.
 </details>
@@ -513,7 +513,7 @@ It is currently unknown what values are associated with what Userlevel in the *U
 | \<message2> | See *Amount* output value. |
 | [message3] | The userlevel of the user sending the super chat as a number. |
 
-**Note for the community:**
+**Community Note:**
 It is currently unknown what values are associated with what Userlevel in the *Userlevel* output values. Please let us know if you have more information.
 </details>
 
@@ -535,7 +535,7 @@ It is currently unknown what values are associated with what Userlevel in the *U
 | \<message2> | See *Amount* output value. |
 | [message3] | The userlevel of the user sending the super chat as a number. |
 
-**Note for the community:**
+**Community Note:**
 It is currently unknown what values are associated with what Userlevel in the *Userlevel* output values. Please let us know if you have more information.
 </details>
 
@@ -557,7 +557,7 @@ It is currently unknown what values are associated with what Userlevel in the *U
 | \<message> | See *Message* output value. |
 | [message3] | The userlevel of the user sending the super chat as a number. |
 
-**Note for the community:**
+**Community Note:**
 It is currently unknown what values are associated with what Userlevel in the *Userlevel* output values. Please let us know if you have more information.
 </details>
 
@@ -590,7 +590,7 @@ It is currently unknown what values are associated with what Userlevel in the *U
 | \<message2> | See *Message* output value. |
 | [message] | See *Value* output value. |
 
-**Note for the community:**
+**Community Note:**
 We are unsure whether the *Allowed Username* input can be provided as a semicolon-delimitered list. It is also unknown whether these values supersede the *UserLevel* setting, or if these are combined.
 </details>
 
@@ -616,7 +616,7 @@ We are unsure whether the *Allowed Username* input can be provided as a semicolo
 | \<username> | See *Display Name* output value. |
 | \<message> | See *Message* output value. |
 
-**Note for the community:**
+**Community Note:**
 We are unsure whether the *Allowed Username* input can be provided as a semicolon-delimitered list. It is also unknown whether these values supersede the *UserLevel* setting, or if these are combined.
 </details>
 
@@ -657,7 +657,7 @@ Chaturbate requires authentication via a Token URL. To login to Chaturbate, go t
 | \<message> | See *Message* output value. |
 | [message3] | The userlevel of the user sending the super chat as a number. |
 
-**Note for the community:**
+**Community Note:**
 We are unsure whether the *Allowed Username* input can be provided as a semicolon-delimitered list. It is also unknown whether these values supersede the *UserLevel* setting, or if these are combined.
 It is currently unknown what values are associated with what Userlevel in the *Userlevel* output values. Please let us know if you have more information.
 </details>
@@ -745,7 +745,7 @@ It is currently unknown what values are associated with what Userlevel in the *U
 | \<username> | See *Display Name* output value. |
 | \<message> | See *Message* output value. |
 
-**Note for the community:**
+**Community Note:**
 We are unsure whether the *Allowed Username* input can be provided as a semicolon-delimitered list. It is also unknown whether these values supersede the *UserLevel* setting, or if these are combined.
 </details>
 
