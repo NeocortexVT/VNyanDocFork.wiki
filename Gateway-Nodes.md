@@ -223,7 +223,7 @@ Audio Input can be a virtual audio cable, like VB Audio Cable or similar (note t
 | >= | T | - | Send a trigger signal if the input volume at the moment the node is triggered is larger than or equal to Volume. |
 | < | T | - | Send a trigger signal if the input volume at the moment the node is triggered is smaller than Volume. |
 
-**Note for the community:**
+**Community Note:**
 We would like to add more detailed information about the frequency bands for the *Frequency* settings. If you have more information about this, please let us know.
 </details>
 
@@ -302,7 +302,7 @@ We would like to add more detailed information about the frequency bands for the
 **Note**
 To filter based on joystick directional input, use the [[Filter Parameter node|gateway-Nodes#filter-parameter]]. Joystick directional input is stored to the _gamepadrightx, _gamepadrighty, _gamepadleftx, and _gamepadlefty parameters automatically when a gamepad is connected.
 
-**Note for the community:**
+**Community Note:**
 The behavior when multiple gamepads are connected is currently unknown, e.g. which gamepad is given priority, or are all gamebads read?
 </details>
 
