@@ -138,6 +138,7 @@ Information that will get you started with making your own plugins for VNyan for
 
 ***
 
+<!--
 ## [[Community Resources]]
 ### [[Video Tutorials|Community-Resources#video-tutorials]]
 ### [[Community Resources|Community-Resources#community-resources]]
@@ -156,6 +157,7 @@ Information that will get you started with making your own plugins for VNyan for
 - Placeholder
 ### [[Examples|how-to#example-graphs]]
 - Placeholder
+-->
 ## [[FAQ]]
 
 
