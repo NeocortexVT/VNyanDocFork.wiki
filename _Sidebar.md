@@ -91,7 +91,7 @@
 
 <summary>
 
-## [[Plugins-WIP]]
+## [[Plugins (WIP)|Plugins-(WIP)]]
 
 </summary>
 
