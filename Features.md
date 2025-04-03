@@ -150,7 +150,7 @@ Clicking on the name of a Stretch Bone system on the left opens a window that wi
 
 Stretch bones were added in VNyan 1.4.5.
 
-???
+**Community Note:** This section requires expansion, including a detailed overview of the Stretch Bone settings values.
 
 ## Stickers
 Stickers are a quick and easy way to stick images and animated gifs to you model. It offers simple and intuitive drag-and-drop functionality, but has minimal control options compared to the [[Props system|Features#props]].
