@@ -57,7 +57,7 @@ Action Trigger Nodes are nodes that will perform a specific action when they are
 | Force | M/S | Float | The amount of force with which the item is thrown. |
 | Stick for milliseconds | M/S | Int | How long sticky items will stick to the target after hitting, before falling off. |
 
-**Note for the community:**
+**Community Note:**
 We are currently unsure whether Flinch Power is applied only to the Head bone, or to whichever bone is set as the Target bone. Please let us know if you can confirm.
 </details>
 
@@ -80,7 +80,7 @@ We are currently unsure whether Flinch Power is applied only to the Head bone, o
 | Sticky Destroy Time | M/S | Int | If *Is Sticky* is toggled on, the amount of time to wait after bubbles stick to the target before being destroyed, in milliseconds. |
 | Direction | M | - | The direction from where the bubbles are shot, relative to the camera. |
 
-**Note for the community:**
+**Community Note:**
 We are currently unsure whether Flinch Power is applied only to the Head bone, or to whichever bone is set as the Target bone. Please let us know if you can confirm.
 </details>
 
@@ -338,7 +338,7 @@ This node can also add Camera VMD motion. However, Camera motion will not work w
 Known Issues:
 - VMD-files are loaded at startup, and accessed when the node is triggered. Consequently, despite the fact that the node has input sockets for the VMD Character and Camera files, the node will not work as intended when setting these file names through the sockets.
 
-**Note for the community:**
+**Community Note:**
 We would like to include (a reference to) instruction on how to add MMD motions to a vsfavatar file, as suggested in the node description.
 </details>
 
@@ -655,7 +655,7 @@ Effects that can be turned on/off by triggering the same node multiple times.
 | Lifetime milliseconds | M/S | Int | The amount of time after spawning the dropped emote before it despawns, in milliseconds. |
 | Emotes Face Camera | M/S | Bool | Specify whether emotes falls across the screen as 2d objects facing the camera, or 3d objects that can turn away from the camera. |
 
-**Note for the community:**
+**Community Note:**
 It is unconformed whether the Spawn Radius is centered around the avatar or the world origin.
 </details>
 
@@ -700,7 +700,7 @@ It is unconformed whether the Spawn Radius is centered around the avatar or the 
 | Use Global Cooldown | M/S | Bool | Specify whether the cooldown is shared across chat or specific to each user. |
 | Cooldown Seconds | M/S | Int | The length of the redeem cooldown, in seconds. |
 
-**Note for the community:**
+**Community Note:**
 We would like to add more details about the *Promt* input. Please let us know if you have more information about it.
 </details>
 
@@ -749,7 +749,7 @@ Although *Seconds* does not support millisecond input, the node can be activated
 **Note**
 Although *Seconds* does not support millisecond input, the node can be activated at intervals smaller than a second.
 
-**Note for the community:**
+**Community Note:**
 It is unconfirmed whether the builtin presets are still the only presets supported by this node. Please let us know if you can confirm.
 </details>
 
@@ -831,7 +831,7 @@ Reset all blendshapes that have been set with the [[Blendshape node|Action-Nodes
 | Smooth Time | M/S | Int | The amount of time to move from the initial rotation to the target rotation, in milliseconds. |
 | Is Toggle | M/S | Bool | Specify whether the node is treated as a toggle. Toggles turn themselves off when triggered a second time with the same *Rotation X/Y/Z*. Otherwise triggering the node multiple times with the same values will not do anything. |
 
-**Note for the community:**
+**Community Note:**
 We are currently unsure whether the *Rotation X/Y/Z* values are Euler angles in local or global space. Please let us know if you can confirm.
 </details>
 
@@ -890,7 +890,7 @@ We are currently unsure whether the *Rotation X/Y/Z* values are Euler angles in 
 | Smooth Time | M/S | Int | The amount of time to move from the initial rotation to the target rotation, in milliseconds. |
 | Is Toggle | M/S | Bool | Specify whether the node is treated as a toggle. Toggles turn themselves off when triggered a second time with the same *Rotation X/Y/Z*. Otherwise triggering the node multiple times with the same values will not do anything. |
 
-**Note for the community:**
+**Community Note:**
 We are currently unsure whether the *Rotation X/Y/Z* values are Euler angles in local or global space. Please let us know if you can confirm.
 </details>
 
@@ -1336,7 +1336,7 @@ The Ambient Light node is a toggle, and activating it a second time will disable
 | Depth Multiplier | M/S | Float |  |
 | Depth Max Cap | M/S | Float |  |
 
-**Note for the community:**
+**Community Note:**
 Any details on the node input is missing. Please let us know if you can add any details.
 </details>
 
@@ -1401,7 +1401,7 @@ Division performs float division.
 | Frequencies | M | - | The frequency band across which the volume is taken. <ul><li>**All** - Read the volume across the entire frequency spectrum.</li><li>**Low** - Read the volume across the bass frequency spectrum.</li><li>**Mid** - Read the volume across the middle frequency spectrum.</li><li>**High** - Read the volume across the treble frequency spectrum.</li></ul> |
 | Parameter Name | M/S | String | The name of the parameter to write the output to. |
 
-**Note for the community:**
+**Community Note:**
 We would like to add more detailed information about the frequency bands for the *Frequency* settings. If you have more information about this, please let us know.
 </details>
 
