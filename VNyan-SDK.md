@@ -19,7 +19,7 @@ To convert a Unity GameObject to a VNyan throwable object, first import the VNya
 
 If you want audio to play upon collision, you can add an Audio Source. You can set a separate game object to render on collision, allowing you to set up particle effects. You can also set whether the object should be sticky and whether they will destroy when colliding with your avatar or another object.
 
-Throwable objects can collide with each other???, meaning that they can pile up on top of each other over time. When making a throwable object, don't include other conflicting scripts on the object (like the Droppable Object script), otherwise collision with other thrown items might not function properly.
+Throwable objects can collide with each other do not collide with each other by default due to the way these items spawn. Throwable items can be made to collide with other items by adding a [[Set Layer component|VNyan-SDK#set-layer]] to the object with the layer set to 10 (Droppable).
 
 ### [[Edible Items|VNyan-SDK#edible-item]]
 Edible items are items that can be eaten by your avatar. The item is eaten when it is made to collide with your avatar's [[mouth collider|Features]]. Edible items can be configured to trigger other effects on consumption. VNyan edible items are `.vnnom` files.
@@ -29,7 +29,8 @@ To convert a Unity GameObject to a VNyan edible item, first import the VNyan SDK
 If you want audio to play upon eating the item, you can add an Audio Source. You can set a separate game object to render on consumpion, allowing you to set up particle effects.
 
 ### [[Worlds|VNyan-SDK#world]]
-???
+
+**Community Note:** This section requires expansion.
 
 ### [[Props|Features#props]]
 Props are objects that are linked to one of your avatar's bones. These could, for example, be glasses for your avatar that can be toggled on and off. VNyan props are `.vnprop` files.
@@ -48,7 +49,8 @@ To create injected animations, create a Unity Humanoid Animation file of the des
 
 ### Bone Rotations as JSON
 VNyan's [[Set Pose node|action-nodes#set-pose]] utilizes bone rotation data in JSON format to assign poses to humanoid bones.
-???
+
+**Community Note:** This section requires expansion, including instructions and limitations for the pose data that can be exported.
 
 ### Export VSFavatar for VNyan
 This option can be used to export `.vsfavatar` files for VNyan with requiring the VSF SDK. `.vsfavatar` files are VRM-based models, but unlike VRM files, can contain custom shaders, among other features. Contrary to the VSF SDK export, VNyan's `.vsfavatar` export does not rely on a whitelist, and so custom components are not removed from your avatar. This can be used to create custom behavior through [[VNyan plugins|Plugins]]
@@ -129,7 +131,7 @@ This component links the blendshape value of a mesh's blendshape on the attached
 |Update Mode | - | Indicate at which events the Blendshape Parameter value should be updated. This setting has three options: <ul><li>**Every Frame** - The Blendshape parameter is updated every frame (default).</li><li>**On Enable** - Update the Blendshape Parameter when the mesh is triggered.</li><li>**On Awake** - Update the Blendshape Parameter only when the blendshape mesh is first loaded in.</li></ul> | 
 
 ### Call VNyan Trigger
-This component will make the GameObject call a Trigger-callback node in VNyan's Node Graph. ???When is it called???
+This component will make the GameObject call a Trigger-callback node in VNyan's Node Graph whenever the GameObject is set to active (e.g. using the [[Object Visibility node|Action-Nodes#Object-visibility]]).
 | Name | Type | Description |
 | --- | --- | --- |
 | Trigger Name | String | The name of the trigger to call, as used in VNyan. |
@@ -144,7 +146,7 @@ This script must be included on your game object to export the prop as a droppab
 | Name | Type | Description |
 | --- | --- | --- |
 | Collision Particle Prefab | GameObject | A prefab of a GameObject with particle effects. These particle effects will play when the droppable object collides with another object. |
-| Destroy On Collision | Bool | Toggle whether the droppable object should despawn upon colliding with another object. The object despawns after any attached particle effect is triggered, so particles will still spawn if the droppable object is destroyed ??? |
+| Destroy On Collision | Bool | Toggle whether the droppable object should despawn upon colliding with another object. The object despawns after any attached particle effect is triggered, so particles will still spawn if the droppable object is destroyed. |
 | Object Is Sticky | Bool | Toggle whether the droppable object should stick to objects it collides with. |
 
 ### Edible Item
@@ -164,14 +166,17 @@ This script is used to create vnanim-files. This component must be attached to a
 This script will trigger Unity Events based on the orientation of the GameObject it is attached to, relative to world space.
 | Name | Type | Description |
 | --- | --- | --- |
-| Transform Vector | - | ???. This setting has three options: <ul><li>**Up** - ??? (default).</li><li>**Forward** - ???.</li><li>**Right** - ???.</li></ul> |
-| World Orientation Vector X/Y/Z | Float | A vector indicating the baseline orientation of the world that the Orientation Trigger is relative to. Used in case the intended world orientation is not aligned with the default orthogonal directions.??? |
-| Dot Product Value | Float | ??? |
-| On Action | Unity Event | A list of Unity events that should trigger when... ??? |
-| Off Action | Unity Event | A list of Unity events that should trigger when... ??? |
+| Transform Vector | - | A normalized (of length 1) vector corresponding to one of the local axes of the object, which is used to determine which side of the object should be used to check the orientation. This setting has three options: <ul><li>**Up** - corresponding to the green transform arrow in local space. (default).</li><li>**Forward** - corresponding to the blue transform arrow in local space.</li><li>**Right** - corresponding to the red transform arrow in local space.</li></ul> |
+| World Orientation Vector X/Y/Z | Float | A vector indicating the orientation that the object should match in order to send the trigger, in World space. |
+| Dot Product Value | Float | The dot product value that should be exceeded for the object to be considered aligned with the target orientation. |
+| On Action | Unity Event | A list of Unity events that should trigger when the Object this component is attached to first aligns with the specified oerientation. |
+| Off Action | Unity Event | A list of Unity events that should trigger when the Object this component is attached to first leaves alignment with the specified oerientation. |
+
+**Community Note:**
+More details on how to set up these Unity Events that are triggered by the cmponent for use in VNyan would be appreciated.
 
 ### Particle Object
-This script is used to create destruction particles linked to Throwable Items (and Droppables???)
+This script is used to create destruction particles linked to Throwable Items and Droppables
 | Name | Type | Description |
 | --- | --- | --- |
 | Destroy Seconds | Float | Amount of time to pass before particles despawn after spawning. |
@@ -189,33 +194,44 @@ This component triggers Unity Events based on the proximity of the parent GameOb
 | Sensor Bone | Humanoid Bone | The humanoid bone to which the proximity trigger is linked. |
 
 ### Set Browser Content
-A component to set the content using local HTML-files for a [[UI Browser object|VNyan-SDK#ui-browser]]. ???
+A component to set the content using local HTML-files for a [[UI Browser object|VNyan-SDK#ui-browser]].
 | Name | Type | Description |
 | --- | --- | --- |
 | HTML | String | The path to the local HTML file that the UI Browser should be set to. |
 | Browser | UI Browser | The UI Browser object whose content is to be set to the specified HTML file. |
 | Update Mode | - | Indicate at which events the Browser Content should be updated. This setting has three options: <ul><li>**Every Frame** - The Browser Content is updated every frame (default).</li><li>**On Enable** - Update the Browser Content when the Set Browser Content object is triggered.</li><li>**On Awake** - Update the Browser Content only when the Set Browser Content object is first loaded in.</li></ul> |
 
+**Community Note:**
+We would like to add more details on the use case for this component.
+
 ### Set Browser URL
-A component to set the content using URLs for a [[UI Browser object|VNyan-SDK#ui-browser]]. ???
+A component to set the content using URLs for a [[UI Browser object|VNyan-SDK#ui-browser]].
 | Name | Type | Description |
 | --- | --- | --- |
 | URL | String | The URL of the webpage that the UI Browser should be set to. |
 | Browser | UI Browser | The UI Browser object whose content is to be set to the specified URL file. |
 | Update Mode | - | Indicate at which events the Browser Content should be updated. This setting has three options: <ul><li>**Every Frame** - The Browser Content is updated every frame (default).</li><li>**On Enable** - Update the Browser Content when the Set Browser Content object is triggered.</li><li>**On Awake** - Update the Browser Content only when the Set Browser Content object is first loaded in.</li></ul> |
 
+**Community Note:**
+We would like to add more details on the use case for this component.
+
 ### Set Layer
-Set the Rendering Layer in which the parent GameObject will be rendered in VNyan. ??? Use???
+Set the Rendering Layer in which the parent GameObject will be rendered in VNyan. This way, physics and rendering properties of objects that are processed on one layer can be assigned to an object that would normally be processed on another layer. For example, this component can be used to add collission between throwable objects by assigning the object to the Droppable layer, where such collission exists.
 | Name | Type | Description |
 | --- | --- | --- |
 | Layer Name | String | The name of the layer that the GameObject will be rendered in. |
 
+**Community Note:**
+The entry is currently missing a detailed lsit of each layer and their use-case.
+
 ### Set Parameter
-Set a parameter value. ??? When ???
+Set a parameter value in Vnyan.
 | Name | Type | Description |
 | --- | --- | --- |
-| Parameter Name | String | Name of the parameter that should be set. ??? |
+| Parameter Name | String | Name of the parameter that is set. |
 | Parameter value | Float | Value that the named parameter should be set to. |
+
+**Community Note:** Presumably the parameter is set on Object activation, but this is unconfirmed.
 
 ### Set Shader Float From Param
 Adjust a float value in the shader of the targeted material to the value of a VNyan parameter.
@@ -249,7 +265,7 @@ This script must be included on your game object to export the item as a throwab
 | Name | Type | Description |
 | --- | --- | --- |
 | Collision Particle Prefab | GameObject | A prefab of a GameObject with particle effects. These particle effects will play when the throwable object collides with another object. |
-| Destroy On Collision | Bool | Toggle whether the throwable object should despawn upon colliding with another object. The object despawns after any attached particle effect is triggered, so particles will still spawn if the throwable object is destroyed ??? |
+| Destroy On Collision | Bool | Toggle whether the throwable object should despawn upon colliding with another object. The object despawns after any attached particle effect is triggered, so particles will still spawn if the throwable object is destroyed. |
 | Object Is Sticky | Bool | Toggle whether the throwable object should stick to objects it collides with. |
 | Look At Target At Spawn | Bool | Toggle whether the throwable object should be reoriented towards its target upon spawning. |
 
@@ -269,10 +285,14 @@ This component is used to specify the behavior of VNyan's main camera. Using thi
 | Camera Speed | Float | Specify the movement speed of the main camera. ??? |
 | Camera Smoothing | Float | Specify the amount of smoothing to apply to the main camera's movements. ??? |
 
+**Community Note:** The description for each property of the component are speculative. Please let us know if these are wrong/incomplete.
+
 ### VNyan Liquid Collider
-Enables VNyan's liquids to collide with the attached GameObject. Requires a collider component is attached to the GameObject this component is attached to. ???
+Enables VNyan's liquids to collide with the attached GameObject.
 
 This component has no values that can be adjusted.
+
+**Community Note:** Presumably, a collier component is required for this component to work. Please let us know if you can confirm this.
 
 ### World
 This script must be included on your game object to export the GameObject as a world (with the extension `.vnworld`).
@@ -282,33 +302,30 @@ This script must be included on your game object to export the GameObject as a w
 | Skybox Material | Material | The material used for the skybox of the world. |
 | Override VNyan Ambient Light | Bool | Toggle whether the world should allow VNyan's ambient light to be active or not. |
 | Skip VNyan Direct Light | Bool | Toggle whether VNyan's direct light should be used when the world is active. |
-| Post Process Volume Container | GameObject | ??? |
+| Post Process Volume Container | GameObject |  |
+
+**Community Note:** The *Post Process Volume Container* property needs a description.
 
 ### World Lightmap Settings
 This component is used to set up the Lightmap of your custom world.
 Lightmap textures:
 | Name | Type | Description | 
 | --- | --- | --- |
-| Lightmap Index | List of Classes | ???. Lightmap Index has the following fields:<ul><li> **Renderer** - ??? </li><li>**Lightmap Index** - ???</li><li>**Offset Scale X/Y/Z/W** - ???</li><li>**Stitch Seams** - ???</li></ul> |
-| LightMap | List of Textures | ??? |
-| LightMapDir | List of Textures | ??? |
-| LightMapShadow | List of Textures | ??? |
-| LightMaps Mode | - | ???. This setting has three options:<ul><li>**Non-Directional** - ??? (Default)</li><li>**Everything** - ???</li><li>**Combined Directional** - ???</li></ul> |
-| Ambient Mode | - | ???. This setting has four options:<ul><li>**Trilight** - ???</li><li>**Skybox** - ???</li><li>**Flat** - ???</li><li>**Custom** - ???</li></ul> |
-| Ambient Color | Color | ??? |
-| Ambient Skybox | Material | ??? |
-| Ambient Equator | Color | ??? |
-| Ambient Ground | Color | ??? |
-| Ambient Sky Color | Color | ??? |
-| Ambient Probe | List of Floats | ??? |
-| Ambient Intensity | Float | ??? |
+| Lightmap Index | List of Classes | Lightmap Index has the following fields:<ul><li> **Renderer** -  </li><li>**Lightmap Index** - </li><li>**Offset Scale X/Y/Z/W** - </li><li>**Stitch Seams** - </li></ul> |
+| LightMap | List of Textures |  |
+| LightMapDir | List of Textures |  |
+| LightMapShadow | List of Textures |  |
+| LightMaps Mode | - | This setting has three options:<ul><li>**Non-Directional** -  (Default)</li><li>**Everything** - </li><li>**Combined Directional** - </li></ul> |
+| Ambient Mode | - | This setting has four options:<ul><li>**Trilight** - </li><li>**Skybox** - </li><li>**Flat** - </li><li>**Custom** - li></ul> |
+| Ambient Color | Color |  |
+| Ambient Skybox | Material |  |
+| Ambient Equator | Color |  |
+| Ambient Ground | Color |  |
+| Ambient Sky Color | Color |  |
+| Ambient Probe | List of Floats |  |
+| Ambient Intensity | Float |  |
 
-## Other Whitelisted Components
-??? VNyan doesn't have a whitelist, right?
-- uWindowCapture
-- Cinemachine
-- Embedded Browser
-- VSFavatar
+**Community Note:** Currently, there is little information available on the use of this component. The properties of this component need a description.
 
 ## VSeeFace SDK
 [VSeeFace SDK](https://github.com/emilianavt/VSeeFaceSDK) can be used with VNyan for both avatars and other assets. If the avatar model is only to be used in VNyan then **[Unity 2020.3.48](https://unity.com/releases/editor/whats-new/2020.3.48)** and **[UniVRM 0.104](https://github.com/vrm-c/UniVRM/releases/tag/v0.104.0)** should be used, and it is recommended to use the VNyan SDK. However, if the model is also required to work with VSeeFace, then it is recommended to use **Unity 2019.4.31** and **[UniVRM 0.89](https://github.com/vrm-c/UniVRM/releases/tag/v0.89.0)**
