@@ -334,7 +334,7 @@ Type conversion nodes convert the data type of a value. These nodes can be used 
 | --- | --- | --- | --- |
 | X/Y/Z | S | Float | The volume of the input audio as a float value. |
 
-**Note for the community:**
+**Community Note:**
 We would like to add more detailed information about the frequency bands for the *Frequency* settings. If you have more information about this, please let us know.
 </details>
 
@@ -592,7 +592,7 @@ The Blendshape Processing Pipeline is a special set of nodes that is used to car
 | --- | --- | --- | --- |
 | Values | S | Blendshape List | The complete list of blendshape clip values on the model after processing. |
 
-**Note for the community:**
+**Community Note:**
 The polynomial function by which a curve with more than two points is plotted is presumably cubic, but unconfirmed.
 </details>
 
