@@ -96,7 +96,7 @@ This component is used to link VNyan parameters to the float parameters of an an
 | Update Mode | - | Indicate at which events the Animator Parameter value should be updated. This setting has three options: <ul><li>**Every Frame** - The Animator parameter is updated every frame (default).</li><li>**On Enable** - Update the Animator Parameter when the animation is triggered.</li><li>**On Awake** - Update the Animator Parameter only when the animated object is first loaded in.</li></ul> | 
 
 ### Avatar Bone Follower
-This component is used to link a GameObject asset's movement to the movement of a specific bone of the loaded avatar.
+This component is used to link a GameObject asset's movement to the movement of a specific humanoid bone of the loaded avatar.
 | Name | Type | Description |
 | --- | --- | --- |
 | Link Bone | Bone | Select which bone the GameObject's movement is linked to. |
@@ -106,7 +106,7 @@ This component is used to link a GameObject asset's movement to the movement of 
 | Link Position | Bool | Toggle whether the GameObject should copy the linked bone's position transformations. |
 
 ### Avatar Object Follower
-This component links the GameObject's transform to the transform of a specific GameObject found inside the loaded Avatar (e.g. a mesh).
+This component links the GameObject's transform to the transform of a specific GameObject found inside the loaded Avatar (e.g. a non-humanoid bone).
 | Name | Type | Description |
 | --- | --- | --- |
 | Link Game Object Name | String | The name of the GameObject on the avatar that your GameObject should be linked to. |
