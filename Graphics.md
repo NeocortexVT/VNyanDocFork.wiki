@@ -1,4 +1,4 @@
-Various settings to configure how VNyan is displayed and how it interacts with other graphical software.
+Here you can find various settings to configure how VNyan is displayed and how it interacts with other graphical software.
 
 ### Window Size
 Set the width and height of VNyan's window. This can also be set with the [Set Resolution node](../wiki/Action-Nodes#set-resolution).
