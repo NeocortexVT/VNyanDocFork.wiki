@@ -69,7 +69,7 @@ All the different options to configure VNyan and integrated services.
 ## [[Features|Features]]
 More advanced features and settings that help you make VNyan bring your model to life.
 
-### [[Model Enhancements|Features#model-enhancements]]
+### [[Immersive Features|Features#immersive-features]]
 - [[Props|Features#props]]
 - [[Pendulum Chains|Features#pendulum-chains]]
 - [[Spring Bones|Features#spring-bones]]
