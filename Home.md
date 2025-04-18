@@ -2,7 +2,7 @@
 
 <picture>
     <img src="../tree/main/images/vnyan.png" alt="VNyan Logo" align="right">
-</picture
+</picture>
 
 # VNyan
 VNyan is the most feature-rich, free 3D VTuber application to bring your VTubing to the next level.
