@@ -1,7 +1,7 @@
 *The VNyan Wiki is a community project. All information on this wiki is collected and documented by community members based on their experience with the application. Consequently, visitors should be aware that information on the wiki may be incomplete, wrong, or outdated. If you encounter any mistakes or wish to make contributions, please create a ticket under the Issues tab, or on [Suvidriel's Discord](https://discord.gg/e2PZfNn).*
 
 <picture>
-    <img src="../tree/main/images/vnyan.png" alt="VNyan Logo" align="right"
+    <img src="../tree/main/images/vnyan.png" alt="VNyan Logo" align="right">
 </picture
 
 # VNyan
