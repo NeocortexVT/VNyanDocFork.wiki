@@ -1,5 +1,5 @@
 # Immersive Features
-Model enhancements are special features in VNyan that allow you to add objects and behaviors to your model from within VNyan. The menus for these features can be found in the list on the right of VNyan. Currently these include Props, Stickers, Pendulums and Stretch Bones.
+The immersive features are special features in VNyan that allow you to add objects and behaviors to your model from within VNyan that improves immersion. The menus for these features can be found in the list on the right of VNyan. Currently these include Props, Stickers, Pendulums and Stretch Bones.
 
 ## Props
 VNyan has a system for placing props on your model that you can access from the side menu. There are a few types of props you can add: *vnyan props*, *.png* images, *.gif* animated images, *Spout2* sources, Text props, browser sources, and NDI sources.
