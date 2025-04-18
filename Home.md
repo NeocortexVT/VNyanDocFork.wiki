@@ -1,6 +1,6 @@
 *The VNyan Wiki is a community project. All information on this wiki is collected and documented by community members based on their experience with the application. Consequently, visitors should be aware that information on the wiki may be incomplete, wrong, or outdated. If you encounter any mistakes or wish to make contributions, please create a ticket under the Issues tab, or on [Suvidriel's Discord](https://discord.gg/e2PZfNn).*
 
-![VNyan Logo](/../assets/images/vnyan.png)
+![VNyan Logo](./images/vnyan.png)
 
 # VNyan
 VNyan is the most feature-rich, free 3D VTuber application to bring your VTubing to the next level.
