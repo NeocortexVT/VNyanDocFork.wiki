@@ -7,7 +7,7 @@ Its easy-to-use Node Graph interface allows you to design anything from simple c
 
 **Below you will find a full overview of VNyan's features. If you have any further questions, you want to share your creations, or you are looking to meet other VNyan users, please join [our Discord](https://discord.gg/e2PZfNn).**
 
-*This wiki was last updated on 25 Jan 2025*
+*This wiki was last updated on 18 April 2025*
 
 ***
 
