@@ -45,7 +45,7 @@
 
 </summary>
 
-### [[Model Enhancements|Features#model-enhancements]]
+### [[Immersive Features|Features#immersive-features]]
 ### [[Model Settings|Features#model-settings]]
 
 </details>
